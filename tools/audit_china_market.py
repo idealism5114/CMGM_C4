@@ -152,6 +152,31 @@ def audit_split(panel_path, baseline_path, dates, quotes, split, cfg, protocol):
                 returns_recomputed_from_prices=split != 'test')
 
 
+def audit_test_release(train, test, train_dates, test_dates, test_start, scaler_sha):
+    evidence = read_json(test / 'audit.json')
+    # CMGM's original release used "prefix" and did not record a scaler digest.
+    prefix_key = 'prefix_equal' if 'prefix_equal' in evidence else 'prefix'
+    prefix = evidence.get(prefix_key)
+    require(isinstance(prefix, dict) and prefix and all(v is True for v in prefix.values()),
+            '测试归档缺少通过的历史面板核对记录')
+    require(evidence.get('scaler_refitted') is False, '测试归档未确认复用训练期标准化参数')
+    if 'scaler_sha256' in evidence:
+        require(evidence['scaler_sha256'] == scaler_sha, '测试归档的标准化参数指纹不一致')
+
+    context = int(np.searchsorted(test_dates, test_start))
+    require(context == 19 and np.array_equal(train_dates[-context:], test_dates[:context]),
+            '测试集之前的 19 个参考交易日与训练验证面板不一致')
+    for name in ('features', 'feature_valid_mask', 'input_valid_mask', 'decision_time',
+                 'observation_day', 'available_at', 'source_index', 'age_days',
+                 'new_observation', 'trading_status', 'source_observation_acceptance_mask'):
+        require(np.array_equal(array(train, name)[-context:], array(test, name)[:context]),
+                f'测试集历史窗口与训练验证面板不一致：{name}')
+    require(np.array_equal(array(train, 'feature_applicable_mask'), array(test, 'feature_applicable_mask')),
+            '测试集特征适用性掩码与训练验证面板不一致')
+    return dict(prefix_metadata_field=prefix_key, overlap_dates_verified=context,
+                scaler_sha256_verified='scaler_sha256' in evidence)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--data-root', type=Path, help='包含 train_val 等目录的数据根目录')
@@ -182,17 +207,16 @@ def main():
         groups = audit_scaler(train, dates, assets, protocol)
         splits = {s: audit_split(train, data / 'baseline_train_val', dates, quotes, s, cfg, protocol)
                   for s in ('train', 'val')}
+        report = dict(dataset=str(data), files_verified=len(paths), scaler_groups=groups, splits=splits)
         if args.include_test:
             test = data / 'test_release'
-            test_audit = read_json(test / 'audit.json')
-            require(not test_audit['scaler_refitted'] and all(test_audit['prefix_equal'].values()) and
-                    test_audit['scaler_sha256'] == paths[Path('train_val/scaler_params.json')]['sha256'],
-                    '测试释放归档与训练标准化参数或历史面板不一致')
             test_dates, test_quotes = audit_panel(test, cfg['shape'])
+            report['test_release'] = audit_test_release(
+                train, test, dates, test_dates, protocol['splits']['TEST'][0],
+                paths[Path('train_val/scaler_params.json')]['sha256'])
             splits['test'] = audit_split(test, data / 'baseline_test_release', test_dates, test_quotes,
                                          'test', cfg, protocol)
-        print(json.dumps(dict(dataset=str(data), files_verified=len(paths), scaler_groups=groups,
-                              splits=splits), indent=2, ensure_ascii=False))
+        print(json.dumps(report, indent=2, ensure_ascii=False))
     except (OSError, ValueError, KeyError, IndexError) as error:
         parser.exit(1, f'国内数据审计未通过：{error}\n')
 
