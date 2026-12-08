@@ -38,12 +38,17 @@ def restore_rng(r):
     if r['cuda']:torch.cuda.set_rng_state_all(r['cuda'])
 def checkpoint(p,state):
     p=Path(p);p.parent.mkdir(parents=True,exist_ok=True);tmp=p.with_name(p.name+'.tmp');torch.save(state,tmp);tmp.replace(p)
-def prediction_loss(p,y,mask):
+def prediction_loss(p,y,mask,*,allow_missing_horizons=False):
+    y = y.to(dtype=p.dtype)
     terms=[]
     for h in range(4):
         valid=mask[:,h]
-        if not valid.any():raise ValueError('Empty horizon; no silent zero loss')
+        if not valid.any():
+            if allow_missing_horizons:
+                continue
+            raise ValueError('Empty horizon; no silent zero loss')
         terms.append(torch.nn.functional.huber_loss(p[:,h][valid],y[:,h][valid],delta=.02))
+    if not terms:raise ValueError('No valid labels in batch')
     return sum(terms)
 
 def runtime_hashes():

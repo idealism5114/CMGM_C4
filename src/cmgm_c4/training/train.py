@@ -7,6 +7,7 @@ import numpy as np
 import torch
 from cmgm_c4.common import project_root,read,save,seed_all,checkpoint,rng_state,restore_rng,prediction_loss,sha,runtime_hashes,audit_train_val_files,tensor_hash
 from cmgm_c4.data.dataset import FrozenDataset, loader
+from cmgm_c4.data.panel import MarketPanel, panel_loader
 from cmgm_c4.evaluation.evaluate import forward,evaluate
 from cmgm_c4.factory import build
 from cmgm_c4.models.progressive import ROWS
@@ -93,7 +94,8 @@ def baseline_train_loader(dataset, batch_size, horizons):
     return torch.utils.data.DataLoader(dataset, batch_sampler=batches)
 
 
-def train(identifier,out,device='cuda:0',resume=False,*,lr=None,weight_decay=None,seed=None):
+def train(identifier,out,device='cuda:0',resume=False,*,lr=None,weight_decay=None,seed=None,
+          data_dir=None,batch_size=None,max_epochs=None):
     root=project_root();cfg=read(root/'configs/project.json');out=Path(out).resolve()
     variants = {'progressive/'+row for row in ROWS} | {'c4v2/'+row for row in V2_MODELS}
     if identifier not in read(root/'configs/registry.json') and identifier not in variants:
@@ -103,21 +105,44 @@ def train(identifier,out,device='cuda:0',resume=False,*,lr=None,weight_decay=Non
         if identifier not in variants:
             raise ValueError('Custom seeds are supported for paired ablations')
         protocol['seed']=seed
+    neutral = identifier.startswith('baselines/')
+    if data_dir is not None and batch_size is None and not neutral:
+        batch_size = 4
+    for name, value in (('batch_size', batch_size), ('max_epochs', max_epochs)):
+        if value is not None:
+            if not isinstance(value, int) or value < 1:
+                raise ValueError(f'{name} must be a positive integer')
+            protocol[name] = value
     if out.is_relative_to(root) and not out.is_relative_to(root/'runs'):
         raise ValueError('Use runs/ for new work; all migrated project files are immutable')
     if out.exists() and not resume:raise ValueError('New training requires a fresh output directory')
-    out.mkdir(parents=True,exist_ok=True);neutral=identifier.startswith('baselines/')
-    m=build(identifier,initial=True,device=device,seed=protocol['seed']);seed_all(protocol['seed'])
+    panel = MarketPanel(data_dir) if data_dir is not None else None
+    panel_audit = None
+    if panel is not None:
+        batches = panel_loader(panel, 'train', neutral, batch_size=protocol['batch_size'])
+        val = panel_loader(panel, 'val', neutral, batch_size=protocol['batch_size'])
+        panel_audit = panel.training_audit()
+        data_audit = dict(status='PASS', train_origins=len(batches.dataset),
+                          val_origins=len(val.dataset), test_labels_read=False)
+        model_options = dict(shape=panel.shape)
+    else:
+        model_options = {}
+        if neutral:
+            batches=baseline_train_loader(FrozenDataset('train', neutral=True), protocol['batch_size'], cfg['horizons'])
+        else:
+            batches=loader('train',batch_size=protocol['batch_size'])
+        val=loader('val',neutral)
+        data_audit = audit_train_val_files()
+    m=build(identifier,initial=True,device=device,seed=protocol['seed'],**model_options)
+    seed_all(protocol['seed'])
     opt,scheduler=make_optimizer(m,protocol)
     schedule=protocol.get('scheduler','plateau')
-    if neutral:
-        batches=baseline_train_loader(FrozenDataset('train', neutral=True), protocol['batch_size'], cfg['horizons'])
-    else:
-        batches=loader('train',batch_size=protocol['batch_size'])
-    val=loader('val',neutral)
     history=[];best=float('inf');best_epoch=None;stale=0;start=1;seconds=0.
     signature=dict(identifier=identifier,protocol=protocol,selector=cfg['selector'],dataset_sha256=cfg['dataset_manifest_sha256'],
-        source_hashes=runtime_hashes(),data_audit=audit_train_val_files(),initial_state_sha256=tensor_hash(m.state_dict()))
+        source_hashes=runtime_hashes(),data_audit=data_audit,initial_state_sha256=tensor_hash(m.state_dict()))
+    if panel_audit is not None:
+        signature.update(dataset_sha256=panel_audit['dataset_sha256'], panel=panel_audit)
+    out.mkdir(parents=True,exist_ok=True)
     if resume and (out/'latest.pt').exists():
         cp=torch.load(out/'latest.pt',map_location='cpu',weights_only=False)
         if cp['signature']!=signature:raise ValueError('Resume protocol mismatch')
@@ -136,7 +161,8 @@ def train(identifier,out,device='cuda:0',resume=False,*,lr=None,weight_decay=Non
         logs=[];used=[];epoch_lr=opt.param_groups[0]['lr']
         for b in batches:
             opt.zero_grad(set_to_none=True);p,_=forward(m,b,device,neutral)
-            pred=prediction_loss(p,b['Y'].to(device),b['label_valid_mask'].to(device))
+            pred=prediction_loss(p,b['Y'].to(device),b['label_valid_mask'].to(device),
+                                 allow_missing_horizons=panel is not None)
             kl=m.switch_loss() if hasattr(m,'switch_loss') else pred.new_zeros(())
             loss=pred+kl
             if not torch.isfinite(loss):raise ValueError('Nonfinite loss')
@@ -148,7 +174,8 @@ def train(identifier,out,device='cuda:0',resume=False,*,lr=None,weight_decay=Non
             opt.step()
             if schedule=='transformer_warmup':scheduler.step()
             logs.append((float(pred.detach()),float(kl.detach())));used+=b['origin_date']
-        if len(used)!=2726 or used!=list(batches.dataset.dates) or len(logs)!=len(batches):
+        expected_origins = len(batches.dataset) if panel is not None else 2726
+        if len(used)!=expected_origins or used!=list(batches.dataset.dates) or len(logs)!=len(batches):
             raise ValueError('TRAIN coverage mismatch')
         metrics,_=evaluate(m,val,device,neutral);score=metrics['primary']
         if schedule=='plateau':
@@ -170,14 +197,18 @@ def train(identifier,out,device='cuda:0',resume=False,*,lr=None,weight_decay=Non
         checkpoint(out/'latest.pt',cp);save(out/'history.json',history)
         print(identifier,epoch,score,'best',best_epoch,flush=True)
     save(out/'history.json',history)
-    save(out/'models_frozen.json',dict(identifier=identifier,best_epoch=best_epoch,checkpoint='best.pt',checkpoint_sha256=sha(out/'best.pt'),selection=cfg['selector'],
-        parameters=sum(v.numel() for v in m.parameters()),trainable_parameters=sum(v.numel() for v in m.parameters() if v.requires_grad),training_seconds=seconds))
+    frozen_manifest = dict(identifier=identifier,best_epoch=best_epoch,checkpoint='best.pt',checkpoint_sha256=sha(out/'best.pt'),selection=cfg['selector'],
+        parameters=sum(v.numel() for v in m.parameters()),trainable_parameters=sum(v.numel() for v in m.parameters() if v.requires_grad),training_seconds=seconds)
+    if panel is not None:
+        frozen_manifest.update(panel=panel_audit, data_dir=str(panel.directory))
+    save(out/'models_frozen.json',frozen_manifest)
     frozen=torch.load(out/'best.pt',map_location='cpu',weights_only=False)
     m.load_state_dict(frozen['model_state_dict'],strict=True)
     if hasattr(m,'set_epoch'):m.set_epoch(best_epoch)
     scores={}
     for split in ('train','val'):
-        scores[split],arrays=evaluate(m,loader(split,neutral),device,neutral,True)
+        evaluation_batches = {'train': batches, 'val': val}[split] if panel is not None else loader(split,neutral)
+        scores[split],arrays=evaluate(m,evaluation_batches,device,neutral,True)
         np.savez_compressed(out/(split+'_predictions.npz'),**arrays)
     save(out/'train_val_metrics.json',scores)
     save(out/'COMPLETE.json',dict(status='COMPLETE',signature=signature,best_epoch=best_epoch,TEST_evaluated=False))
