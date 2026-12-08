@@ -95,17 +95,17 @@ def baseline_train_loader(dataset, batch_size, horizons):
 
 
 def train(identifier,out,device='cuda:0',resume=False,*,lr=None,weight_decay=None,seed=None,
-          data_dir=None,batch_size=None,max_epochs=None):
+          data_dir=None,batch_size=None,max_epochs=None,archived_initial=True):
     root=project_root();cfg=read(root/'configs/project.json');out=Path(out).resolve()
     variants = {'progressive/'+row for row in ROWS} | {'c4v2/'+row for row in V2_MODELS}
     if identifier not in read(root/'configs/registry.json') and identifier not in variants:
         raise ValueError('Unknown stable experiment: '+identifier)
     protocol=training_protocol(identifier,cfg['train'],lr,weight_decay,root=root)
-    if seed is not None:
-        if identifier not in variants:
-            raise ValueError('Custom seeds are supported for paired ablations')
-        protocol['seed']=seed
     neutral = identifier.startswith('baselines/')
+    if seed is not None:
+        if identifier not in variants and not (neutral and not archived_initial):
+            raise ValueError('Custom seeds require a paired ablation or a fresh baseline initialization')
+        protocol['seed']=seed
     if data_dir is not None and batch_size is None and not neutral:
         batch_size = 4
     for name, value in (('batch_size', batch_size), ('max_epochs', max_epochs)):
@@ -133,7 +133,7 @@ def train(identifier,out,device='cuda:0',resume=False,*,lr=None,weight_decay=Non
             batches=loader('train',batch_size=protocol['batch_size'])
         val=loader('val',neutral)
         data_audit = audit_train_val_files()
-    m=build(identifier,initial=True,device=device,seed=protocol['seed'],**model_options)
+    m=build(identifier,initial=archived_initial,device=device,seed=protocol['seed'],**model_options)
     seed_all(protocol['seed'])
     opt,scheduler=make_optimizer(m,protocol)
     schedule=protocol.get('scheduler','plateau')
