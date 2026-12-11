@@ -30,7 +30,15 @@
 - PortBench 股票候选池来自当前发布的回顾性样本，对应用于市场表现外推时须考虑成分股存活偏差。FRED 文件为固定快照，缺少首次发布版本记录。期货跨地区合约以归档日期对齐，具体的逐合约发布日期仍以来源记录为准。
 - MSGNet 接收 43 个期货节点和 4 个股票及债券摘要节点。本面板的 47 个节点使用适配后的 48 维潜在表示，按 8 个注意力头的整数倍补足宽度。其训练配置沿用项目原有的 MSGNet 配置。[MSGNet 原始实现](https://github.com/YoZhibo/MSGNet/blob/main/models/MSGNet.py)
 
-在项目根目录重建面板需要 NumPy、pandas 和 PyTorch。提供新的输出目录即可生成独立副本。
+服务器可以直接下载并处理。在项目根目录用训练环境执行以下命令。需要 NumPy、pandas 和 PyTorch。
+
+```bash
+nohup python -u tools/fetch_prepare_portbench.py >> portbench_prepare.log 2>&1 </dev/null &
+```
+
+该入口按两份下载清单锁定版本和 SHA-256。已校验的文件会在重跑时复用。PortBench 主站下载失败时会尝试镜像，镜像文件按同一清单校验。源文件全部齐备后自动生成 `processed/v1` 并运行面板审计。用 `tail -f portbench_prepare.log` 查看进度。若进程中断，可重跑同一命令。
+
+如果源文件已经齐备，也可以指定一个新的输出目录来重建独立副本。
 
 ```bash
 python tools/prepare_portbench_pysystemtrade.py --output datasets/portbench_pysystemtrade/processed/rebuild_v1
