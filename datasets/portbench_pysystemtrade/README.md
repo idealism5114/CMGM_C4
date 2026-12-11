@@ -40,6 +40,8 @@ nohup python -u tools/fetch_prepare_portbench.py >> portbench_prepare.log 2>&1 <
 
 如果源文件已经齐备，也可以指定一个新的输出目录来重建独立副本。
 
+pysystemtrade 发布的 `adjusted_prices_csv/` 是对照归档。训练使用 `multiple_prices_csv/` 的带合约编号报价重建收益链，因此仅缺少前者时，可以直接运行 `python tools/prepare_portbench_pysystemtrade.py` 生成默认面板。构建器仍校验训练所需文件，并在 `AUDIT.json` 的 `missing_reference_files` 记录缺少的归档。
+
 ```bash
 python tools/prepare_portbench_pysystemtrade.py --output datasets/portbench_pysystemtrade/processed/rebuild_v1
 ```

@@ -269,6 +269,11 @@ def write_json(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
 
+def is_reference_only(source_name, filename):
+    # Features and labels are rebuilt from contract-identified multiple prices.
+    return source_name == "pysystemtrade" and filename.startswith("data/futures/adjusted_prices_csv/")
+
+
 def build(source, destination):
     sys.path.insert(0, str(ROOT / "src"))
     from cmgm_c4.common import read, sha
@@ -277,13 +282,20 @@ def build(source, destination):
     if destination.exists():
         raise FileExistsError(f"Output already exists: {destination}")
     inventory = read(source / "DOWNLOAD_COVERAGE.json")
+    missing_references = []
     for name in ("portbench", "pysystemtrade"):
         manifest = read(source / (name.upper() + "_DOWNLOAD.json"))
         assert not manifest["failures"] and inventory[name]["revision"] == manifest["revision"]
         for item in manifest["files"]:
-            path = source / "raw" / name / item["path"]
+            filename = item["path"]
+            path = source / "raw" / name / filename
+            if is_reference_only(name, filename) and not path.exists():
+                missing_references.append(f"{name}/{filename}")
+                continue
             if not path.is_file() or path.stat().st_size != item["bytes"] or sha(path) != item["sha256"]:
                 raise ValueError(f"Frozen source file changed: {path}")
+    if missing_references:
+        print(f"已验证训练所需源文件，缺少 {len(missing_references)} 个参考归档。", flush=True)
     pb = source / "raw/portbench"
     pst = source / "raw/pysystemtrade/data/futures"
     dates = calendar(pb)
@@ -374,7 +386,8 @@ def build(source, destination):
                     assert tuple(data["X"].shape) == (20, len(targets)+4 if neutral else len(assets), x.shape[-1])
                     assert tuple(data["Y"].shape) == (len(HORIZONS), len(targets))
         audit = dict(status="PASS", shape=shape, scalers_fitted_on_train=True,
-                     train_prefix_features_equal=True, source_files_hash_verified=True,
+                     train_prefix_features_equal=True, required_source_files_hash_verified=True,
+                     source_files_hash_verified=not missing_references, missing_reference_files=missing_references,
                      label_recomputed_from_daily_links=True, label_boundaries_verified=True,
                      read_verified=["ST", "Deep V3"], training_audit=panel.training_audit(),
                      roll_events=len(rolls), valid_roll_events=sum(row["return_1"] is not None for row in rolls))

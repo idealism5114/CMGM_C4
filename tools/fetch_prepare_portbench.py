@@ -37,7 +37,10 @@ def matches(path, item):
 
 
 def source_jobs(source, inventory):
+    from prepare_portbench_pysystemtrade import is_reference_only
+
     jobs = {}
+    reference_paths = set()
     for name in SOURCES:
         manifest = read_json(source / f"{name.upper()}_DOWNLOAD.json")
         entries = manifest["files"]
@@ -55,7 +58,9 @@ def source_jobs(source, inventory):
                     or manifest["revision"] not in url.path.split("/")):
                 raise ValueError(f"下载清单包含无效路径或源地址：{item['path']}")
             jobs[path] = item
-    return jobs
+            if is_reference_only(name, item["path"]):
+                reference_paths.add(path)
+    return jobs, reference_paths
 
 
 def requests_for(item):
@@ -105,7 +110,7 @@ def fetch(path, item):
         partial.unlink(missing_ok=True)
 
 
-def fetch_all(jobs):
+def fetch_all(jobs, reference_paths=()):
     print(f"正在下载或核验 {len(jobs)} 个冻结源文件。可重复运行此命令补齐缺失文件。", flush=True)
     downloaded = 0
     remaining = jobs
@@ -130,7 +135,10 @@ def fetch_all(jobs):
             if round_number < DOWNLOAD_ROUNDS:
                 print(f"5 秒后自动重试 {len(remaining)} 个失败文件。", flush=True)
                 sleep(5)
-    raise ValueError(f"仍有 {len(remaining)} 个文件未能校验。可重跑同一命令继续补齐。")
+    missing_required = remaining.keys() - set(reference_paths)
+    if missing_required:
+        raise ValueError(f"仍有 {len(missing_required)} 个训练所需文件未能校验。可重跑同一命令继续补齐。")
+    print(f"缺少 {len(remaining)} 个参考归档，继续构建训练面板。", flush=True)
 
 
 def fetch_and_prepare(source, output):
@@ -140,7 +148,7 @@ def fetch_and_prepare(source, output):
     from cmgm_c4.data.panel import MarketPanel
 
     inventory = read_json(source / "DOWNLOAD_COVERAGE.json")
-    jobs = source_jobs(source, inventory)
+    jobs, reference_paths = source_jobs(source, inventory)
     locks = source / "raw"
     locks.mkdir(parents=True, exist_ok=True)
     with (locks / ".portbench_fetch.lock").open("a") as lock:
@@ -158,8 +166,8 @@ def fetch_and_prepare(source, output):
                 raise ValueError(f"已有面板的协议或指纹不一致，请指定新的 --output：{output}")
             print(f"已通过面板校验：{output}", flush=True)
             return
-        fetch_all(jobs)
-        print("源文件齐全，开始构建训练面板。", flush=True)
+        fetch_all(jobs, reference_paths)
+        print("训练所需源文件齐全，开始构建训练面板。", flush=True)
         build(source, output)
 
 
