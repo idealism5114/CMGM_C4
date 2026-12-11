@@ -36,7 +36,7 @@
 nohup python -u tools/fetch_prepare_portbench.py >> portbench_prepare.log 2>&1 </dev/null &
 ```
 
-该入口按两份下载清单锁定版本和 SHA-256。已校验的文件会在重跑时复用。PortBench 主站下载失败时会尝试镜像，镜像文件按同一清单校验。源文件全部齐备后自动生成 `processed/v1` 并运行面板审计。用 `tail -f portbench_prepare.log` 查看进度。若进程中断，可重跑同一命令。
+该入口按两份下载清单锁定版本和 SHA-256。已校验的文件会在重跑时复用。PortBench 主站下载失败时会尝试镜像，pysystemtrade 的 Raw 下载失败时会按文件哈希请求 GitHub 官方 Blob API。每轮结束后会自动重试失败项，所有下载统一校验。源文件全部齐备后自动生成 `processed/v1` 并运行面板审计。用 `tail -f portbench_prepare.log` 查看进度。若进程中断，可重跑同一命令。
 
 如果源文件已经齐备，也可以指定一个新的输出目录来重建独立副本。
 

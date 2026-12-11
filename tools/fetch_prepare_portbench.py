@@ -8,7 +8,7 @@ from http.client import HTTPException
 import json
 from pathlib import Path
 import sys
-from time import time_ns
+from time import sleep, time_ns
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
@@ -18,6 +18,8 @@ DATA = ROOT / "datasets/portbench_pysystemtrade"
 SOURCES = ("portbench", "pysystemtrade")
 HOSTS = {"portbench": "huggingface.co", "pysystemtrade": "raw.githubusercontent.com"}
 BLOCK_SIZE = 1024 * 1024
+REQUEST_TIMEOUT = 45
+DOWNLOAD_ROUNDS = 2
 
 
 def read_json(path):
@@ -56,15 +58,22 @@ def source_jobs(source, inventory):
     return jobs
 
 
-def urls_for(source_url):
+def requests_for(item):
+    source_url = item["source"]
     # A fresh query can avoid an expired cached Hugging Face redirect.
     suffix = ("&" if "?" in source_url else "?") + f"download_retry={time_ns()}"
-    yield source_url
-    if urlsplit(source_url).netloc == HOSTS["portbench"]:
+    source = urlsplit(source_url)
+    headers = {"User-Agent": "CMGM-C4/PortBench-ST", "Accept-Encoding": "identity"}
+    yield Request(source_url, headers=headers)
+    if source.netloc == HOSTS["portbench"]:
         mirror = source_url.replace("https://huggingface.co/", "https://hf-mirror.com/", 1)
-        yield mirror
-        yield mirror + suffix
-    yield source_url + suffix
+        yield Request(mirror, headers=headers)
+        yield Request(mirror + suffix, headers=headers)
+    elif source.netloc == HOSTS["pysystemtrade"]:
+        _, owner, repo, *_ = source.path.split("/")
+        blob = f"https://api.github.com/repos/{owner}/{repo}/git/blobs/{item['upstream']}"
+        yield Request(blob, headers={**headers, "Accept": "application/vnd.github.raw+json"})
+    yield Request(source_url + suffix, headers=headers)
 
 
 def fetch(path, item):
@@ -74,13 +83,11 @@ def fetch(path, item):
     partial = path.with_name(path.name + ".part")
     errors = []
     try:
-        for url in urls_for(item["source"]):
+        for request in requests_for(item):
             try:
-                request = Request(url, headers={"User-Agent": "CMGM-C4/PortBench-ST",
-                                                "Accept-Encoding": "identity"})
                 digest = hashlib.sha256()
                 size = 0
-                with urlopen(request, timeout=20) as reply, partial.open("wb") as stream:
+                with urlopen(request, timeout=REQUEST_TIMEOUT) as reply, partial.open("wb") as stream:
                     for chunk in iter(lambda: reply.read(BLOCK_SIZE), b""):
                         size += len(chunk)
                         if size > item["bytes"]:
@@ -92,29 +99,38 @@ def fetch(path, item):
                 partial.replace(path)
                 return True
             except (OSError, HTTPException, ValueError) as exc:
-                errors.append(f"{urlsplit(url).hostname} ({exc})")
+                errors.append(f"{urlsplit(request.full_url).hostname} ({exc})")
         raise ValueError(f"{item['path']} 下载失败：{'；'.join(errors)}")
     finally:
         partial.unlink(missing_ok=True)
 
 
 def fetch_all(jobs):
-    total = len(jobs)
-    print(f"正在下载或核验 {total} 个冻结源文件。可重复运行此命令补齐缺失文件。", flush=True)
+    print(f"正在下载或核验 {len(jobs)} 个冻结源文件。可重复运行此命令补齐缺失文件。", flush=True)
     downloaded = 0
-    failures = []
-    with ThreadPoolExecutor(max_workers=6) as pool:
-        pending = [pool.submit(fetch, path, item) for path, item in jobs.items()]
-        for done, future in enumerate(as_completed(pending), 1):
-            try:
-                downloaded += future.result()
-            except (OSError, ValueError) as exc:
-                failures.append(str(exc))
-                print(str(exc), file=sys.stderr, flush=True)
-            if done % 25 == 0 or done == total:
-                print(f"{done}/{total} 已检查，新增 {downloaded}，失败 {len(failures)}。", flush=True)
-    if failures:
-        raise ValueError(f"有 {len(failures)} 个文件未能校验。修复网络后重跑同一命令。")
+    remaining = jobs
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for round_number in range(1, DOWNLOAD_ROUNDS + 1):
+            retry = {}
+            total = len(remaining)
+            pending = {pool.submit(fetch, path, item): (path, item) for path, item in remaining.items()}
+            for done, future in enumerate(as_completed(pending), 1):
+                try:
+                    downloaded += future.result()
+                except (OSError, ValueError) as exc:
+                    path, item = pending[future]
+                    retry[path] = item
+                    print(str(exc), file=sys.stderr, flush=True)
+                if done % 25 == 0 or done == total:
+                    print(f"第 {round_number} 轮 {done}/{total} 已检查，累计新增 {downloaded}，"
+                          f"本轮失败 {len(retry)}。", flush=True)
+            if not retry:
+                return
+            remaining = retry
+            if round_number < DOWNLOAD_ROUNDS:
+                print(f"5 秒后自动重试 {len(remaining)} 个失败文件。", flush=True)
+                sleep(5)
+    raise ValueError(f"仍有 {len(remaining)} 个文件未能校验。可重跑同一命令继续补齐。")
 
 
 def fetch_and_prepare(source, output):
