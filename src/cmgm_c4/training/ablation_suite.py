@@ -27,10 +27,11 @@ def make_protocol(allow_test):
     old=read(root/REFERENCE/'PREREGISTERED_PROTOCOL.json')
     if old['dataset_sha256']!=cfg['dataset_manifest_sha256'] or old['selector']!=cfg['selector']:
         raise ValueError('HPO reference uses different data or selection')
-    # The HPO snapshot pins its trainer. The current shared trainer now supports
-    # baseline profiles, while C4 is still checked against frozen predictions.
+    # The snapshot pins the original trainer and CLI. This suite calls train()
+    # directly with archived float32 data and checks C4 against frozen predictions.
+    # The panel-only missing-horizon option in common.py stays off on this path.
     updated_paths={'src/cmgm_c4/training/train.py','src/cmgm_c4/reporting.py','src/cmgm_c4/data/dataset.py',
-                   'src/cmgm_c4/factory.py'}
+                   'src/cmgm_c4/factory.py','src/cmgm_c4/cli.py','src/cmgm_c4/common.py'}
     for rel,h in old['source_hashes'].items():
         source=root/REFERENCE/'source_snapshot'/Path(rel).relative_to('src')
         if sha(source)!=h or (rel not in updated_paths and sha(root/rel)!=h):

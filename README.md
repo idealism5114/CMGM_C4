@@ -70,28 +70,32 @@ runs/              以后显式启动的新训练输出
 
 已有汇总：[ALL_RESULTS.csv](reports/existing_experiments/ALL_RESULTS.csv)、[VAL_RANKING.csv](reports/existing_experiments/VAL_RANKING.csv)、[历史 TEST_RANKING.csv](reports/existing_experiments/TEST_RANKING.csv)。Full C4 在主模型与消融表各出现一次，不是两次独立实验。
 
-## 以后重新训练
+## 默认国内训练数据
 
-以下命令需要用户主动执行，本次未执行。默认加载匹配的**未训练初始状态**，不会把 best checkpoint 当作初始化。
+自 2026-12-09 起，`run.py train` 和 `cmgm-c4 train` 默认读取 `CHINA_RESEARCH23_FUTURES_COVERAGE_V1`。目标槽位中 LU、SC、PG、SN 已分别替换为 RU、TA、L、P。按原日历和划分，训练期 5 日有效标签从 51,939 增至 58,342。默认面板路径和指纹见 [configs/default_training_data.json](configs/default_training_data.json)，覆盖情况见[数据审计](datasets/china_market/futures_coverage_v1/REPORT.md)。
+
+`train` 省略 `--execute` 时检查当前面板并显示商品顺序。新面板的模型从未训练初值开始，主模型与单个消融默认用 batch 64，baseline 使用自身配置。使用 `--archived-data` 发起原 23 品种的复现实验。`--data-dir` 可显式传入其他已构建的市场面板。已有 checkpoint 和 `ablate.sh`、历史消融、历史 baseline 批量对照沿用归档口径。新面板目前包含 TRAIN 和 VAL。
 
 ```bash
+# 核查默认数据，无参数更新
+../.venv/bin/python run.py train --output runs/china_futures_coverage_v1/full_seed42
 # 主模型
-../.venv/bin/python run.py train --model c4v2/full --output runs/c4v2_full_seed42 --device cuda:0 --execute
+../.venv/bin/python run.py train --model c4v2/full --output runs/china_futures_coverage_v1/full_seed42 --device cuda:0 --execute
 # baseline 示例；其余名称通过 list 查看
-../.venv/bin/python run.py train --model baselines/GRU --output runs/gru_seed42_01 --device cuda:0 --execute
+../.venv/bin/python run.py train --model baselines/GRU --output runs/china_futures_coverage_v1/gru_seed42 --device cuda:0 --execute
 # 消融示例
-../.venv/bin/python run.py train --model ablations/no_adaptive_graph --output runs/no_adaptive_graph_seed42_01 --device cuda:0 --execute
+../.venv/bin/python run.py train --model c4v2/no_temporal --output runs/china_futures_coverage_v1/no_temporal_seed42 --device cuda:0 --execute
 # 中断恢复：相同代码/协议/数据，保留原运行目录
-../.venv/bin/python run.py train --model c4v2/full --output runs/c4v2_full_seed42 --device cuda:0 --execute --resume
+../.venv/bin/python run.py train --model c4v2/full --output runs/china_futures_coverage_v1/full_seed42 --device cuda:0 --execute --resume
 ```
 
 训练只访问 TRAIN/VAL。完成后保存 best/latest、optimizer/scheduler/RNG/history、最佳模型的 TRAIN/VAL 预测和指标；不自动进入 TEST。新训练只能写入本目录的 `runs/` 或目录外的新路径，不能覆盖迁移档案。
 
 ```bash
 # 对完成的新训练结果汇总
-../.venv/bin/python run.py summarize --runs-dir runs --output reports/new_runs_01
+../.venv/bin/python run.py summarize --runs-dir runs/china_futures_coverage_v1 --output reports/new_runs_01
 # 使用新训练正式冻结的 best checkpoint 评价 VAL
-../.venv/bin/python run.py evaluate --run-dir runs/c4_seed42_01 --split val --device cuda:0 --output runs/new_c4_val_01
+../.venv/bin/python run.py evaluate --run-dir runs/china_futures_coverage_v1/full_seed42 --split val --device cuda:0 --output runs/new_c4_val_01
 ```
 
 TEST 另需显式 `--split test --allow-test`。该开关仅提供以后用户授权后的手动入口，本次未调用。

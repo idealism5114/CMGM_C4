@@ -1,0 +1,5 @@
+old,new,old_train_5d,new_train_5d,old_val_5d,new_val_5d,new_later_source_dates,later_calendar_dates
+LU,RU,611,2688,479,473,424,424
+SC,TA,1150,2675,479,479,424,424
+PG,L,667,2676,479,479,424,424
+SN,P,1866,2658,473,479,424,424

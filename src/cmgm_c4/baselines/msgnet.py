@@ -16,13 +16,14 @@ def sample_fft(x,k):
 
 class ScaleGraph(nn.Module):
     """Official latent-to-node graph mapping, MixHop and residual graph refinement."""
-    def __init__(self,num_nodes=28):
+    def __init__(self,num_nodes=28,width=32):
         super().__init__();self.num_nodes=num_nodes
-        if not 1 <= num_nodes <= 32:raise ValueError("MSGNet latent-to-node kernel requires 1..32 neutral nodes")
+        if not 1 <= num_nodes <= width:
+            raise ValueError("MSGNet requires at least as many latent coordinates as neutral nodes")
         self.nodevec1=nn.Parameter(torch.randn(num_nodes,10));self.nodevec2=nn.Parameter(torch.randn(10,num_nodes))
-        self.start=nn.Conv2d(1,32,(32-num_nodes+1,1))
+        self.start=nn.Conv2d(1,32,(width-num_nodes+1,1))
         self.mix=nn.Conv2d(3*32,32,1)
-        self.end=nn.Conv2d(32,20,(1,20));self.linear=nn.Linear(num_nodes,32);self.norm=nn.LayerNorm(32)
+        self.end=nn.Conv2d(32,20,(1,20));self.linear=nn.Linear(num_nodes,width);self.norm=nn.LayerNorm(width)
 
     def adjacency(self):return F.relu(self.nodevec1@self.nodevec2).softmax(-1)
 
@@ -38,12 +39,12 @@ class ScaleGraph(nn.Module):
 
 
 class ScaleAttention(nn.Module):
-    def __init__(self):
+    def __init__(self,width=32,heads=8):
         super().__init__()
-        self.attention=nn.MultiheadAttention(32,8,dropout=.1,batch_first=True)
-        self.ffn=nn.Sequential(nn.Linear(32,64),nn.GELU(),nn.Dropout(.1),nn.Linear(64,32),nn.Dropout(.1))
-        self.dropout=nn.Dropout(.1);self.norm1=nn.LayerNorm(32);self.norm2=nn.LayerNorm(32)
-        self.outnorm=nn.LayerNorm(32)
+        self.attention=nn.MultiheadAttention(width,heads,dropout=.1,batch_first=True)
+        self.ffn=nn.Sequential(nn.Linear(width,64),nn.GELU(),nn.Dropout(.1),nn.Linear(64,width),nn.Dropout(.1))
+        self.dropout=nn.Dropout(.1);self.norm1=nn.LayerNorm(width);self.norm2=nn.LayerNorm(width)
+        self.outnorm=nn.LayerNorm(width)
 
     def forward(self,x):
         # Canonical within-period causal attention; full-window FFT itself is not prefix causal.
@@ -56,19 +57,23 @@ class ScaleAttention(nn.Module):
 class MSGNetCore(nn.Module):
     def __init__(self,num_nodes=28):
         super().__init__();self.top_k=3;self.num_nodes=num_nodes
+        heads = 8
+        self.width = max(32, math.ceil(num_nodes / heads) * heads)
+        width = self.width
         # Canonical value embedding and absolute positions, no timestamp covariates.
-        self.embedding=nn.Conv1d(num_nodes,32,3,padding=1,padding_mode='circular',bias=False)
+        self.embedding=nn.Conv1d(num_nodes,width,3,padding=1,padding_mode='circular',bias=False)
         nn.init.kaiming_normal_(self.embedding.weight,mode='fan_in',nonlinearity='leaky_relu')
-        pos=torch.arange(20).float()[:,None];freq=torch.exp(torch.arange(0,32,2)*(-math.log(10000.)/32))
-        pe=torch.zeros(20,32);pe[:,0::2]=torch.sin(pos*freq);pe[:,1::2]=torch.cos(pos*freq)
+        pos=torch.arange(20).float()[:,None];freq=torch.exp(torch.arange(0,width,2)*(-math.log(10000.)/width))
+        pe=torch.zeros(20,width);pe[:,0::2]=torch.sin(pos*freq);pe[:,1::2]=torch.cos(pos*freq)
         self.register_buffer('position',pe);self.dropout=nn.Dropout(.1)
-        self.graphs=nn.ModuleList([ScaleGraph(num_nodes) for _ in range(3)])
-        self.attentions=nn.ModuleList([ScaleAttention() for _ in range(3)])
-        self.norm=nn.LayerNorm(32);self.output_projection=nn.Linear(32,num_nodes)
+        self.graphs=nn.ModuleList([ScaleGraph(num_nodes,width) for _ in range(3)])
+        self.attentions=nn.ModuleList([ScaleAttention(width,heads) for _ in range(3)])
+        self.norm=nn.LayerNorm(width);self.output_projection=nn.Linear(width,num_nodes)
         self.horizon_head=nn.Linear(20,4);self.output_dropout=nn.Dropout(.1)
 
     def forward(self,x):
-        if x.shape[1:]!=(20,self.num_nodes):raise ValueError('MSGNet expects B,20,28')
+        if x.shape[1:]!=(20,self.num_nodes):raise ValueError(f'MSGNet expects B,20,{self.num_nodes}')
+        width = self.width
         h=self.dropout(self.embedding(x.transpose(1,2)).transpose(1,2)+self.position)
         frequencies,amplitudes=sample_fft(h,self.top_k);periods=torch.div(20,frequencies,rounding_mode='floor')
         paths=[]
@@ -78,7 +83,7 @@ class MSGNetCore(nn.Module):
             for period in torch.unique(periods[:,rank]).tolist():
                 indices=torch.where(periods[:,rank]==period)[0];group=g.index_select(0,indices)
                 length=math.ceil(20/period)*period;group=F.pad(group,(0,0,0,length-20))
-                v=attention(group.reshape(-1,period,32)).reshape(len(indices),length,32)[:,:20]
+                v=attention(group.reshape(-1,period,width)).reshape(len(indices),length,width)[:,:20]
                 result=result.index_copy(0,indices,v)
             paths.append(result)
         weights=amplitudes.softmax(-1)

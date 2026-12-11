@@ -9,7 +9,7 @@ import duckdb
 import numpy as np
 import pandas as pd
 
-from _triweave_features import KINDS, feature_panel, registry, transform
+from _triweave_features import KINDS, TrainScaler, chained_index, feature_panel, registry, transform
 from build_us_futures_targets import DESTINATION as CONTRACTS, INPUT, SYMBOLS
 from prepare_us_market import HORIZONS, PREPARED, ROOT, calendar_hash, literal, parquet
 
@@ -72,23 +72,6 @@ def stock_blocks(db, dates, prepared):
             aligned["valid"][day, j] = True
             aligned["age_days"][day, j] = 0.
         yield assets, aligned, {}
-
-
-def chained_index(daily_returns, observed):
-    """Seed an index at a usable quote, restarting after missing links."""
-    levels = np.full(len(observed), np.nan)
-    segments = np.full(len(observed), -1, dtype=np.int32)
-    segment = -1
-    for i in np.flatnonzero(observed):
-        change = daily_returns[i]
-        linked = i > 0 and observed[i - 1] and np.isfinite(change) and change > -1.
-        if linked:
-            levels[i] = levels[i - 1] * (1. + change)
-        else:
-            segment += 1
-            levels[i] = 1.
-        segments[i] = segment
-    return levels, segments
 
 
 def asof_positions(dates, observed, available):
@@ -209,51 +192,6 @@ def futures_block(db, dates, raw, active_path, active_source):
                 aligned[name][:, j] = rows[column]
         aligned["age_days"][aligned["valid"][:, j], j] = 0.
     return assets, aligned, {}
-
-
-class TrainScaler:
-    """Pool TRAIN observations by economic type and feature in asset blocks."""
-    def __init__(self, epsilon, minimum_count):
-        self.epsilon = epsilon
-        self.minimum_count = minimum_count
-        self.moments = {
-            (kind, r["index"]): (0, 0., 0.)
-            for kind in KINDS for r in registry() if kind in r["economic_type"]
-        }
-
-    def add(self, kind, values, valid):
-        for k in range(values.shape[-1]):
-            samples = values[..., k][valid[..., k]]
-            if not len(samples):
-                continue
-            n, mean, m2 = self.moments[kind, k]
-            batch_mean = float(samples.mean())
-            batch_m2 = float(np.square(samples - batch_mean).sum())
-            new_count = n + len(samples)
-            delta = batch_mean - mean
-            self.moments[kind, k] = (
-                new_count, mean + delta * len(samples) / new_count,
-                m2 + batch_m2 + delta ** 2 * n * len(samples) / new_count,
-            )
-
-    def params(self):
-        result = []
-        features = registry()
-        for (kind, k), (count, mean, m2) in self.moments.items():
-            std = float(np.sqrt(m2 / count)) if count else 0.
-            constant = bool(count and std == 0.)
-            floor = std < self.epsilon
-            insufficient = count < self.minimum_count
-            result.append(dict(
-                economic_type=kind, feature_name=features[k]["feature_name"], feature_index=k,
-                valid_train_count=count, mean_train=mean, std_train=std,
-                effective_scale=1. if floor else std, constant_flag=constant,
-                unit_scale_flag=floor, insufficient_train_support=insufficient,
-                statuses=(["CONSTANT_FEATURE"] if constant else [])
-                + (["UNIT_SCALE_FOR_NEAR_CONSTANT"] if floor else [])
-                + (["INSUFFICIENT_TRAIN_SUPPORT"] if insufficient else []),
-            ))
-        return result
 
 
 def write_json(path, value):

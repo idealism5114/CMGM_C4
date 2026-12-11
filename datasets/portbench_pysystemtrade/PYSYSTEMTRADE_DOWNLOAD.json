@@ -1,0 +1,2254 @@
+{
+  "repository": "https://github.com/pst-group/pysystemtrade",
+  "revision": "bbf5cf823e16be1cca27493a94099eb8cf33f6e7",
+  "instrument_selection": [
+    "Ags",
+    "Metals",
+    "OilGas"
+  ],
+  "excluded_crypto": true,
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 35140,
+      "sha256": "b98fbb37db5b23bc5cfdcd16793206a5a7120a7b01f75374e5e0888376e4691c",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/LICENSE",
+      "upstream": "30ace6a87310f143f38bc99a5b22a0f6ae231718",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/ALUMINIUM.csv",
+      "bytes": 167334,
+      "sha256": "973481c839b20b630e93bcf4ebe9d01467235600750b82b7a56cbcc21c80034c",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/ALUMINIUM.csv",
+      "upstream": "080e2796976c70f3a2ddf317c69fa026aeea8a57",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/ALUMINIUM_LME.csv",
+      "bytes": 61503,
+      "sha256": "b6f7ca3bd0ca65578a4ddfec4a5e11684bffd5abf78d5159699602c7daedde9f",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/ALUMINIUM_LME.csv",
+      "upstream": "bbbb5dc426a0b6f8cd8e0f932a98765b1916f624",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/BBCOMM.csv",
+      "bytes": 559175,
+      "sha256": "55b9a9920256197b2e4e7380a09259e199475e1da3ce87ad2d85c0082a947ae2",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/BBCOMM.csv",
+      "upstream": "73c38de32d5158fce469be027a18d549d78d0319",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/BRENT-LAST.csv",
+      "bytes": 213082,
+      "sha256": "96274fe699eb4b66531a84f0895e08c4403cee6911144f105ba20ed2164e006c",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/BRENT-LAST.csv",
+      "upstream": "c637b33d1aea5ddc5980ed8f4071313980e2c322",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/BRENT_W.csv",
+      "bytes": 2496404,
+      "sha256": "f30b70bace00a19237e45eb1f3f43b11be8d6646556fe247fbf87ab6a91156af",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/BRENT_W.csv",
+      "upstream": "32ad88509c87458456f8f03c2cd632b591107327",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/BUTTER.csv",
+      "bytes": 686199,
+      "sha256": "1f506df8a55599a7c6c2d7ed021049f02092694d33d371c8402d4a00f23f28f2",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/BUTTER.csv",
+      "upstream": "ccbeb78caf671b52b1f4ed8fd0633e102501fe4c",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/CANOLA.csv",
+      "bytes": 1930548,
+      "sha256": "368aeb16243c464d4f756d14f7d5fad4c356a3930450689779e71e669c9c3d75",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/CANOLA.csv",
+      "upstream": "0f25b1fe9e63b3f30b72c049fa5da348ba8da430",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/CHEESE.csv",
+      "bytes": 801983,
+      "sha256": "e1bd5ec066be33840bd12d7fe8dfb5d9c459941afb3e7205afc89201c8b06175",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/CHEESE.csv",
+      "upstream": "84b5e74a0527e9d0c46bfdbff4a2c36c92bf5c2c",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/COAL-GEORDIE.csv",
+      "bytes": 220330,
+      "sha256": "46d95b7a6a958e74d62111617e7c2d79c8225c3cefab01a3a4f2323737cd8d0a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/COAL-GEORDIE.csv",
+      "upstream": "c5a72ca642657a027bbd3f3450df8cc1bca1ee72",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/COAL.csv",
+      "bytes": 434097,
+      "sha256": "8643a57ab0674cc04afc20fab2396aafcb18fd57ee7ec896a2dd7b0ef2aab4f0",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/COAL.csv",
+      "upstream": "b3279935f81192ce6a7ef0054b13846201c56d35",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/COCOA.csv",
+      "bytes": 1072319,
+      "sha256": "acc8ac18fdde2a89beda87ce32a5fe3d2406a4c762b70cbac46dd07bd794543e",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/COCOA.csv",
+      "upstream": "43b057266bb02b2a6b2ef14e294925ae196f65ba",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/COCOA_LDN.csv",
+      "bytes": 792789,
+      "sha256": "c60e2493e553bc61a38e86e5458edd9ab357739d665de4848ee684cf2a3ad9a3",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/COCOA_LDN.csv",
+      "upstream": "7d47c9641998605ed403cda7dd96a3e6e11c3669",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/COFFEE.csv",
+      "bytes": 211504,
+      "sha256": "db79c35ac8a2e338c5efc400d49a0deb650afd88aee97b57fa11c6f8be63ffd7",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/COFFEE.csv",
+      "upstream": "88834766d83a3b786e66ab902ba7303b0f37a2ee",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/COPPER-micro.csv",
+      "bytes": 1972940,
+      "sha256": "53c480db4734f915e66ddce8dad6da8813a35a543371040a6e4901c6383d73c2",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/COPPER-micro.csv",
+      "upstream": "93b18bc28bb7f351e4af3feac4e42832ab14868d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/COPPER-mini.csv",
+      "bytes": 900735,
+      "sha256": "803dc3dc3d42bbc3f991de485a7f2899e16a8e21be29e39b695245ae679058e2",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/COPPER-mini.csv",
+      "upstream": "f612fc56a68e82655cdd61e2b5ab96089defd37d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/COPPER.csv",
+      "bytes": 1802249,
+      "sha256": "2944c5130d66043f871525bc4091eb08c5101db338c013244c7ddb5533b3537a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/COPPER.csv",
+      "upstream": "78187ea3786ad39b180d999da3e13a532f5a2985",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/COPPER_LME.csv",
+      "bytes": 63491,
+      "sha256": "db4f5fac5b2dd44a7645590c00f3f5ea7708e2d3503d3cf926ca5f5a6cd2eba2",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/COPPER_LME.csv",
+      "upstream": "82f778186c063a1287eb85f94ebf125666479141",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/CORN.csv",
+      "bytes": 988145,
+      "sha256": "f8b59d6fc0a75cd016a42ec70964110a9266f56eba3b40e52e89445bc55fd3f8",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/CORN.csv",
+      "upstream": "1aa84b675dce3d7c3399b178e6248b99003f4f7c",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/CORN_mini.csv",
+      "bytes": 971930,
+      "sha256": "f3b3785ef3696b83e6f81ba32e0b89ac1ebd3b63dea5e279e43dcf6923dbce42",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/CORN_mini.csv",
+      "upstream": "8ae7cbd5e592961b4817581c31a7cdbb2a17d5b3",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/COTTON.csv",
+      "bytes": 168135,
+      "sha256": "763feb3138dc503a1d1852a5f00331eb357591f5f4af1f312e3c203e3cbcd682",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/COTTON.csv",
+      "upstream": "0078df9ca6f914bd71b8657e0c1ed3a97b194f4e",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/COTTON2.csv",
+      "bytes": 2261436,
+      "sha256": "e702b11ffb7b9ce470cd453ad2095379a8ecf55e25431430f6313f1b1aaf9a76",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/COTTON2.csv",
+      "upstream": "fe7604f77203597b39c6a8b248ecd20ff940deb9",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/CRUDE_ICE.csv",
+      "bytes": 2326607,
+      "sha256": "09f7277a047ab55b22c7e8a7638cb45ada39550264ba37e76a0aca424ec8e24e",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/CRUDE_ICE.csv",
+      "upstream": "7ebb952299da3f30b48f1bbd3df2fc2028129cec",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/CRUDE_W.csv",
+      "bytes": 1547312,
+      "sha256": "10dcfbdd9ee3f9757cd1eaa4e45f62f33f0e405b7130327ca5cfd8633c87646c",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/CRUDE_W.csv",
+      "upstream": "d50ccdc9b9028ee12deb06339dc4c970af1e07bd",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/CRUDE_W_micro.csv",
+      "bytes": 1115003,
+      "sha256": "4a20fb412b49399ed65fa6bded1ea6c727a02f8f8b3bd89af04ecbee29666241",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/CRUDE_W_micro.csv",
+      "upstream": "88ce76ed3f650733873d08080c6004ec7a7bb4c4",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/CRUDE_W_mini.csv",
+      "bytes": 1127036,
+      "sha256": "3db1c4090724861b1cd9598c968033120c20fac15c2414a097d358e49ccbc442",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/CRUDE_W_mini.csv",
+      "upstream": "db205bd42e2d161b122114ca09af3070f7ae89fc",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/ETHANOL.csv",
+      "bytes": 177136,
+      "sha256": "698a660b23bbb3d89020ff18331bb8262063128fe4800c268a843ab8ef95d25b",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/ETHANOL.csv",
+      "upstream": "050a0ae126e59d57b871b4a1e0c9fb36c9b5fb01",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/EUA.csv",
+      "bytes": 76513,
+      "sha256": "ff094a4ba5e7a3ce2e0a2bf963077cb49fa9afe6dbd1ac4ced663bbf1d61becc",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/EUA.csv",
+      "upstream": "c7b130760e45c7f170e208ad2c1d71e2428adb44",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/FEEDCOW.csv",
+      "bytes": 1744157,
+      "sha256": "fccce68b0edcabd76c78f9faac570df209b33333fe787788d422e77d2e53a64d",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/FEEDCOW.csv",
+      "upstream": "6912cc61dfdf2147724d8ebe8cc4375a9a0e292e",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/GAS-LAST.csv",
+      "bytes": 1044038,
+      "sha256": "d12e54fb31721fa110d1ef75dcb8b3501757df52a84d4a39ac43e650d4ad1f63",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/GAS-LAST.csv",
+      "upstream": "d2b76dae441970fa7e4ab474dca38c3f4dc5198a",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/GAS-PEN.csv",
+      "bytes": 286254,
+      "sha256": "0be97b2bad5e58e5be8f475ff07c0c3cdff4bb6202722d294a7dcb91d74db105",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/GAS-PEN.csv",
+      "upstream": "dcc782d958c387ea31f1516a75e49bad9029e83c",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/GASOIL.csv",
+      "bytes": 1771309,
+      "sha256": "cf440b648f2caafe7eb22f20d77a01d09d66c3f3c7e1f7b756d9365224b3197a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/GASOIL.csv",
+      "upstream": "b38b7d386560fdb883e02bd313c93781d954681f",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/GASOILINE.csv",
+      "bytes": 3069744,
+      "sha256": "d3928aae303dee805dacf854de75be2fb22427f0b7d608a3799e39ad1e448e13",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/GASOILINE.csv",
+      "upstream": "9633b6209ba9c3e7809e4ffbfcbf1d780e5875d1",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/GASOILINE_ICE.csv",
+      "bytes": 121237,
+      "sha256": "d6a3b168504ee887bced70c04d2f162938bad5b4f85673e3b36ccd80c8f24d07",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/GASOILINE_ICE.csv",
+      "upstream": "5b4bdc95a00dea3e0f861c142591fa51f61a78e8",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/GASOILINE_micro.csv",
+      "bytes": 2971513,
+      "sha256": "a067245868ef7a37ea812c9c33e676b174f16f4e0ca40fb475672a2261bd5edc",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/GASOILINE_micro.csv",
+      "upstream": "dc47828da45a5242506a113d967a7bfa7908d762",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/GAS_US.csv",
+      "bytes": 2095638,
+      "sha256": "73d3adbc85d8249a99df659bf8c214a8b235cb2b763c7bfe50b2236268393cfd",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/GAS_US.csv",
+      "upstream": "f886fa8ff1ffb8feedeec7d9b6eb06b3cea3b172",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/GAS_US_mini.csv",
+      "bytes": 1127861,
+      "sha256": "0b817ec73ba017d3089465742fdd6a04120ef0fa585dd83abd0be4133130dd85",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/GAS_US_mini.csv",
+      "upstream": "8cc6c8ce1853ffcab750d39090223b6a7a669db1",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/GICS.csv",
+      "bytes": 831173,
+      "sha256": "96961c5e16740bbc8055a8c51ed55425e6fa41b35af9c513c6a72a7ae5bfa4e0",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/GICS.csv",
+      "upstream": "001e89266ea8e1e33b5b3875fdcdd785025be779",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/GOLD-mini.csv",
+      "bytes": 1946229,
+      "sha256": "1ec351a65e566ed14d2e59763b2fcafba3be3c2b4e8f0d08a032c39a1662b0a4",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/GOLD-mini.csv",
+      "upstream": "24b5e3ae953607efa6d2c5fd7d9bac79c5138f74",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/GOLD.csv",
+      "bytes": 1946584,
+      "sha256": "fc85606ff457b752fbce4d73d606bc19dbdd405c5fd8b6b3327e7f3d2f8bc9ae",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/GOLD.csv",
+      "upstream": "bfc029e16d05460c0699c5febf0d22e1c9b50a05",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/GOLD_micro.csv",
+      "bytes": 1908735,
+      "sha256": "74125ca701f0c708aa829211e5fc15f2a0a93bb9473a1ebe2012d505bf7001f2",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/GOLD_micro.csv",
+      "upstream": "89056f34955076358e37eed79d3b20967a29e691",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/HEATOIL-ICE.csv",
+      "bytes": 1494004,
+      "sha256": "7e1eb307c59f4d32b2cdef41efa42f700ade3810d765aa734a544f416c703ca9",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/HEATOIL-ICE.csv",
+      "upstream": "da0c2d9c1a65f85a3cec4c5f316b20116c6f9775",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/HEATOIL.csv",
+      "bytes": 2380732,
+      "sha256": "794c6ea0ad64a4e23c782ec11f859c4dbfe5a09d9847a1e41c1cf0fc9734532c",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/HEATOIL.csv",
+      "upstream": "d18307972f8e0b9b1efafa5a3a64d941d3e28389",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/IRON.csv",
+      "bytes": 571221,
+      "sha256": "e8f40cf92a1124dd2c48f2d6601383eec6c4a0545267383b68694bdef9188af2",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/IRON.csv",
+      "upstream": "54920706024e39ec5c307a81c42ea1096063ab6b",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/LEAD_LME.csv",
+      "bytes": 39605,
+      "sha256": "b75513478f2fafcc1399b2b86d5f13034ff8cfc94cabb558c2a56437e45c2005",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/LEAD_LME.csv",
+      "upstream": "4bb9f44d9b2215087b251f4ff74a33a1faf1df9d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/LEANHOG.csv",
+      "bytes": 1094138,
+      "sha256": "6968ffe4134e0ee62ef6afa3971ae6e8697cd0f23d9a173fad6f5d555750a596",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/LEANHOG.csv",
+      "upstream": "e1bd2f01611837e26e2b12da6b5bc276e544ecb7",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/LIVECOW.csv",
+      "bytes": 1381573,
+      "sha256": "07262d299b52b16c44a5aa14f417901d13d84a52c2de5ef0fea3f7a94cf7130c",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/LIVECOW.csv",
+      "upstream": "c0c66db4bf19249665c98374ee0bb92d5e7c5d54",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/LUMBER-new.csv",
+      "bytes": 62935,
+      "sha256": "5439c03446e6241e3a629213fc2fbd208e317ec33508e8471a96f09923a3c637",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/LUMBER-new.csv",
+      "upstream": "b948e7c9446b97e766c1c160a25469bc1ff6877b",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/MILK.csv",
+      "bytes": 1673331,
+      "sha256": "0558535cd75bd4e66a91e8463e0adb128a45ca67cf9aaf16edb45b8b4ac189bd",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/MILK.csv",
+      "upstream": "75fdcd667e5c3ce086714d3842e0737e7a298453",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/MILKDRY.csv",
+      "bytes": 424751,
+      "sha256": "b8326b30218b9f57107fa517191cf474adbcc113cff357ddffa0b79ee158cf12",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/MILKDRY.csv",
+      "upstream": "79d35c0d5a946ffc693a9c5c6a3dc3f9d31af121",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/MILKWET.csv",
+      "bytes": 368286,
+      "sha256": "a5d5badce40501594ad401e6d61cbdda96dd077f32bfc99a1d15bd837947c01a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/MILKWET.csv",
+      "upstream": "997deb85edf45b9b91b2849d4b21f61e0b00e0d3",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/MILLWHEAT.csv",
+      "bytes": 806537,
+      "sha256": "f2a67dd180c72b9acb6905cbf91fc13d615fd7110e4c25b324521e9a63f2a86f",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/MILLWHEAT.csv",
+      "upstream": "6bb839091f465abfe27d6bc1ca3bc3e84c8b4ae5",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/NICKEL_LME.csv",
+      "bytes": 18663,
+      "sha256": "80fe1f1a4295f31ac29ce24f075c0248ffdbca8fea8254c6071b923c129c4f0d",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/NICKEL_LME.csv",
+      "upstream": "b5cd735b5598eaf8dfe50fe611709339bc3e8d81",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/OATIES.csv",
+      "bytes": 1150351,
+      "sha256": "46dc06b1e4f12d707cfbffc50baf5258174879da3351647efcf6f8a20991570a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/OATIES.csv",
+      "upstream": "8fef17f5d230e980bd1dea4c6a1c27d224c3461f",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/OJ.csv",
+      "bytes": 1050241,
+      "sha256": "74797fd6b7565eac219015eb6025f6ef8aa5ae4c0fe4f60999067974d669daa1",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/OJ.csv",
+      "upstream": "68a72fd885a61afd149971efc9cdd0f5d743c7f9",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/PALLAD.csv",
+      "bytes": 1933262,
+      "sha256": "979c37b9b85f75a810dde117b53d7226d004cb02dfa4e35743dbb3f6b13a6cc7",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/PALLAD.csv",
+      "upstream": "e63505d2b40dbe793c394d60c8197479148565f9",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/PLAT.csv",
+      "bytes": 2279184,
+      "sha256": "92c7145f56db7c08da161c3c144c39aa99126e3777e09d12a79066581ff53ec0",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/PLAT.csv",
+      "upstream": "c6cb0528d59a30bf6b374566154d620dbe3dcc18",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/REDWHEAT.csv",
+      "bytes": 1604423,
+      "sha256": "aa58bf76271fad79c2c6328ed320d55d3e3012b35242428483d5616c4f7ed6ed",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/REDWHEAT.csv",
+      "upstream": "1c8376dc39c2e8b9d9d9a08457e95a9c65dc05fa",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/RICE.csv",
+      "bytes": 1604978,
+      "sha256": "51ff90dff98a9151699f0ff11674a0cb83d37626c38c7d9ce57bb66417791bce",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/RICE.csv",
+      "upstream": "7df213cd7aa93bf2327c8372044d98ae70098837",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/ROBUSTA.csv",
+      "bytes": 736167,
+      "sha256": "30e2dd22a9ca3933c19ed4d5c65c9fea88511011ca0ac2c5438b222a0e716288",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/ROBUSTA.csv",
+      "upstream": "370dd78998d7ed9c3c61a4655c0b7ea1a402fd30",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/SILVER.csv",
+      "bytes": 2951266,
+      "sha256": "5e2a47ea5f8464596a297a48de5ba4a860a96ddf1ae90cc15cb8186723cd24ce",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/SILVER.csv",
+      "upstream": "7cb7ab378e353075d10b9181ffaeccab7d5474ae",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/SOYBEAN.csv",
+      "bytes": 935430,
+      "sha256": "a49d86c4525892c5872470299bdae9ea223483a3eaa58564773f956baaaed016",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/SOYBEAN.csv",
+      "upstream": "9b1f21399e764683a598b1b639466c688edbde58",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/SOYBEAN_mini.csv",
+      "bytes": 965112,
+      "sha256": "86092e5c032a3ae3da2a7ff2f9740941cea58821992249b5923197f616977da2",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/SOYBEAN_mini.csv",
+      "upstream": "7ef9ff724fd11e21c2bf44dac3fe93f225881338",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/SOYMEAL.csv",
+      "bytes": 2533893,
+      "sha256": "f2112e982079dbbaa7e9893e750f99983c9667f9cb373fc7cbc63efc1956bb63",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/SOYMEAL.csv",
+      "upstream": "492817c2601877c9f6b748af694a6b6b46dd2d21",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/SOYOIL.csv",
+      "bytes": 2347495,
+      "sha256": "02102ca8f7df30ad0bfaf6de3fffbd055a157a6264eb892992cb20040f4569f7",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/SOYOIL.csv",
+      "upstream": "d021833473aa5345945a6aa23155aec23ec4d776",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/STEEL.csv",
+      "bytes": 289856,
+      "sha256": "55e63687594f6bdc13243f1f1e456ca4029d901bf396f206c6e93456c8f21b80",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/STEEL.csv",
+      "upstream": "e266f4b708a6262b8ad97db45592108bc35eea14",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/SUGAR11.csv",
+      "bytes": 1547534,
+      "sha256": "135750af247587cabcc50ef2240bf74311ce30e8499d6c821db252648e08bac6",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/SUGAR11.csv",
+      "upstream": "2c82bb8a02ea6b5c8a921b0d1f9199b55d39ef90",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/SUGAR16.csv",
+      "bytes": 201076,
+      "sha256": "792ce28646243b7e9ea1686a34ae0cc232a33712291c1e703520a073f9f9b08d",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/SUGAR16.csv",
+      "upstream": "acc50d0e091967d70e3268fa206fed92a94ab74f",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/SUGAR_WHITE.csv",
+      "bytes": 1252540,
+      "sha256": "9eac03fc33d5667f3318452559f0520df5009d2deaece195d5755dbadecccef3",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/SUGAR_WHITE.csv",
+      "upstream": "a5a393d781fadc84033c4ee79ac4b983455dd1b3",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/TIN_LME.csv",
+      "bytes": 16311,
+      "sha256": "d12716982900362840be0151a9a95d5ccece330fd51a2617e0bb6e4907bedf33",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/TIN_LME.csv",
+      "upstream": "6f2d7cac86da4393d7cbd0da25d7ea57980019ce",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/WHEAT.csv",
+      "bytes": 1276330,
+      "sha256": "8dd359d49569e157e89690cf46f9d1b00132d6be379516b72bdd5bf767f74ad6",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/WHEAT.csv",
+      "upstream": "d11d0d033f27b58465fae663a9649450dbb3af7c",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/WHEAT_ICE.csv",
+      "bytes": 919625,
+      "sha256": "df9522cd11ccfd4348757dea9a98040f053f411981f3a6353e245daa4c0d5e02",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/WHEAT_ICE.csv",
+      "upstream": "3b627ac2083a43f4b6dc4e42d942026a78f2803d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/WHEAT_mini.csv",
+      "bytes": 1361449,
+      "sha256": "8f14d0b016165e126c6e9944886f934d217a1fff9950c1e241e8bdf371a9d23e",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/WHEAT_mini.csv",
+      "upstream": "4147eed957655affa20181c598a453a5e09770e5",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/WHEY.csv",
+      "bytes": 444967,
+      "sha256": "addaac38f6897c6b9e0779a92a357c49d7c21d83ef35d32c0b4d6ba1035f5e4c",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/WHEY.csv",
+      "upstream": "73202e6177f1ab3a7933d7aef64dafdcf7540c76",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/adjusted_prices_csv/ZINC_LME.csv",
+      "bytes": 41949,
+      "sha256": "1a6b58ca4b642439badaff8dde46b77faa28c3e5cf7cae087fbabff88635ab8e",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/adjusted_prices_csv/ZINC_LME.csv",
+      "upstream": "60ef46afe252da6c0054d368950be868e79bf9f3",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/csvconfig/instrumentconfig.csv",
+      "bytes": 35500,
+      "sha256": "33d4cecb6eacebf8400e23727036b28cfead50b7c74030f28487e0c119a5776b",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/csvconfig/instrumentconfig.csv",
+      "upstream": "cb82f6fdc021ddc48a791ff90a33e4a736bb9ef8",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/csvconfig/rollconfig.csv",
+      "bytes": 16924,
+      "sha256": "8c752d19cd6ce9f512caa888189a9264793a98f68d99791fe05b4d7f93485422",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/csvconfig/rollconfig.csv",
+      "upstream": "cc852416d12f95f0b0ca40e9377b0695178c5be3",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/fx_prices_csv/CADUSD.csv",
+      "bytes": 278151,
+      "sha256": "01fc1c5669ca17bb2a6d1d09b05cea668c290562cb7335d13283fadf4efd934a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/fx_prices_csv/CADUSD.csv",
+      "upstream": "240f8b80d0d13679bf2b092b55bc0eb6dc757966",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/fx_prices_csv/EURUSD.csv",
+      "bytes": 187148,
+      "sha256": "e78ab798d8f67143fe9c0c2ce11151af711e0bb23ee96f675eab4913aa4ac41d",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/fx_prices_csv/EURUSD.csv",
+      "upstream": "ad043fa688eab5bb927a4760b4209ff478705a52",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/fx_prices_csv/GBPUSD.csv",
+      "bytes": 422661,
+      "sha256": "777c21ea8d06a4416607ce3001b443640e6665fc7095bf63ce22e5148feba2de",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/fx_prices_csv/GBPUSD.csv",
+      "upstream": "cc43482407c14cfcf0c3414137f38e4d27cc9762",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/ALUMINIUM.csv",
+      "bytes": 421183,
+      "sha256": "0d768b788d64ca62869637e45265cf6b56b176b403c182193a48cebcc65b74a7",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/ALUMINIUM.csv",
+      "upstream": "1b69847d5a772577e8da20970bfa854fb08e7166",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/ALUMINIUM_LME.csv",
+      "bytes": 153738,
+      "sha256": "a985bf57d488c6b12d1087fb075a34e88b9f191600c711d3f3dfd7d11f797c99",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/ALUMINIUM_LME.csv",
+      "upstream": "cd0eb813498e8a8eaa9759df44ada32d1a6ef121",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/BBCOMM.csv",
+      "bytes": 1023346,
+      "sha256": "bf4041b957630e2937ac9bca5a35d59ef7265ea4b3a0b2b3cc70417575929486",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/BBCOMM.csv",
+      "upstream": "04493519c42cd5b622ed3e3e06a3d892d444e8f0",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/BRENT-LAST.csv",
+      "bytes": 387685,
+      "sha256": "26ce41c1b85042392c864ef716ee520ed4b1a04dec548cc5508f8e11de435046",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/BRENT-LAST.csv",
+      "upstream": "5c824fa8d8f01e399f93a1100dfb8d83f7fe31be",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/BRENT_W.csv",
+      "bytes": 4210451,
+      "sha256": "40725d00c7074ebac6a1249acd179238b78c492b3bc82c3f78c854cc97061cb7",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/BRENT_W.csv",
+      "upstream": "5fdbb484738660a16598dfda232bab3acda53289",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/BUTTER.csv",
+      "bytes": 1231040,
+      "sha256": "863c9ed6a41149d255ebd654840ef17c373dfd6502970a3749e7173e03347d6c",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/BUTTER.csv",
+      "upstream": "ba9ff75002cb78352b52fd08bbc61793fbdd049d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/CANOLA.csv",
+      "bytes": 3406102,
+      "sha256": "c185b62f421c59cf6e9a7b8b9c5b806ef190285c447cb0f3233947910a344856",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/CANOLA.csv",
+      "upstream": "6461c4c085c3ef58ca8aed9ee5bbfa4047eaf3dd",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/CHEESE.csv",
+      "bytes": 1497169,
+      "sha256": "c608f6297aec88f4d7d8a00bbebe2adea6e81beca4fe74ce497d86aa666fcee6",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/CHEESE.csv",
+      "upstream": "2872370a1993f583ec12ec9373dce8ac368b1a00",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/COAL-GEORDIE.csv",
+      "bytes": 397763,
+      "sha256": "30b88f690faf31adbcf62b0f984baa191d316b5e5a457fcc855be2696f9ca1d5",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/COAL-GEORDIE.csv",
+      "upstream": "e8b7b29ac3a61ab6417cf764d3af3291111f99f0",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/COAL.csv",
+      "bytes": 810109,
+      "sha256": "0cf5d275b316e32d298892c0f76b735abdad9ea1b490396cb5cb9e74276b3021",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/COAL.csv",
+      "upstream": "202f52a0c272d6b41a67aed4a24a1263f388b4be",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/COCOA.csv",
+      "bytes": 2657750,
+      "sha256": "d21d949f2b97291ffa9a4ecf0b584db095cb823cc4a0a510f24f936e42b4577a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/COCOA.csv",
+      "upstream": "2e9d33bc4c0f05f152835eac95ca03af21a03bcc",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/COCOA_LDN.csv",
+      "bytes": 2013201,
+      "sha256": "9760d336a238cbb926a8c77e7a0b4fcc32c8e4cff5d60f7118914faa7c9cc610",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/COCOA_LDN.csv",
+      "upstream": "5fce07b50f994472d081543a749da62149068118",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/COFFEE.csv",
+      "bytes": 458053,
+      "sha256": "3252a6b89fc32187ac1a427cd7ba99f7c65d64e3e8e5a03ca58aca9f6ff40264",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/COFFEE.csv",
+      "upstream": "dffbe660049bc55c7cc6558a1d9bfddb4ee87b20",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/COPPER-micro.csv",
+      "bytes": 3437896,
+      "sha256": "db953150f180591c04665ea15ef170832b29f27f28342e9be8d65651cf604df7",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/COPPER-micro.csv",
+      "upstream": "b44335fbd32db497d7939fcbd25b806a5381fc6f",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/COPPER-mini.csv",
+      "bytes": 1648455,
+      "sha256": "019b5abda91a4032b94e3db8304dd4c93110449a7f9d2c331b4ab7a5419e688e",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/COPPER-mini.csv",
+      "upstream": "b99c12093a7caab38d4a9502e9e8683d928c1688",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/COPPER.csv",
+      "bytes": 3385082,
+      "sha256": "8c31c285cb11f85d08097398c3babe5a87ec555c0cbebf7b1cce9456ed71a2fb",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/COPPER.csv",
+      "upstream": "24484800f72cae1639fa7d0dad46ee5359c5e66a",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/COPPER_LME.csv",
+      "bytes": 159747,
+      "sha256": "5597247fcdd3d9e4b4e02a817177e8acc28aa3850a8aada2125b9afa725ccc10",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/COPPER_LME.csv",
+      "upstream": "d0f2b4dfa991a8165886cd3539d70cd3682886ea",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/CORN.csv",
+      "bytes": 2345568,
+      "sha256": "47183abccaa9e260e2c934acab3819ee0d4edcaf3fa7fc0c4a96abd933452e1c",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/CORN.csv",
+      "upstream": "b8b3e4ef3d89a73bc1ed84f600c6d605d6f86de9",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/CORN_mini.csv",
+      "bytes": 2429473,
+      "sha256": "a35335b6292ee7b4cb4be998c8dfa882b75e8f5c632373ba40daa654f3b68e43",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/CORN_mini.csv",
+      "upstream": "01c4263d6daeeb7adb8e2dd2bd01cb9f048d3169",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/COTTON.csv",
+      "bytes": 302115,
+      "sha256": "e19dcb872aef9a4800eb583549ab3c96cfec7b7a94d9424b4a5f5ababeef453f",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/COTTON.csv",
+      "upstream": "711a38bb3164e6ad2e1834e61cad137951fa6e9f",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/COTTON2.csv",
+      "bytes": 3823878,
+      "sha256": "7dc0fdb5b433100c94fd722fa192e67c745bf0d781afe37096e6306e49eca457",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/COTTON2.csv",
+      "upstream": "b42fd0c7c7f2a3baeba1591c4d03a83849274c8c",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/CRUDE_ICE.csv",
+      "bytes": 3979886,
+      "sha256": "d2ba7c3c34bf9d2cb1fa465bb8a955b0d5c27507dcfb37483d58e596bf5a901a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/CRUDE_ICE.csv",
+      "upstream": "9642b8289950c0b3836c51d5083e8f1103c7ea00",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/CRUDE_W.csv",
+      "bytes": 2814629,
+      "sha256": "64a8c9f46998830eb242695d9d519f2547d20820d222b2c127ebd71f213958d1",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/CRUDE_W.csv",
+      "upstream": "c75a13ef8c456f35d2d75b3fa0532ba58842413c",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/CRUDE_W_micro.csv",
+      "bytes": 1921352,
+      "sha256": "c2edccd3369083239b063841e67c33e2858eaaea3b64b925c558b95660261987",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/CRUDE_W_micro.csv",
+      "upstream": "53975501449241bb53f7c62bd3a6fb69f1b4f213",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/CRUDE_W_mini.csv",
+      "bytes": 1923697,
+      "sha256": "ccb1e0c56e23fa1b1de00eca79e5d5f0df12b2105553f10c546632ba3965742d",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/CRUDE_W_mini.csv",
+      "upstream": "b4adaebf47a3de323745137b22cbd5c4e516c1b7",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/ETHANOL.csv",
+      "bytes": 320428,
+      "sha256": "69dc75097df0131c89f8dcad2a6ed32e379dffdb4194db9ff2fdb577884f2292",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/ETHANOL.csv",
+      "upstream": "86a33f3f923492ada6f77b742c6444aecf7bf45e",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/EUA.csv",
+      "bytes": 148912,
+      "sha256": "1cbacbfa90a91861f1b94ab0fd715b574850445cd68ffa52cedae772bb3a665a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/EUA.csv",
+      "upstream": "a2ce85f7c87b246204777db2e122b3668b88cf30",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/FEEDCOW.csv",
+      "bytes": 2896728,
+      "sha256": "610fca86723ebebfd1bad66efe119ae4695a3aaf9381abb845c9fba05ac8e6a0",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/FEEDCOW.csv",
+      "upstream": "74408a90ad861202f3f17f892295c7e9c57c89f0",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/GAS-LAST.csv",
+      "bytes": 1992794,
+      "sha256": "b7a5f88c92729d5debe98cff6e67a11c3f08a2d6697f445dd5eed06088db0e91",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/GAS-LAST.csv",
+      "upstream": "519cee4f593c290b736e4551a6a8a59e5cbe47c6",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/GAS-PEN.csv",
+      "bytes": 538890,
+      "sha256": "29c932ab3a4b0c616f03d81c2d4efb959e357a85a394f7aeb85bd248e1b7acf6",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/GAS-PEN.csv",
+      "upstream": "a345264f33947752bbf15cb58284ce41400a0f4f",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/GASOIL.csv",
+      "bytes": 4452165,
+      "sha256": "2d3d948de328aeb2ca56691e8ec97e8e21c9cb684b87fa6d7df1e520deb2a043",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/GASOIL.csv",
+      "upstream": "bec07f0dde665c4f0cb861eecf98648c8c5d49a0",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/GASOILINE.csv",
+      "bytes": 5345082,
+      "sha256": "f318010f57b22d38e482b3ca03f0232c7b2a4b0a7a188086fe6e0ebc8b04397a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/GASOILINE.csv",
+      "upstream": "f62f5aee8eeb02ddedfa1a0ee703480263ecfcbf",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/GASOILINE_ICE.csv",
+      "bytes": 261706,
+      "sha256": "77564926dbb5335421d189ecc5c1669297c893c8774a27ecfe8d88c004e8aafd",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/GASOILINE_ICE.csv",
+      "upstream": "dcd44f113e590b330a62cd0fad33f098296e8e88",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/GASOILINE_micro.csv",
+      "bytes": 5145179,
+      "sha256": "be3e5f9b512c8988d24cc9d1620a207feb4bac33edc57403713136149608827e",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/GASOILINE_micro.csv",
+      "upstream": "588ebaf75e66f59f59201eb86b82b295811e2165",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/GAS_US.csv",
+      "bytes": 3847511,
+      "sha256": "8d1b2ad71db68931ace326244f3527ea893a63876e4c3eb21709ed696f1da7c6",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/GAS_US.csv",
+      "upstream": "a234931a4cc5348793481caef66dc95470b97a27",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/GAS_US_mini.csv",
+      "bytes": 2140916,
+      "sha256": "21dacca4cdc3ea87dc4a2f41f58859805f7b88ee83bc785cdea2e4284aac9c59",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/GAS_US_mini.csv",
+      "upstream": "5b948328ed8ad539c61ef291b4b8ff2a52c31ad4",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/GICS.csv",
+      "bytes": 1493498,
+      "sha256": "c785eb91b2f9ad7803685330710dc42106e24074aee0ab82280aa8430a1872ec",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/GICS.csv",
+      "upstream": "e2c8bac153d5d46602065ebee33f79cb2ae98bd1",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/GOLD-mini.csv",
+      "bytes": 3503768,
+      "sha256": "001813eb099b81f1f55fd5da57bf44f2d4b54c7939c5b0c88c4b19383e4611d5",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/GOLD-mini.csv",
+      "upstream": "4def76e6ffdcb9279d41673d3b6cfde0f15e7e63",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/GOLD.csv",
+      "bytes": 3379539,
+      "sha256": "5e02e932c5c17aa7e5807e942866a6a0f6f867c1bdca6698acf3609d05af6bdd",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/GOLD.csv",
+      "upstream": "8659a644c3214dcd76475642060b56f9489da298",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/GOLD_micro.csv",
+      "bytes": 3522509,
+      "sha256": "9d0fcb160a09dfa075bf4d9cf460cafc49e59e3a7983d8f3e35d3e3497ecf1c7",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/GOLD_micro.csv",
+      "upstream": "2c4a3fb57026658ff2c63cd96c36c98bc0ad90c5",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/HEATOIL-ICE.csv",
+      "bytes": 2658901,
+      "sha256": "63d70f0bfef9450e3f607b8093971bf43ac311354b9164fbd12fa010ad10766d",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/HEATOIL-ICE.csv",
+      "upstream": "82a0473f870993979a34c0d249d8d6a91f1f68d2",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/HEATOIL.csv",
+      "bytes": 4099881,
+      "sha256": "7ec8e0d1a69927e58a990f9f05f4e1f07ea53dd6a28b70a5bc7b844888e414da",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/HEATOIL.csv",
+      "upstream": "2cb26601bf70edac546fadd1e20d302cfc427094",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/IRON.csv",
+      "bytes": 1071348,
+      "sha256": "1c9025998092eeae241c359f7cc10c69f899f3bc230fbdd97ba5316ae0751a7b",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/IRON.csv",
+      "upstream": "0a15776a9e472089878472f6937b42c561a94712",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/LEAD_LME.csv",
+      "bytes": 98900,
+      "sha256": "22acae5c6a7dee5ef5a5e0a24de171615a4699d7a01626e3befa6710b2e7eef6",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/LEAD_LME.csv",
+      "upstream": "1659a2c567f5c592a492448a24e0cec117635462",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/LEANHOG.csv",
+      "bytes": 1976900,
+      "sha256": "3e352e00b054bb5135121463be52680c12f5d6c39c106359c2fcd716ac0dd4d8",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/LEANHOG.csv",
+      "upstream": "8dcbf86f13c35107df49b8ca5afbbdec7e5ce79e",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/LIVECOW.csv",
+      "bytes": 2511852,
+      "sha256": "6ce89008d010338e9779e6c31d83de150669284903ca4671edd3a49cc016151a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/LIVECOW.csv",
+      "upstream": "8e876422ad9b3c7ee2939fe215a4b00bd3c64dba",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/LUMBER-new.csv",
+      "bytes": 155876,
+      "sha256": "a6d2504e657389270f14ac9d7c3d2efa9cec72bf2bc8eb4367477c7aa2f9676a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/LUMBER-new.csv",
+      "upstream": "ef6e81aeb188f622c8f0e204763fe05de8b60c5d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/MILK.csv",
+      "bytes": 2898190,
+      "sha256": "0674d473be2bc36722e83f1afa9691fd625a007d54f3e70a3e2e6e6100984c14",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/MILK.csv",
+      "upstream": "85def540b27e722b9beab4d730893d8a28d7cc6f",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/MILKDRY.csv",
+      "bytes": 774729,
+      "sha256": "ab3c7d32b4db61a9005b9d43fadb29340d5d8c14d897cb2678331669b3fb310e",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/MILKDRY.csv",
+      "upstream": "3105b0c1d65f6bf9e5470bad2b45d167f4a5e3a3",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/MILKWET.csv",
+      "bytes": 637803,
+      "sha256": "69380a14ff5a8d3cd2d403308915ea1b676ba98548d90ae76e4c8f3f78fa4446",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/MILKWET.csv",
+      "upstream": "b5b679f7456d2e296e069bcab9075cb8b4326b88",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/MILLWHEAT.csv",
+      "bytes": 2009479,
+      "sha256": "b49c51eae417b3768ae9f2fa4f66425cce23c78735e4fc506bfff358bc8d9f07",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/MILLWHEAT.csv",
+      "upstream": "a65db4cd8d817f9e2a62e567e09c648f1d93a57d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/NICKEL_LME.csv",
+      "bytes": 47230,
+      "sha256": "0d7e32add633cef9357e7d06c6eaaa30ffcf71914727f4c0a32115f955089d9f",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/NICKEL_LME.csv",
+      "upstream": "6a418da449e181d1ccf75297ec0557825388a8a6",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/OATIES.csv",
+      "bytes": 2542128,
+      "sha256": "c0e074f38ea9add6f3be76ed735373dd3ad8c7bb976c1e1ce9979ecf83d2ae0d",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/OATIES.csv",
+      "upstream": "b0a0887e5d965c8633fa738cfdac43272eea1ec8",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/OJ.csv",
+      "bytes": 1835141,
+      "sha256": "fa3506312adbb168d88181ad3751f6b7a4639904ff09261937a4e48ad79becac",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/OJ.csv",
+      "upstream": "788df7aff828f13749fa1178a705a14ea7b74c9e",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/PALLAD.csv",
+      "bytes": 3524500,
+      "sha256": "0f16f26a5c48ad38accfd8bfbcd0f85c72cd5ad62b05fe766685cae73a1d660f",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/PALLAD.csv",
+      "upstream": "692a383c47742adc2f393595cf9f8d4fdfc27b15",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/PLAT.csv",
+      "bytes": 3813604,
+      "sha256": "c55f8e40142ba7260b27602a7e6474abeb3b1541f34b844d72d6b13a86196bd3",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/PLAT.csv",
+      "upstream": "2f8882c113c925cd81595ff6349185bcaf58e309",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/REDWHEAT.csv",
+      "bytes": 3454800,
+      "sha256": "4d6b0dd00b09c4546e210d71bf2ab31867db4a451e8b1f24fc11f68b6e50ab5b",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/REDWHEAT.csv",
+      "upstream": "62f99f43c851667b3b87f7611dc1322bd2624be2",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/RICE.csv",
+      "bytes": 2729289,
+      "sha256": "cd9b76797c75acab6b106d62ff7881ee33417a57dbd67ef1285c7c1d1a6ced7c",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/RICE.csv",
+      "upstream": "aae59e206b6e0286674b4e31a68fb7c2619cc41b",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/ROBUSTA.csv",
+      "bytes": 1817560,
+      "sha256": "79220a083665927245b7a931ed26ec987ff9f741a3afc7499f0d8906353c85e3",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/ROBUSTA.csv",
+      "upstream": "835be742c9a73e501c882fcd794be8a1dc46a461",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/SILVER.csv",
+      "bytes": 4823157,
+      "sha256": "28cfb68f999378d35e53291debf0b818b3912cf70056063547e582f9c3731b04",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/SILVER.csv",
+      "upstream": "c60a598e82859d7ceac5a98a1059d1d6f02c68a8",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/SOYBEAN.csv",
+      "bytes": 2236196,
+      "sha256": "911a09de70eca193a756bf88a12eca98eb195a248f3007ade5573c029f0b1bf4",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/SOYBEAN.csv",
+      "upstream": "776fb80eb2e83da740b718f68385ee27f9fd687a",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/SOYBEAN_mini.csv",
+      "bytes": 2332880,
+      "sha256": "8e09b80035ed2a729c03b114105e35dcd788c487ca2b2e0ca96c70109b967f82",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/SOYBEAN_mini.csv",
+      "upstream": "affadf163a13dce345566d1357830a554c15cbad",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/SOYMEAL.csv",
+      "bytes": 4059543,
+      "sha256": "00486aea8d0bf7253f70e249c039ba9d590d3f647009d95dcb7f39619aa3f218",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/SOYMEAL.csv",
+      "upstream": "d385450f681fd6ec7c54925d4c8bda0a8337dfaa",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/SOYOIL.csv",
+      "bytes": 3854444,
+      "sha256": "ee1f0aaa9289764be5ece8e1a0261aa25a7ae269d2cd66d14deb69a3544714a6",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/SOYOIL.csv",
+      "upstream": "78ab6e2785269189c6adf424c357be4261e046f6",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/STEEL.csv",
+      "bytes": 716875,
+      "sha256": "a48b7fd8934247efb55e11dfce465256b55c304c18ea42464f9e65f99c81c95e",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/STEEL.csv",
+      "upstream": "59867ee590f3d8a634f4e828bb9e07a618ed45d0",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/SUGAR11.csv",
+      "bytes": 2653048,
+      "sha256": "a6d626bd104d15b782a0cc9a0b5ecd7467e3068cae0e9a36970e6abdab429258",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/SUGAR11.csv",
+      "upstream": "354c4670645660f1b42bead98e0efc3f0e0151c5",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/SUGAR16.csv",
+      "bytes": 386458,
+      "sha256": "4233007c63224c24a745574ec298e3193ff961ce2fa0f089eff046bd3a6a2f56",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/SUGAR16.csv",
+      "upstream": "f07e858ed96880ed3b2039d62d7e4eb436107781",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/SUGAR_WHITE.csv",
+      "bytes": 2314820,
+      "sha256": "497fc8859f6af2431409877f89ebf07f7837c06e2920adbdbe7b812e2743b37c",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/SUGAR_WHITE.csv",
+      "upstream": "83cc63c85418f8d3870a9fa9a5e21bd3c74b0b27",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/TIN_LME.csv",
+      "bytes": 41370,
+      "sha256": "25cdb0b1a926c94699367ee2bf0e22a9208724d861bbeba48eb368c0a0ba967a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/TIN_LME.csv",
+      "upstream": "0d15360f886715dd904a73d55b491cbd46e5836d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/WHEAT.csv",
+      "bytes": 2954036,
+      "sha256": "a038800ee43cc86d30c0cf2989225f5190ebd9a2499dd10bca83528703ab912e",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/WHEAT.csv",
+      "upstream": "b111df84abf4eee835aee840450745395b67d854",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/WHEAT_ICE.csv",
+      "bytes": 1525804,
+      "sha256": "4a5977d56566a7845c59e23ab0b86f5d3fbaaaba73d955a679eb631eecbc9d60",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/WHEAT_ICE.csv",
+      "upstream": "e031102f58e9f27544c006f27e6fdae347b0ad26",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/WHEAT_mini.csv",
+      "bytes": 3183368,
+      "sha256": "46421224457d235291378db951f1090c82e22a408981cc3f0ae952ffdb8f81d8",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/WHEAT_mini.csv",
+      "upstream": "07964943c7a8b44c0221f4d80ff031e9918f3add",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/WHEY.csv",
+      "bytes": 753094,
+      "sha256": "f17b2d898fe93537b855a1665e7c019010732ef9c7a572212b69261c911abe83",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/WHEY.csv",
+      "upstream": "eee1b4c8517ef8d4b07668c8ef483215eaa1240f",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/multiple_prices_csv/ZINC_LME.csv",
+      "bytes": 104534,
+      "sha256": "7d228fdf9b64bad04abf279a5de22bbcfaced4a0ccb7aa34c835ace5ad9ef273",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/ZINC_LME.csv",
+      "upstream": "7aa78f5e819f699e968f6c8aae037c25c8268909",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/ALUMINIUM.csv",
+      "bytes": 1231,
+      "sha256": "25c448e9af1580104457f739a6515b06dafe28df82bf8013efee7a64cd8ca3a9",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/ALUMINIUM.csv",
+      "upstream": "90d02f5750d10eda9d302fecf6a299ccdb918e3b",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/ALUMINIUM_LME.csv",
+      "bytes": 197,
+      "sha256": "fe267f23e1f9db52a9c7566fb1232c152bc4bab8ab93044573538d3731894cf1",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/ALUMINIUM_LME.csv",
+      "upstream": "8a531252a3214d6fe88bc93ea2824314a8cfbb20",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/BBCOMM.csv",
+      "bytes": 2782,
+      "sha256": "43c949495fe2861456558aa171ebdb041a9f6ef68567ad8813acedd334bd873e",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/BBCOMM.csv",
+      "upstream": "fb66ec339ee9e55c5f4fb8a52eec0dcce14d55cc",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/BRENT-LAST.csv",
+      "bytes": 714,
+      "sha256": "83f24ceb68c58dfa3993bdb9323213ad2cdc4a7235fc2ef13d68e6c5e1637304",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/BRENT-LAST.csv",
+      "upstream": "347ffb95a15f1de5a93cfbb20fd3243f5c2674c9",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/BRENT.csv",
+      "bytes": 573,
+      "sha256": "174f71000fa637a09ec0d762deced14c058735cd998035a62aeae45cec11856f",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/BRENT.csv",
+      "upstream": "581990fba1531ac3dd0122d3435638f96260380b",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/BRENT_W.csv",
+      "bytes": 19185,
+      "sha256": "df3539badafbb69aeca06e1c48a757ac6de4783e10a9901cbc72146c931b44f8",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/BRENT_W.csv",
+      "upstream": "cbabfbb4a0a30d9207faacf4d55e1027b0128ce6",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/BUTTER.csv",
+      "bytes": 9221,
+      "sha256": "13c60e6af2b6147c61c95918c03a8133883a661d08a4bbeda044d6a4d5863187",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/BUTTER.csv",
+      "upstream": "974b771b880f2950b92523306dc0441b66441c0d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/CANOLA.csv",
+      "bytes": 10175,
+      "sha256": "2d29c08ab1f28e5b96a2358711fbfd612ee3f9c723ffb82aabc83577eb744a29",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/CANOLA.csv",
+      "upstream": "f770b40b809e623c6c2a4ee04ce8e2e362684c0a",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/CHEESE.csv",
+      "bytes": 6401,
+      "sha256": "9ba433eb47a0e6f65639ca0b655dbb1b5cb4f15bcac8500f8099e9e55105e5fd",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/CHEESE.csv",
+      "upstream": "e371c4a08e5a00e8d8c9898a92e1df13e64aaa35",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/COAL-GEORDIE.csv",
+      "bytes": 9433,
+      "sha256": "54383eece10cfe4e3a64e16533c887aafb912fef55f61937f5ffb1392fef5a9b",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/COAL-GEORDIE.csv",
+      "upstream": "1be6b35098d21a228a1bfbe99b555e0c3d9b577c",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/COAL.csv",
+      "bytes": 9691,
+      "sha256": "99e1744d710edddbca27c5cdd02a3d15936e0060bfca003203dbae1889b9ad47",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/COAL.csv",
+      "upstream": "bc26bc69a2f8563cb4f27ed412fcbb95e5b487aa",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/COCOA.csv",
+      "bytes": 12605,
+      "sha256": "a887f7dd383fac4715552e2b3c07be32adbc3b62a7d0384b53c3f74771f85bf2",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/COCOA.csv",
+      "upstream": "168fdbe01fec2901bf8b95f159e8a19c10f5c6af",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/COCOA_LDN.csv",
+      "bytes": 8140,
+      "sha256": "3fdb0deab1c56edf9b178cc82f08a68621c549114029d8cb91cd1c5130f69fff",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/COCOA_LDN.csv",
+      "upstream": "435816775518e9c043c939d4d02b448aac960003",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/COFFEE.csv",
+      "bytes": 3910,
+      "sha256": "d328ad3553599e212d8b249313672a8d632e9639f5aa4af686c46ff3fcd3383b",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/COFFEE.csv",
+      "upstream": "8f7df9e4c660e3dddbd61e909d76c7818cbfec9b",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/COPPER-micro.csv",
+      "bytes": 5790,
+      "sha256": "4b178e6d5d0b5689b363782b417d45dd3913df5b1268102cdccd0ae575b1adc7",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/COPPER-micro.csv",
+      "upstream": "618cacd80f20d3476b573e0c6c0f2a32b38c834a",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/COPPER-mini.csv",
+      "bytes": 5461,
+      "sha256": "e3d6aaca10851580ef9a2c4b3585e67b5e883b01cfd362c4eaa3f2516fd50835",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/COPPER-mini.csv",
+      "upstream": "30d88d1245690a88d9d487be5b4d69f8aaa21011",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/COPPER.csv",
+      "bytes": 5085,
+      "sha256": "f77db47ed36de2c53cbe0a8568918ed7d309ecd4218f5b96f901269f77cbcb1a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/COPPER.csv",
+      "upstream": "d9a658d7f387fa2b4356ecd1c28eeba739c118ca",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/COPPER_LME.csv",
+      "bytes": 197,
+      "sha256": "2cbcb61714f128a6a6fc8404afad8d23d73433e86cf032657dd85b2cfd35e373",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/COPPER_LME.csv",
+      "upstream": "0c338feba20abb986d5aa7c6a8014ae213b37703",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/CORN.csv",
+      "bytes": 2359,
+      "sha256": "0ebbe37d0d0ecd9645677d578a035780378a088e51581396fb8c389effb9029e",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/CORN.csv",
+      "upstream": "5431dc481cc8aa5fa58582f19f3f6e86b3d91ecb",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/CORN_mini.csv",
+      "bytes": 6025,
+      "sha256": "a3b080b1ae79a09a7ab1da5a8b810156cb99352fd48c239a1d5cba5874b90e31",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/CORN_mini.csv",
+      "upstream": "ee37162c36d5e28f754da18824d2b627893707ce",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/COTTON2.csv",
+      "bytes": 10067,
+      "sha256": "55edc7462e2b0f8acc9d32852de9440a8c3a8540013d474052d3fa8615bd9ba6",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/COTTON2.csv",
+      "upstream": "aeb3f7ff4acb870863bdae60ecd9d4e44f8f9cc6",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/CRUDE_ICE.csv",
+      "bytes": 9879,
+      "sha256": "5be3e286a171ec6d413e7443f7893c9033f075634965c455e76988eee8f4cfe9",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/CRUDE_ICE.csv",
+      "upstream": "dfefe569b90f42fd2a8a10834e513bba5fb885fe",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/CRUDE_W.csv",
+      "bytes": 1560,
+      "sha256": "f4197f608b4a164fefb7c67065fdf8114732bfa91e15e44a7818548a8eeb75fd",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/CRUDE_W.csv",
+      "upstream": "20ddcce6b733e0dc3e473a5aedf6dea700a19b9b",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/CRUDE_W_mini.csv",
+      "bytes": 6354,
+      "sha256": "8cd5e4dad9b01b96d17c9015d0398195fa5591debca8e0f55896e4914c8bd675",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/CRUDE_W_mini.csv",
+      "upstream": "c9349aedf7220acc84b93da98b2914d91e0b81d2",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/ETHANOL.csv",
+      "bytes": 9456,
+      "sha256": "ef1c6cca289f2245a295f5cfb2023c49a9326c3793631c3f27f85ba6ab0640c4",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/ETHANOL.csv",
+      "upstream": "330c9fa24e23f69582d9c1f791d69b4c26474080",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/EUA.csv",
+      "bytes": 197,
+      "sha256": "4d82f7602ba477ae74dfcd2d7ee23b3aa0294f1963d94115fd6d22b8fc22ed58",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/EUA.csv",
+      "upstream": "8f42dd86f8ea4eec8bace7db18ad27349eb827c4",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/FEEDCOW.csv",
+      "bytes": 16741,
+      "sha256": "4cca639ac40fa92b2cc052ba108f0f33446607b6cd56f08195e91a55cb1b6ba9",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/FEEDCOW.csv",
+      "upstream": "40c8cac358b0e6f964207a4c35a98774370fb430",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/GAS-LAST.csv",
+      "bytes": 8375,
+      "sha256": "f80bba4da9b52edbf26f118eb80f4cc3d4500a9fae94c9421472cfae4c2381ba",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/GAS-LAST.csv",
+      "upstream": "615c7ae427fa58090c09647f7e64f4a2d51e4419",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/GAS-PEN.csv",
+      "bytes": 10387,
+      "sha256": "15cacb6b3e26407a9cb3ee13f1965aa63f642fb60b68a1142cc407a6e31f3bb9",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/GAS-PEN.csv",
+      "upstream": "84bfb368b4281b893d512ea21ee97d8f00aa4b97",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/GASOIL.csv",
+      "bytes": 21018,
+      "sha256": "1b03c9fd67df64b0b0bc896e771f09823a248b4358c7b52e9e24cfab71f78c7d",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/GASOIL.csv",
+      "upstream": "488ce6c49cb219fd7f640921d0b9bb413d5ccaec",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/GASOILINE.csv",
+      "bytes": 20595,
+      "sha256": "1e4cc4e233ca2456485c1850df07ed372722a860312fe5866e6aba6cf8b74992",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/GASOILINE.csv",
+      "upstream": "50924cad05de19093ac7bdf6f20017453743b958",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/GASOILINE_ICE.csv",
+      "bytes": 620,
+      "sha256": "f7600411bb9683a0d3a602a550c77819bfe910a4395709494a273fcb819f6b5a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/GASOILINE_ICE.csv",
+      "upstream": "9d4990d17d278cd18d289a8d80872db6967dbcf6",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/GASOILINE_micro.csv",
+      "bytes": 21300,
+      "sha256": "cd1a52e00dc41cd76a89be7a989bb68648c99f223cc151bc1b1d3a7fdeafbd38",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/GASOILINE_micro.csv",
+      "upstream": "094e6ac335568c167c7e14cd3f6439f5aff7a006",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/GAS_US.csv",
+      "bytes": 12699,
+      "sha256": "eb4f4aac3d239256302c4a13bfc0874286b4c85004ee66a0d2312074ba525504",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/GAS_US.csv",
+      "upstream": "2bbd046c3abe1bde5fa7b0a548a82d550d0bb464",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/GAS_US_mini.csv",
+      "bytes": 13827,
+      "sha256": "9b15c2c43772c1e8b20df4d32a0eb641655525303826cfeee43204a3dc71b478",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/GAS_US_mini.csv",
+      "upstream": "49ae9f711c0317878427281e7d8616b21dc93a55",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/GICS.csv",
+      "bytes": 15519,
+      "sha256": "3fbd5f7e30c45130611ca4e22e4a914f55e344f584592be503d1f456c3292b88",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/GICS.csv",
+      "upstream": "89892e1823f0cb7b206814d2d8de1a559787670d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/GOLD-mini.csv",
+      "bytes": 13545,
+      "sha256": "76ee4ccdc46b5eca81a6b9a15d234378610cdb6b037a81c2e94cd726f0e50305",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/GOLD-mini.csv",
+      "upstream": "8f388048c21805a26b0a47ccaf69502ac72feae3",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/GOLD.csv",
+      "bytes": 12934,
+      "sha256": "b455c0b8594b3ded7d4aa56cd8abd8252ec3f411075cdefb69fc7379724d4887",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/GOLD.csv",
+      "upstream": "14bf18e88e9b3547709167f80236b568821cb736",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/GOLD_micro.csv",
+      "bytes": 12934,
+      "sha256": "b455c0b8594b3ded7d4aa56cd8abd8252ec3f411075cdefb69fc7379724d4887",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/GOLD_micro.csv",
+      "upstream": "14bf18e88e9b3547709167f80236b568821cb736",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/HEATOIL-ICE.csv",
+      "bytes": 9832,
+      "sha256": "39bdbfceb8f4991812a16cc6962349d3e36c1db0c38f500bdcc0c75e14f2f9ad",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/HEATOIL-ICE.csv",
+      "upstream": "b84b61e1f3541ae6d3214b24714e683c097dac1b",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/HEATOIL-mini.csv",
+      "bytes": 103,
+      "sha256": "5d603e83958c8f961d35c102c6d88d3887321b0ca7fb38301c3f99055ba4105b",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/HEATOIL-mini.csv",
+      "upstream": "a2621025c180be29b90a46660331175785de33dd",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/HEATOIL.csv",
+      "bytes": 23462,
+      "sha256": "55c2649156ef105be967c69344ea94ab251854f8fa363fa5d4bb45e08b58a84d",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/HEATOIL.csv",
+      "upstream": "624a07da343836c0257083b6cc3be0f2d6b734fe",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/IRON.csv",
+      "bytes": 4427,
+      "sha256": "bd34a2eb5d68113311c8326b0007447a6ac1d8eb32db56a3dce0a9aa9e31b750",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/IRON.csv",
+      "upstream": "86d8f9a5123ad7a11ff93f20da96feee6170a7b8",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/LEAD_LME.csv",
+      "bytes": 197,
+      "sha256": "7657d3b3ee53b4aa6e43510f6176977758061b3e44733bb3cdaed5e4c2cf2c5e",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/LEAD_LME.csv",
+      "upstream": "5633c8e8d42f6e43df75b370e4068303b2e4f6c9",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/LEANHOG.csv",
+      "bytes": 6260,
+      "sha256": "5083e2262fa8834c5fdf1a896e038aa81ea5a76b64d8c62300439d479c58dc4f",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/LEANHOG.csv",
+      "upstream": "d96b2c019910347b34ab2c797806fce4b70ba0f4",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/LIVECOW.csv",
+      "bytes": 6119,
+      "sha256": "5732758535af10d6881557b63c61a4ada27d8d1d5f91f3bf599576356088b7b1",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/LIVECOW.csv",
+      "upstream": "7f74fb31ace71fb8e334d136481b5a653412e5e1",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/LUMBER-new.csv",
+      "bytes": 197,
+      "sha256": "dec8639e2e1b493e013f8d9c514db42787900621c3e39f6b96bedc1a12b5d203",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/LUMBER-new.csv",
+      "upstream": "b9e57e498a1564d2b950135d812a471588b25ce6",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/LUMBER.csv",
+      "bytes": 14720,
+      "sha256": "7316a22f11a27d86a51f766f5c5ac420ed2868c9a1f1584c39215dba1deb58a1",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/LUMBER.csv",
+      "upstream": "4d92a3c145249f979c7312737a57f72b27f50e2c",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/MILK.csv",
+      "bytes": 13921,
+      "sha256": "4374cdc06198c0e1cd79c250b924d7cbe9ae0a8b6c3c277d63d0c5f73d2311e3",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/MILK.csv",
+      "upstream": "3c5cef7491d7742cfff44affd5f06d8e566d3c60",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/MILKDRY.csv",
+      "bytes": 4192,
+      "sha256": "346ecb6b6d53a7487d9961bcb210fd31d822b68c94257e4e0056b1aac31f7c89",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/MILKDRY.csv",
+      "upstream": "01d4d25e8e8239818640051b4b3dc75286ce4cdb",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/MILKWET.csv",
+      "bytes": 12135,
+      "sha256": "da7c37b0cb52aed940e0d948ba883c44566e6b5f13c7a2023d1c502eec9ce21d",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/MILKWET.csv",
+      "upstream": "fcbb47932564b621a1d44efd524417babddadd94",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/MILLWHEAT.csv",
+      "bytes": 3111,
+      "sha256": "64e0ed7f290f06592aed92acf67ea64281d783d6e911324352262a2750e6ead1",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/MILLWHEAT.csv",
+      "upstream": "4e5dcf6af57c9313af57095b8e5a75b7d35e2299",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/NICKEL_LME.csv",
+      "bytes": 197,
+      "sha256": "cab9f9ce74ee5dc84f173cd9bff4dcbf1308a659bb414efc382162eb4bebfb38",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/NICKEL_LME.csv",
+      "upstream": "40bbbb37c6dc79477ea6d404f7bf1443c5e37b01",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/OATIES.csv",
+      "bytes": 12182,
+      "sha256": "1b30f4367a7c6587674a40a6573483a4b80924404487b905172d02a4adb593ec",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/OATIES.csv",
+      "upstream": "2ea0eb567d763e042b0fedb3b3f57885e3bc282d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/OJ.csv",
+      "bytes": 15190,
+      "sha256": "c5e799737b1c04df22f333303c3867f0daee21aa92d7cc41be679b79088bc349",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/OJ.csv",
+      "upstream": "78bfb636a1df0e268d0fe338c854850012089169",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/PALLAD.csv",
+      "bytes": 8234,
+      "sha256": "dc7167c3184511b900658647c1d88092e8f50efa1d9f55474b28c9e48213e4de",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/PALLAD.csv",
+      "upstream": "0188fd91164bb4a4befb6cba1f0d99d996ef1cfb",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/PLAT.csv",
+      "bytes": 9550,
+      "sha256": "afb4f70fb4853ef3e100339184b3445a4188ef6b431f0b1b65f6592942384250",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/PLAT.csv",
+      "upstream": "33466725fc521796c168e3827999658c0b1e8982",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/RAPESEED.csv",
+      "bytes": 4051,
+      "sha256": "08ee0171ee3dde36a98b90588b679bb06be658d434cf8b7a3261003073e6ddf9",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/RAPESEED.csv",
+      "upstream": "8b3b20e730aeac2d91773cffc327b872f19f7479",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/REDWHEAT.csv",
+      "bytes": 6166,
+      "sha256": "d3c32d949944ac7259f1874d7d252e013383ca1fd1efec24d6f2fb48e13b3007",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/REDWHEAT.csv",
+      "upstream": "9f9f57498e0a87d4f1f161fc76b8836a1a710be7",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/RICE.csv",
+      "bytes": 9362,
+      "sha256": "526b075a3db300f36303ea1cb744e14ee0325d7396cd9ff0da0a12d329efcba8",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/RICE.csv",
+      "upstream": "740f12fc05eb9ab73dc5279a9c2d91a1fa4ffaf6",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/ROBUSTA.csv",
+      "bytes": 4192,
+      "sha256": "433fcd3e307fa45a5632056b3600532449dc5fa957cca33d58ba125a821a1262",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/ROBUSTA.csv",
+      "upstream": "4ea881b2befd3586c13c85ec23b85ae2f3879d16",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/SILVER-mini.csv",
+      "bytes": 14485,
+      "sha256": "cfc4bed143fdf7b9e72ab1d931333d119c0b1ccd3aaf7adc56e2569a9d38868f",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/SILVER-mini.csv",
+      "upstream": "0efe2dcc15bae22bf1f49952cd9a197f3ef222e7",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/SILVER.csv",
+      "bytes": 12370,
+      "sha256": "83d196bed9f6f2188efeed6a77a546553eeef8199e8aed6ed992939440f17421",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/SILVER.csv",
+      "upstream": "f40de112bdb429e537c027b9bf165d9d8b0b39d0",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/SOYBEAN.csv",
+      "bytes": 1842,
+      "sha256": "8b3a0c91c11737d6e6f17bd8a6f995b429f2e60c7df4ad26be50bd7a8e6bc2a2",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/SOYBEAN.csv",
+      "upstream": "446c798a3e417c5a3ab5d08667af05ffa87dc42a",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/SOYBEAN_mini.csv",
+      "bytes": 5649,
+      "sha256": "6d74d00fec83cf6bbc900d6a95510ce2d6a5af4cfe2004b5bb642f12d2325ac8",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/SOYBEAN_mini.csv",
+      "upstream": "eed0f69f1d9a2000bb0a56a33c09e960648103d9",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/SOYMEAL.csv",
+      "bytes": 19326,
+      "sha256": "77c2248962246543b654ef5b558ad680ac0222daebd0ce4f16519b137443ef28",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/SOYMEAL.csv",
+      "upstream": "43c1f684b6a928ec0c09652eca5c86e1cb1c2455",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/SOYOIL.csv",
+      "bytes": 19467,
+      "sha256": "7a5346d8c3399283d0cff80fd84014a7cef7c62796386580e2665c8db4c72fd7",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/SOYOIL.csv",
+      "upstream": "1a23c1429cf49736baf723e5edb7bb4b30d62ce7",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/STEEL.csv",
+      "bytes": 7999,
+      "sha256": "ff6a0b49eff61a23b44c2c7276a693fb865b24a8bd4865dbf933cf20687540e4",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/STEEL.csv",
+      "upstream": "806ef65c2c875d6fc20b73cee37aa55e179657d5",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/SUGAR11.csv",
+      "bytes": 10067,
+      "sha256": "d832efe9dbbc42971805c4563f9dd84fddcdaba4f179f9a33abc8450980802af",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/SUGAR11.csv",
+      "upstream": "f1d79caa316e48f570b1454cb26c89db178485a1",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/SUGAR16.csv",
+      "bytes": 4145,
+      "sha256": "f932ef75559e123d8cd8c6034c009148afa8d0c0f7327e1fdfd4d21f27b4a4e7",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/SUGAR16.csv",
+      "upstream": "f6762d145af8c4012fbbe64220ad4dcc486cea11",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/SUGAR_WHITE.csv",
+      "bytes": 8140,
+      "sha256": "3a0944578b5c1cfd4df6345935b886be1040d0752df942bf9ccfd418b3b3e799",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/SUGAR_WHITE.csv",
+      "upstream": "f548bbdabf2631de498c2060358a5d93df127a7d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/TIN_LME.csv",
+      "bytes": 197,
+      "sha256": "cab9f9ce74ee5dc84f173cd9bff4dcbf1308a659bb414efc382162eb4bebfb38",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/TIN_LME.csv",
+      "upstream": "40bbbb37c6dc79477ea6d404f7bf1443c5e37b01",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/WHEAT.csv",
+      "bytes": 2406,
+      "sha256": "8c6af70b2d67a645d2d53b0d9f410238e817f77274e828b9d2eb69f2b0715f53",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/WHEAT.csv",
+      "upstream": "46c2bcbbd0ef53e852d460bc2a6dd1bfd484bcfe",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/WHEAT_ICE.csv",
+      "bytes": 2876,
+      "sha256": "5173b2fb8b879280e3c7ea4c81a0ca8bc8326e9330871d47bae9fb42d309bf65",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/WHEAT_ICE.csv",
+      "upstream": "b82a94bd60dc838bacf061361899ef7a4b0ffbbe",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/WHEAT_mini.csv",
+      "bytes": 6448,
+      "sha256": "cff730148a571fce9c90c3aac811b430af3c4205da05359656086464a0d8ead8",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/WHEAT_mini.csv",
+      "upstream": "3084cd7629f1d21e5b5caaa0f32656d5d198e865",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/WHEY.csv",
+      "bytes": 8892,
+      "sha256": "5e140a6049bcb23f91f9dfd67c3ad1fb8197b105d227ffce2331393f07913f9a",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/WHEY.csv",
+      "upstream": "e11de507f495b56b6baafba0af2cdcb0aa170834",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "data/futures/roll_calendars_csv/ZINC_LME.csv",
+      "bytes": 197,
+      "sha256": "e9e6bbc42c9e92983da43ee88433fb22851f457b4a34023ed51045e7d28da6ce",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/roll_calendars_csv/ZINC_LME.csv",
+      "upstream": "661931cb98814669ebcf935ee492f45c8b5d8f32",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "docs/data.md",
+      "bytes": 76517,
+      "sha256": "369a4ad64f2dd23b6720418d5c0af7a45f33ce6fb7351c4590207f55bc17f5e3",
+      "source": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/docs/data.md",
+      "upstream": "9e7d823b096af3fd2ad0a1e805f6a73c7c50132b",
+      "upstream_hash": "Git_blob_SHA1"
+    }
+  ],
+  "failures": [],
+  "instruments": {
+    "ALUMINIUM": [
+      "data/futures/adjusted_prices_csv/ALUMINIUM.csv",
+      "data/futures/multiple_prices_csv/ALUMINIUM.csv",
+      "data/futures/roll_calendars_csv/ALUMINIUM.csv"
+    ],
+    "ALUMINIUM_LME": [
+      "data/futures/adjusted_prices_csv/ALUMINIUM_LME.csv",
+      "data/futures/multiple_prices_csv/ALUMINIUM_LME.csv",
+      "data/futures/roll_calendars_csv/ALUMINIUM_LME.csv"
+    ],
+    "BBCOMM": [
+      "data/futures/adjusted_prices_csv/BBCOMM.csv",
+      "data/futures/multiple_prices_csv/BBCOMM.csv",
+      "data/futures/roll_calendars_csv/BBCOMM.csv"
+    ],
+    "BRENT": [
+      "data/futures/roll_calendars_csv/BRENT.csv"
+    ],
+    "BRENT-LAST": [
+      "data/futures/adjusted_prices_csv/BRENT-LAST.csv",
+      "data/futures/multiple_prices_csv/BRENT-LAST.csv",
+      "data/futures/roll_calendars_csv/BRENT-LAST.csv"
+    ],
+    "BRENT_W": [
+      "data/futures/adjusted_prices_csv/BRENT_W.csv",
+      "data/futures/multiple_prices_csv/BRENT_W.csv",
+      "data/futures/roll_calendars_csv/BRENT_W.csv"
+    ],
+    "BUTTER": [
+      "data/futures/adjusted_prices_csv/BUTTER.csv",
+      "data/futures/multiple_prices_csv/BUTTER.csv",
+      "data/futures/roll_calendars_csv/BUTTER.csv"
+    ],
+    "CANOLA": [
+      "data/futures/adjusted_prices_csv/CANOLA.csv",
+      "data/futures/multiple_prices_csv/CANOLA.csv",
+      "data/futures/roll_calendars_csv/CANOLA.csv"
+    ],
+    "CHEESE": [
+      "data/futures/adjusted_prices_csv/CHEESE.csv",
+      "data/futures/multiple_prices_csv/CHEESE.csv",
+      "data/futures/roll_calendars_csv/CHEESE.csv"
+    ],
+    "COAL": [
+      "data/futures/adjusted_prices_csv/COAL.csv",
+      "data/futures/multiple_prices_csv/COAL.csv",
+      "data/futures/roll_calendars_csv/COAL.csv"
+    ],
+    "COAL-GEORDIE": [
+      "data/futures/adjusted_prices_csv/COAL-GEORDIE.csv",
+      "data/futures/multiple_prices_csv/COAL-GEORDIE.csv",
+      "data/futures/roll_calendars_csv/COAL-GEORDIE.csv"
+    ],
+    "COCOA": [
+      "data/futures/adjusted_prices_csv/COCOA.csv",
+      "data/futures/multiple_prices_csv/COCOA.csv",
+      "data/futures/roll_calendars_csv/COCOA.csv"
+    ],
+    "COCOA_LDN": [
+      "data/futures/adjusted_prices_csv/COCOA_LDN.csv",
+      "data/futures/multiple_prices_csv/COCOA_LDN.csv",
+      "data/futures/roll_calendars_csv/COCOA_LDN.csv"
+    ],
+    "COFFEE": [
+      "data/futures/adjusted_prices_csv/COFFEE.csv",
+      "data/futures/multiple_prices_csv/COFFEE.csv",
+      "data/futures/roll_calendars_csv/COFFEE.csv"
+    ],
+    "COPPER": [
+      "data/futures/adjusted_prices_csv/COPPER.csv",
+      "data/futures/multiple_prices_csv/COPPER.csv",
+      "data/futures/roll_calendars_csv/COPPER.csv"
+    ],
+    "COPPER-micro": [
+      "data/futures/adjusted_prices_csv/COPPER-micro.csv",
+      "data/futures/multiple_prices_csv/COPPER-micro.csv",
+      "data/futures/roll_calendars_csv/COPPER-micro.csv"
+    ],
+    "COPPER-mini": [
+      "data/futures/adjusted_prices_csv/COPPER-mini.csv",
+      "data/futures/multiple_prices_csv/COPPER-mini.csv",
+      "data/futures/roll_calendars_csv/COPPER-mini.csv"
+    ],
+    "COPPER_LME": [
+      "data/futures/adjusted_prices_csv/COPPER_LME.csv",
+      "data/futures/multiple_prices_csv/COPPER_LME.csv",
+      "data/futures/roll_calendars_csv/COPPER_LME.csv"
+    ],
+    "CORN": [
+      "data/futures/adjusted_prices_csv/CORN.csv",
+      "data/futures/multiple_prices_csv/CORN.csv",
+      "data/futures/roll_calendars_csv/CORN.csv"
+    ],
+    "CORN_mini": [
+      "data/futures/adjusted_prices_csv/CORN_mini.csv",
+      "data/futures/multiple_prices_csv/CORN_mini.csv",
+      "data/futures/roll_calendars_csv/CORN_mini.csv"
+    ],
+    "COTTON": [
+      "data/futures/adjusted_prices_csv/COTTON.csv",
+      "data/futures/multiple_prices_csv/COTTON.csv"
+    ],
+    "COTTON2": [
+      "data/futures/adjusted_prices_csv/COTTON2.csv",
+      "data/futures/multiple_prices_csv/COTTON2.csv",
+      "data/futures/roll_calendars_csv/COTTON2.csv"
+    ],
+    "CRUDE_ICE": [
+      "data/futures/adjusted_prices_csv/CRUDE_ICE.csv",
+      "data/futures/multiple_prices_csv/CRUDE_ICE.csv",
+      "data/futures/roll_calendars_csv/CRUDE_ICE.csv"
+    ],
+    "CRUDE_W": [
+      "data/futures/adjusted_prices_csv/CRUDE_W.csv",
+      "data/futures/multiple_prices_csv/CRUDE_W.csv",
+      "data/futures/roll_calendars_csv/CRUDE_W.csv"
+    ],
+    "CRUDE_W_micro": [
+      "data/futures/adjusted_prices_csv/CRUDE_W_micro.csv",
+      "data/futures/multiple_prices_csv/CRUDE_W_micro.csv"
+    ],
+    "CRUDE_W_mini": [
+      "data/futures/adjusted_prices_csv/CRUDE_W_mini.csv",
+      "data/futures/multiple_prices_csv/CRUDE_W_mini.csv",
+      "data/futures/roll_calendars_csv/CRUDE_W_mini.csv"
+    ],
+    "ETHANOL": [
+      "data/futures/adjusted_prices_csv/ETHANOL.csv",
+      "data/futures/multiple_prices_csv/ETHANOL.csv",
+      "data/futures/roll_calendars_csv/ETHANOL.csv"
+    ],
+    "EUA": [
+      "data/futures/adjusted_prices_csv/EUA.csv",
+      "data/futures/multiple_prices_csv/EUA.csv",
+      "data/futures/roll_calendars_csv/EUA.csv"
+    ],
+    "FEEDCOW": [
+      "data/futures/adjusted_prices_csv/FEEDCOW.csv",
+      "data/futures/multiple_prices_csv/FEEDCOW.csv",
+      "data/futures/roll_calendars_csv/FEEDCOW.csv"
+    ],
+    "GAS-LAST": [
+      "data/futures/adjusted_prices_csv/GAS-LAST.csv",
+      "data/futures/multiple_prices_csv/GAS-LAST.csv",
+      "data/futures/roll_calendars_csv/GAS-LAST.csv"
+    ],
+    "GAS-PEN": [
+      "data/futures/adjusted_prices_csv/GAS-PEN.csv",
+      "data/futures/multiple_prices_csv/GAS-PEN.csv",
+      "data/futures/roll_calendars_csv/GAS-PEN.csv"
+    ],
+    "GASOIL": [
+      "data/futures/adjusted_prices_csv/GASOIL.csv",
+      "data/futures/multiple_prices_csv/GASOIL.csv",
+      "data/futures/roll_calendars_csv/GASOIL.csv"
+    ],
+    "GASOILINE": [
+      "data/futures/adjusted_prices_csv/GASOILINE.csv",
+      "data/futures/multiple_prices_csv/GASOILINE.csv",
+      "data/futures/roll_calendars_csv/GASOILINE.csv"
+    ],
+    "GASOILINE_ICE": [
+      "data/futures/adjusted_prices_csv/GASOILINE_ICE.csv",
+      "data/futures/multiple_prices_csv/GASOILINE_ICE.csv",
+      "data/futures/roll_calendars_csv/GASOILINE_ICE.csv"
+    ],
+    "GASOILINE_micro": [
+      "data/futures/adjusted_prices_csv/GASOILINE_micro.csv",
+      "data/futures/multiple_prices_csv/GASOILINE_micro.csv",
+      "data/futures/roll_calendars_csv/GASOILINE_micro.csv"
+    ],
+    "GAS_US": [
+      "data/futures/adjusted_prices_csv/GAS_US.csv",
+      "data/futures/multiple_prices_csv/GAS_US.csv",
+      "data/futures/roll_calendars_csv/GAS_US.csv"
+    ],
+    "GAS_US_mini": [
+      "data/futures/adjusted_prices_csv/GAS_US_mini.csv",
+      "data/futures/multiple_prices_csv/GAS_US_mini.csv",
+      "data/futures/roll_calendars_csv/GAS_US_mini.csv"
+    ],
+    "GICS": [
+      "data/futures/adjusted_prices_csv/GICS.csv",
+      "data/futures/multiple_prices_csv/GICS.csv",
+      "data/futures/roll_calendars_csv/GICS.csv"
+    ],
+    "GOLD": [
+      "data/futures/adjusted_prices_csv/GOLD.csv",
+      "data/futures/multiple_prices_csv/GOLD.csv",
+      "data/futures/roll_calendars_csv/GOLD.csv"
+    ],
+    "GOLD-mini": [
+      "data/futures/adjusted_prices_csv/GOLD-mini.csv",
+      "data/futures/multiple_prices_csv/GOLD-mini.csv",
+      "data/futures/roll_calendars_csv/GOLD-mini.csv"
+    ],
+    "GOLD_micro": [
+      "data/futures/adjusted_prices_csv/GOLD_micro.csv",
+      "data/futures/multiple_prices_csv/GOLD_micro.csv",
+      "data/futures/roll_calendars_csv/GOLD_micro.csv"
+    ],
+    "HEATOIL": [
+      "data/futures/adjusted_prices_csv/HEATOIL.csv",
+      "data/futures/multiple_prices_csv/HEATOIL.csv",
+      "data/futures/roll_calendars_csv/HEATOIL.csv"
+    ],
+    "HEATOIL-ICE": [
+      "data/futures/adjusted_prices_csv/HEATOIL-ICE.csv",
+      "data/futures/multiple_prices_csv/HEATOIL-ICE.csv",
+      "data/futures/roll_calendars_csv/HEATOIL-ICE.csv"
+    ],
+    "HEATOIL-mini": [
+      "data/futures/roll_calendars_csv/HEATOIL-mini.csv"
+    ],
+    "IRON": [
+      "data/futures/adjusted_prices_csv/IRON.csv",
+      "data/futures/multiple_prices_csv/IRON.csv",
+      "data/futures/roll_calendars_csv/IRON.csv"
+    ],
+    "LEAD_LME": [
+      "data/futures/adjusted_prices_csv/LEAD_LME.csv",
+      "data/futures/multiple_prices_csv/LEAD_LME.csv",
+      "data/futures/roll_calendars_csv/LEAD_LME.csv"
+    ],
+    "LEANHOG": [
+      "data/futures/adjusted_prices_csv/LEANHOG.csv",
+      "data/futures/multiple_prices_csv/LEANHOG.csv",
+      "data/futures/roll_calendars_csv/LEANHOG.csv"
+    ],
+    "LIVECOW": [
+      "data/futures/adjusted_prices_csv/LIVECOW.csv",
+      "data/futures/multiple_prices_csv/LIVECOW.csv",
+      "data/futures/roll_calendars_csv/LIVECOW.csv"
+    ],
+    "LUMBER": [
+      "data/futures/roll_calendars_csv/LUMBER.csv"
+    ],
+    "LUMBER-new": [
+      "data/futures/adjusted_prices_csv/LUMBER-new.csv",
+      "data/futures/multiple_prices_csv/LUMBER-new.csv",
+      "data/futures/roll_calendars_csv/LUMBER-new.csv"
+    ],
+    "MILK": [
+      "data/futures/adjusted_prices_csv/MILK.csv",
+      "data/futures/multiple_prices_csv/MILK.csv",
+      "data/futures/roll_calendars_csv/MILK.csv"
+    ],
+    "MILKDRY": [
+      "data/futures/adjusted_prices_csv/MILKDRY.csv",
+      "data/futures/multiple_prices_csv/MILKDRY.csv",
+      "data/futures/roll_calendars_csv/MILKDRY.csv"
+    ],
+    "MILKWET": [
+      "data/futures/adjusted_prices_csv/MILKWET.csv",
+      "data/futures/multiple_prices_csv/MILKWET.csv",
+      "data/futures/roll_calendars_csv/MILKWET.csv"
+    ],
+    "MILLWHEAT": [
+      "data/futures/adjusted_prices_csv/MILLWHEAT.csv",
+      "data/futures/multiple_prices_csv/MILLWHEAT.csv",
+      "data/futures/roll_calendars_csv/MILLWHEAT.csv"
+    ],
+    "NICKEL_LME": [
+      "data/futures/adjusted_prices_csv/NICKEL_LME.csv",
+      "data/futures/multiple_prices_csv/NICKEL_LME.csv",
+      "data/futures/roll_calendars_csv/NICKEL_LME.csv"
+    ],
+    "OATIES": [
+      "data/futures/adjusted_prices_csv/OATIES.csv",
+      "data/futures/multiple_prices_csv/OATIES.csv",
+      "data/futures/roll_calendars_csv/OATIES.csv"
+    ],
+    "OJ": [
+      "data/futures/adjusted_prices_csv/OJ.csv",
+      "data/futures/multiple_prices_csv/OJ.csv",
+      "data/futures/roll_calendars_csv/OJ.csv"
+    ],
+    "PALLAD": [
+      "data/futures/adjusted_prices_csv/PALLAD.csv",
+      "data/futures/multiple_prices_csv/PALLAD.csv",
+      "data/futures/roll_calendars_csv/PALLAD.csv"
+    ],
+    "PLAT": [
+      "data/futures/adjusted_prices_csv/PLAT.csv",
+      "data/futures/multiple_prices_csv/PLAT.csv",
+      "data/futures/roll_calendars_csv/PLAT.csv"
+    ],
+    "RAPESEED": [
+      "data/futures/roll_calendars_csv/RAPESEED.csv"
+    ],
+    "REDWHEAT": [
+      "data/futures/adjusted_prices_csv/REDWHEAT.csv",
+      "data/futures/multiple_prices_csv/REDWHEAT.csv",
+      "data/futures/roll_calendars_csv/REDWHEAT.csv"
+    ],
+    "RICE": [
+      "data/futures/adjusted_prices_csv/RICE.csv",
+      "data/futures/multiple_prices_csv/RICE.csv",
+      "data/futures/roll_calendars_csv/RICE.csv"
+    ],
+    "ROBUSTA": [
+      "data/futures/adjusted_prices_csv/ROBUSTA.csv",
+      "data/futures/multiple_prices_csv/ROBUSTA.csv",
+      "data/futures/roll_calendars_csv/ROBUSTA.csv"
+    ],
+    "SILVER": [
+      "data/futures/adjusted_prices_csv/SILVER.csv",
+      "data/futures/multiple_prices_csv/SILVER.csv",
+      "data/futures/roll_calendars_csv/SILVER.csv"
+    ],
+    "SILVER-mini": [
+      "data/futures/roll_calendars_csv/SILVER-mini.csv"
+    ],
+    "SOYBEAN": [
+      "data/futures/adjusted_prices_csv/SOYBEAN.csv",
+      "data/futures/multiple_prices_csv/SOYBEAN.csv",
+      "data/futures/roll_calendars_csv/SOYBEAN.csv"
+    ],
+    "SOYBEAN_mini": [
+      "data/futures/adjusted_prices_csv/SOYBEAN_mini.csv",
+      "data/futures/multiple_prices_csv/SOYBEAN_mini.csv",
+      "data/futures/roll_calendars_csv/SOYBEAN_mini.csv"
+    ],
+    "SOYMEAL": [
+      "data/futures/adjusted_prices_csv/SOYMEAL.csv",
+      "data/futures/multiple_prices_csv/SOYMEAL.csv",
+      "data/futures/roll_calendars_csv/SOYMEAL.csv"
+    ],
+    "SOYOIL": [
+      "data/futures/adjusted_prices_csv/SOYOIL.csv",
+      "data/futures/multiple_prices_csv/SOYOIL.csv",
+      "data/futures/roll_calendars_csv/SOYOIL.csv"
+    ],
+    "STEEL": [
+      "data/futures/adjusted_prices_csv/STEEL.csv",
+      "data/futures/multiple_prices_csv/STEEL.csv",
+      "data/futures/roll_calendars_csv/STEEL.csv"
+    ],
+    "SUGAR11": [
+      "data/futures/adjusted_prices_csv/SUGAR11.csv",
+      "data/futures/multiple_prices_csv/SUGAR11.csv",
+      "data/futures/roll_calendars_csv/SUGAR11.csv"
+    ],
+    "SUGAR16": [
+      "data/futures/adjusted_prices_csv/SUGAR16.csv",
+      "data/futures/multiple_prices_csv/SUGAR16.csv",
+      "data/futures/roll_calendars_csv/SUGAR16.csv"
+    ],
+    "SUGAR_WHITE": [
+      "data/futures/adjusted_prices_csv/SUGAR_WHITE.csv",
+      "data/futures/multiple_prices_csv/SUGAR_WHITE.csv",
+      "data/futures/roll_calendars_csv/SUGAR_WHITE.csv"
+    ],
+    "TIN_LME": [
+      "data/futures/adjusted_prices_csv/TIN_LME.csv",
+      "data/futures/multiple_prices_csv/TIN_LME.csv",
+      "data/futures/roll_calendars_csv/TIN_LME.csv"
+    ],
+    "WHEAT": [
+      "data/futures/adjusted_prices_csv/WHEAT.csv",
+      "data/futures/multiple_prices_csv/WHEAT.csv",
+      "data/futures/roll_calendars_csv/WHEAT.csv"
+    ],
+    "WHEAT_ICE": [
+      "data/futures/adjusted_prices_csv/WHEAT_ICE.csv",
+      "data/futures/multiple_prices_csv/WHEAT_ICE.csv",
+      "data/futures/roll_calendars_csv/WHEAT_ICE.csv"
+    ],
+    "WHEAT_mini": [
+      "data/futures/adjusted_prices_csv/WHEAT_mini.csv",
+      "data/futures/multiple_prices_csv/WHEAT_mini.csv",
+      "data/futures/roll_calendars_csv/WHEAT_mini.csv"
+    ],
+    "WHEY": [
+      "data/futures/adjusted_prices_csv/WHEY.csv",
+      "data/futures/multiple_prices_csv/WHEY.csv",
+      "data/futures/roll_calendars_csv/WHEY.csv"
+    ],
+    "ZINC_LME": [
+      "data/futures/adjusted_prices_csv/ZINC_LME.csv",
+      "data/futures/multiple_prices_csv/ZINC_LME.csv",
+      "data/futures/roll_calendars_csv/ZINC_LME.csv"
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "protocol_id": "CHINA_RESEARCH23_FUTURES_COVERAGE_V1",
+  "st_shape": {
+    "nodes": 311,
+    "stocks": 263,
+    "bonds": 25,
+    "targets": 23,
+    "features": 26
+  },
+  "feature_shape": [
+    3217,
+    311,
+    26
+  ],
+  "full_target_coverage": true,
+  "split_summary": [
+    {
+      "split": "TRAIN",
+      "reference_sessions": 2733,
+      "full_quote_dates": 1844,
+      "any_quote_dates": 2730,
+      "no_quote_dates": [
+        "2011-12-02",
+        "2013-11-20",
+        "2019-04-22"
+      ],
+      "supervised_origins": 2726,
+      "valid_labels": {
+        "1": 59094,
+        "5": 58342,
+        "10": 57471,
+        "20": 55734
+      },
+      "all_targets_valid_origins": {
+        "1": 1811,
+        "5": 1722,
+        "10": 1641,
+        "20": 1490
+      }
+    },
+    {
+      "split": "VAL",
+      "reference_sessions": 484,
+      "full_quote_dates": 481,
+      "any_quote_dates": 484,
+      "no_quote_dates": [],
+      "supervised_origins": 483,
+      "valid_labels": {
+        "1": 11101,
+        "5": 10993,
+        "10": 10858,
+        "20": 10592
+      },
+      "all_targets_valid_origins": {
+        "1": 477,
+        "5": 461,
+        "10": 441,
+        "20": 405
+      }
+    }
+  ],
+  "numerical_test_rows": 0
+}

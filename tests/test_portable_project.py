@@ -86,11 +86,45 @@ def test_checkpoint_optimizer_scheduler_and_rng_roundtrip(tmp_path):
 
 def test_train_without_execute_only_preflight(monkeypatch,tmp_path):
     from cmgm_c4.cli import main
-    monkeypatch.setattr(sys,'argv',['run.py','train','--output',str(tmp_path/'untouched')])
+    monkeypatch.setattr(sys,'argv',['run.py','train','--archived-data','--output',str(tmp_path/'untouched')])
     with patch('cmgm_c4.cli.subprocess.call',return_value=0) as child:
         assert main()==0
         assert 'pytest' in child.call_args[0][0]
     assert not (tmp_path/'untouched').exists()
+
+@pytest.mark.parametrize(('model', 'batch_size'), [
+    ('c4v2/full', 64), ('baselines/GRU', None), ('c4v2/no_temporal', 64),
+])
+def test_new_training_cli_selects_replacement_panel(monkeypatch, tmp_path, model, batch_size):
+    from cmgm_c4.cli import main
+    from cmgm_c4.data.panel import MarketPanel
+
+    root = project_root()
+    default = read(root / 'configs/default_training_data.json')
+    output = tmp_path / 'untouched'
+    monkeypatch.setattr(sys, 'argv', ['run.py', 'train', '--model', model, '--execute',
+                                     '--output', str(output), '--device', 'cpu'])
+    with train_val_guard(), patch('cmgm_c4.training.train.train') as train:
+        main()
+    train.assert_called_once()
+    assert train.call_args.args[0] == model
+    assert train.call_args.kwargs['data_dir'] == root / default['panel']
+    assert train.call_args.kwargs['batch_size'] == batch_size
+    panel = MarketPanel(train.call_args.kwargs['data_dir'])
+    assert [panel.targets[i] for i in (0, 1, 3, 18)] == ['FUT_RU', 'FUT_TA', 'FUT_L', 'FUT_P']
+    assert not output.exists()
+
+
+def test_resume_archived_cli_keeps_original_dataset(monkeypatch, tmp_path):
+    from cmgm_c4.cli import main
+
+    (tmp_path / 'config.json').write_text(json.dumps({'dataset_sha256': 'archived'}))
+    monkeypatch.setattr(sys, 'argv', ['run.py', 'train', '--resume', '--execute',
+                                     '--output', str(tmp_path), '--device', 'cpu'])
+    with patch('cmgm_c4.training.train.train') as train:
+        main()
+    assert train.call_args.kwargs['data_dir'] is None
+
 
 def test_relocated_copy_restores_without_original_repo(tmp_path):
     root=project_root();dest=tmp_path/'relocated'

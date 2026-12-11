@@ -1,0 +1,26 @@
+[
+  {
+    "asset_id": "FUT_FU",
+    "date": "2014-12-31",
+    "source_id": "sina_continuous_exploratory_v1",
+    "reason": "PRECAUTIONARY_FORWARD_FINGERPRINT_TIME_UNCERTAINTY",
+    "evidence": "experiments/phase_e_sourceqa/timing_match_adjudication.csv",
+    "evidence_sha256": "f58a6de09ac6715e60eeef6997bfdd131fee3f5240e9c4bb2848f242f6138baf",
+    "rule_version": "RESEARCH23_SOURCE_Q1",
+    "certainty": "THIN_FLAT_SAME_DAY_ALSO_MATCHES_NOT_CONFIRMED_DATE_ERROR",
+    "action": "MASK_ENTIRE_OBSERVATION_BEFORE_FEATURES_LABELS_AND_TRAIN_FIT",
+    "replacement_price": ""
+  },
+  {
+    "asset_id": "FUT_FU",
+    "date": "2016-04-11",
+    "source_id": "sina_continuous_exploratory_v1",
+    "reason": "PRECAUTIONARY_FORWARD_FINGERPRINT_TIME_UNCERTAINTY",
+    "evidence": "experiments/phase_e_sourceqa/timing_match_adjudication.csv",
+    "evidence_sha256": "f58a6de09ac6715e60eeef6997bfdd131fee3f5240e9c4bb2848f242f6138baf",
+    "rule_version": "RESEARCH23_SOURCE_Q1",
+    "certainty": "THIN_FLAT_NEXT_DAY_MATCH_NOT_CONFIRMED_DATE_ERROR",
+    "action": "MASK_ENTIRE_OBSERVATION_BEFORE_FEATURES_LABELS_AND_TRAIN_FIT",
+    "replacement_price": ""
+  }
+]

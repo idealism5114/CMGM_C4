@@ -1,0 +1,5 @@
+{
+  "protocol_id": "CHINA_RESEARCH23_FUTURES_COVERAGE_V1",
+  "panel": "datasets/china_market/futures_coverage_v1/panel",
+  "dataset_sha256": "e30dbd43bad02b472325db2dd8772b6954eb91c667154120544eddd28aee7e31"
+}

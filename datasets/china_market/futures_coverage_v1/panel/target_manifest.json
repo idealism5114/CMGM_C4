@@ -1,0 +1,267 @@
+{
+  "protocol_id": "CHINA_RESEARCH23_FUTURES_COVERAGE_V1",
+  "target_ids": [
+    "FUT_RU",
+    "FUT_TA",
+    "FUT_CF",
+    "FUT_L",
+    "FUT_HC",
+    "FUT_J",
+    "FUT_JM",
+    "FUT_FU",
+    "FUT_C",
+    "FUT_MA",
+    "FUT_SR",
+    "FUT_OI",
+    "FUT_RM",
+    "FUT_RB",
+    "FUT_M",
+    "FUT_CU",
+    "FUT_AL",
+    "FUT_ZN",
+    "FUT_P",
+    "FUT_NI",
+    "FUT_A",
+    "FUT_I",
+    "FUT_Y"
+  ],
+  "horizons": [
+    1,
+    5,
+    10,
+    20
+  ],
+  "label_type": "decimal_return",
+  "targets": [
+    {
+      "order": 0,
+      "asset_id": "FUT_RU",
+      "variety": "RU",
+      "exchange": "SHFE",
+      "name_en": "natural_rubber",
+      "role": "input_and_target",
+      "vendor_symbol": "RU0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 1,
+      "asset_id": "FUT_TA",
+      "variety": "TA",
+      "exchange": "CZCE",
+      "name_en": "pta",
+      "role": "input_and_target",
+      "vendor_symbol": "TA0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 2,
+      "asset_id": "FUT_CF",
+      "variety": "CF",
+      "exchange": "CZCE",
+      "name_en": "cotton",
+      "role": "input_and_target",
+      "vendor_symbol": "CF0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 3,
+      "asset_id": "FUT_L",
+      "variety": "L",
+      "exchange": "DCE",
+      "name_en": "polyethylene",
+      "role": "input_and_target",
+      "vendor_symbol": "L0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 4,
+      "asset_id": "FUT_HC",
+      "variety": "HC",
+      "exchange": "SHFE",
+      "name_en": "hot_rolled_coil",
+      "role": "input_and_target",
+      "vendor_symbol": "HC0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 5,
+      "asset_id": "FUT_J",
+      "variety": "J",
+      "exchange": "DCE",
+      "name_en": "metallurgical_coke",
+      "role": "input_and_target",
+      "vendor_symbol": "J0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 6,
+      "asset_id": "FUT_JM",
+      "variety": "JM",
+      "exchange": "DCE",
+      "name_en": "coking_coal",
+      "role": "input_and_target",
+      "vendor_symbol": "JM0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 7,
+      "asset_id": "FUT_FU",
+      "variety": "FU",
+      "exchange": "SHFE",
+      "name_en": "fuel_oil",
+      "role": "input_and_target",
+      "vendor_symbol": "FU0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 8,
+      "asset_id": "FUT_C",
+      "variety": "C",
+      "exchange": "DCE",
+      "name_en": "corn",
+      "role": "input_and_target",
+      "vendor_symbol": "C0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 9,
+      "asset_id": "FUT_MA",
+      "variety": "MA",
+      "exchange": "CZCE",
+      "name_en": "methanol",
+      "role": "input_and_target",
+      "vendor_symbol": "MA0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 10,
+      "asset_id": "FUT_SR",
+      "variety": "SR",
+      "exchange": "CZCE",
+      "name_en": "white_sugar",
+      "role": "input_and_target",
+      "vendor_symbol": "SR0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 11,
+      "asset_id": "FUT_OI",
+      "variety": "OI",
+      "exchange": "CZCE",
+      "name_en": "rapeseed_oil",
+      "role": "input_and_target",
+      "vendor_symbol": "OI0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 12,
+      "asset_id": "FUT_RM",
+      "variety": "RM",
+      "exchange": "CZCE",
+      "name_en": "rapeseed_meal",
+      "role": "input_and_target",
+      "vendor_symbol": "RM0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 13,
+      "asset_id": "FUT_RB",
+      "variety": "RB",
+      "exchange": "SHFE",
+      "name_en": "rebar",
+      "role": "input_and_target",
+      "vendor_symbol": "RB0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 14,
+      "asset_id": "FUT_M",
+      "variety": "M",
+      "exchange": "DCE",
+      "name_en": "soybean_meal",
+      "role": "input_and_target",
+      "vendor_symbol": "M0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 15,
+      "asset_id": "FUT_CU",
+      "variety": "CU",
+      "exchange": "SHFE",
+      "name_en": "copper",
+      "role": "input_and_target",
+      "vendor_symbol": "CU0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 16,
+      "asset_id": "FUT_AL",
+      "variety": "AL",
+      "exchange": "SHFE",
+      "name_en": "aluminium",
+      "role": "input_and_target",
+      "vendor_symbol": "AL0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 17,
+      "asset_id": "FUT_ZN",
+      "variety": "ZN",
+      "exchange": "SHFE",
+      "name_en": "zinc",
+      "role": "input_and_target",
+      "vendor_symbol": "ZN0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 18,
+      "asset_id": "FUT_P",
+      "variety": "P",
+      "exchange": "DCE",
+      "name_en": "palm_oil",
+      "role": "input_and_target",
+      "vendor_symbol": "P0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 19,
+      "asset_id": "FUT_NI",
+      "variety": "NI",
+      "exchange": "SHFE",
+      "name_en": "nickel",
+      "role": "input_and_target",
+      "vendor_symbol": "NI0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 20,
+      "asset_id": "FUT_A",
+      "variety": "A",
+      "exchange": "DCE",
+      "name_en": "soybean_no1",
+      "role": "input_and_target",
+      "vendor_symbol": "A0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 21,
+      "asset_id": "FUT_I",
+      "variety": "I",
+      "exchange": "DCE",
+      "name_en": "iron_ore",
+      "role": "input_and_target",
+      "vendor_symbol": "I0",
+      "source_id": "sina_continuous_exploratory_v1"
+    },
+    {
+      "order": 22,
+      "asset_id": "FUT_Y",
+      "variety": "Y",
+      "exchange": "DCE",
+      "name_en": "soybean_oil",
+      "role": "input_and_target",
+      "vendor_symbol": "Y0",
+      "source_id": "sina_continuous_exploratory_v1"
+    }
+  ]
+}

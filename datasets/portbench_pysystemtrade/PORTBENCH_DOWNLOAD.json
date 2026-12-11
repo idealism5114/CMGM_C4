@@ -1,0 +1,568 @@
+{
+  "repository": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData",
+  "revision": "f0aac06fa74e98834a81b20cd7e0da8961d4d9c6",
+  "transport": "https://hf-mirror.com",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7096,
+      "sha256": "3de5012626989a215c6dd3d71028a902e84dbad1e4f41e011be1270511f3d5a1",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/README.md?download=true",
+      "upstream": "a5044e8c50b93a4fe4d9fbf3116e2cba569f0612",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "processed/asset_class_map.json",
+      "bytes": 4293,
+      "sha256": "89badac7533687e739222d805d409e1083f4e934eba9753e0a4a79fe6398ce70",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/processed/asset_class_map.json?download=true",
+      "upstream": "0e557f3fc366596234394570ff4979752eaeb11a",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "processed/bonds.csv",
+      "bytes": 2044537,
+      "sha256": "8de93db3c75902ba2ffaa3aff20ead8d5422676a339ea7403b75f52ef57ea223",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/processed/bonds.csv?download=true",
+      "upstream": "5cb45c3211dec369086cbcfb121071fc674191a4",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "processed/equities.csv",
+      "bytes": 55908826,
+      "sha256": "98eeea0bb308f8124c851468df1f501e40ce9ecb315d36c7e227723a17ad3176",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/processed/equities.csv?download=true",
+      "upstream": "98eeea0bb308f8124c851468df1f501e40ce9ecb315d36c7e227723a17ad3176",
+      "upstream_hash": "SHA256_LFS"
+    },
+    {
+      "path": "processed/time_ranges.json",
+      "bytes": 42768,
+      "sha256": "ea925ecd2e78ec690afead08b853d47386628c49e2d918b10a0d560895e0909f",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/processed/time_ranges.json?download=true",
+      "upstream": "f7d58297b2f4d149a6a959b3a800f604b473ab12",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/BAMLC0A0CM.csv",
+      "bytes": 49794,
+      "sha256": "2bf8ee3e7006c5dabb683115d3c3edfeb5047d254a4ad8a62a782cf2755ecb56",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/BAMLC0A0CM.csv?download=true",
+      "upstream": "a782e2e7edec82fcae116d86680726fb1fc60f13",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/BAMLC0A4CBBB.csv",
+      "bytes": 49877,
+      "sha256": "9ce2ea36f944601ed73040fd246cd986b1e7e60e58d4fc210a2336c95bf9c93c",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/BAMLC0A4CBBB.csv?download=true",
+      "upstream": "1a2a9de4356d6c188d7e11e572ad1a2affd31b1d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/BAMLH0A0HYM2.csv",
+      "bytes": 49868,
+      "sha256": "2e5879f369e37b21e44a565f926a4c950bc5fc32100d5cd7edd71d0378deb0ce",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/BAMLH0A0HYM2.csv?download=true",
+      "upstream": "50b5c4c638743b010de02380adde44f1afb322eb",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/DFII10.csv",
+      "bytes": 48272,
+      "sha256": "6778f6fb10bfe4b7f852ca3fa5e6b68afb3ad64bac147eafb6fdb0aad34f4b98",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/DFII10.csv?download=true",
+      "upstream": "3954300316e58df9fac4d10bb5566dc8cbe748c5",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/DFII30.csv",
+      "bytes": 48130,
+      "sha256": "451ea0e13bbe50f5f1f29b86393b18a75df5da64ebe961d2ed8b85805c54d42a",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/DFII30.csv?download=true",
+      "upstream": "a23ccaa8b114b5fa1bfe5cd76c4eaa3d53633572",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/DFII5.csv",
+      "bytes": 48576,
+      "sha256": "1269bf4f56b944fb9d8c6fac8e7b2f1e158435d0909d760003982c2921562041",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/DFII5.csv?download=true",
+      "upstream": "f3f37df125de1315e58e49629da2b11a5c7bd7f7",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/DGS1.csv",
+      "bytes": 47716,
+      "sha256": "40462db421adebb0713628cba056e89945168b4ca0a6894fc45ae04fe42fb711",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/DGS1.csv?download=true",
+      "upstream": "85ddca80c90d7b6c224f627d76970b85589dfb1b",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/DGS10.csv",
+      "bytes": 47720,
+      "sha256": "05328360f2dee1def21246d27e584d2d06cbe29d5280069af1fc6df4429d756e",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/DGS10.csv?download=true",
+      "upstream": "82f9dbcbf85feca7a19347a271da948ecbb2aaf7",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/DGS1MO.csv",
+      "bytes": 47699,
+      "sha256": "279de78e468bbc1ad36001ce7dad5e58939d08ff2b924ed9a12c442e18283c1c",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/DGS1MO.csv?download=true",
+      "upstream": "735e56af585b6b6cc044793f9c62519643bd2241",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/DGS2.csv",
+      "bytes": 47704,
+      "sha256": "5d795201a7ddb64c2af15497a4e0382c91c8ec7bec574d50f4d3fe3a29d59a08",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/DGS2.csv?download=true",
+      "upstream": "eb5dd541e7ebb423ad336e035f1be68e0dcdf47c",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/DGS30.csv",
+      "bytes": 47688,
+      "sha256": "c76a0cd7fe5d1ab9ed670319dce10364816da3817c4447fd7ebc75e236ded8e8",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/DGS30.csv?download=true",
+      "upstream": "129879fe53baafa58147b873ea861222909c86c0",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/DGS3MO.csv",
+      "bytes": 47752,
+      "sha256": "f0231ea7888f263aa38ed32ba79f17ccf147b9ae9230fb824e5770900348af09",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/DGS3MO.csv?download=true",
+      "upstream": "1d116e71ccaf004c9f1e6e37af6f637d8a2a97f5",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/DGS5.csv",
+      "bytes": 47728,
+      "sha256": "19340608634fcd267cf10272377ce309f4d2322f33adc6376e65c6ef1329f848",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/DGS5.csv?download=true",
+      "upstream": "3c4c1559cfb295a13a7cf1a55125d932bb532c79",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/DGS6MO.csv",
+      "bytes": 47731,
+      "sha256": "9bf4afbfacc465499571401d5d34f528319fa6b5e4f5f0ae4bdf9ec1d6acf961",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/DGS6MO.csv?download=true",
+      "upstream": "a421146f13aef5227d44538476f27b3d187d5b55",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/MORTGAGE15US.csv",
+      "bytes": 9976,
+      "sha256": "906f75710eedd534fc14bf2338b26157bc71741857125e4f1ea47371ee71e590",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/MORTGAGE15US.csv?download=true",
+      "upstream": "038e9ca9afd561a44ff7d1b23a678a5f7b9b1657",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/MORTGAGE30US.csv",
+      "bytes": 9967,
+      "sha256": "49f427dd7d7d0fd02e2204c299abd44c7dcdfaf6b897e13b3dfd32c8a6590009",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/MORTGAGE30US.csv?download=true",
+      "upstream": "6b410445e995f6c3c2bbdceb219fd7dadf84563c",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/T10Y2Y.csv",
+      "bytes": 48299,
+      "sha256": "300fe008fc3175d1353c8ddfeb27fe827d409349408edb0ba39032f60703fef8",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/T10Y2Y.csv?download=true",
+      "upstream": "94749e18eac1e8218bd24a8ddac38867bc9419fa",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/T10Y3M.csv",
+      "bytes": 48454,
+      "sha256": "a156207b643fb7aefae8f0062bfa9860531b94b3038bf083044f1eb1edc65414",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/T10Y3M.csv?download=true",
+      "upstream": "af8ac8f6cabb7fc0669efad0d559402c1866eb7d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/T10YIE.csv",
+      "bytes": 47750,
+      "sha256": "d526dc50717dd73583facb9188a0d2ebc5dd0986698c3c768da6be428e5ee196",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/T10YIE.csv?download=true",
+      "upstream": "c3119583d880e2b2aaf30a712fbb94fdec2bee9d",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/T5YIE.csv",
+      "bytes": 47738,
+      "sha256": "19b9fcb87d48b33f5829ccba46498cd4e6fc50774e68f5ae38214cd277bb98bf",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/T5YIE.csv?download=true",
+      "upstream": "5df2c88b3cb00f9408bf115080f09586cdbcda4c",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/T5YIFR.csv",
+      "bytes": 47732,
+      "sha256": "a4e087d3a8221b6fc5beb9c92bf3525552211d619730cc3357fd958bdf40e17e",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/T5YIFR.csv?download=true",
+      "upstream": "2ed9a8336c90cdd5599e3846e49937ae82521d1b",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/fred/bonds/TEDRATE.csv",
+      "bytes": 29310,
+      "sha256": "171f0bb1e3572178501bbfe53d2752409364ee307539d6552ba38159cf367907",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/fred/bonds/TEDRATE.csv?download=true",
+      "upstream": "a26967f91d1b5301456de2442c814de6a34a4393",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/kaggle/equities/nasdaq100-historical-data-2000-2026-upvote/NASDAQ100_Historical_Data.csv",
+      "bytes": 27569616,
+      "sha256": "5355285b81706b2feeadda5cda4492ec17c61fec3b9b0bd4adcc8aab1966a286",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/kaggle/equities/nasdaq100-historical-data-2000-2026-upvote/NASDAQ100_Historical_Data.csv?download=true",
+      "upstream": "5355285b81706b2feeadda5cda4492ec17c61fec3b9b0bd4adcc8aab1966a286",
+      "upstream_hash": "SHA256_LFS"
+    },
+    {
+      "path": "raw_data/metadata.json",
+      "bytes": 120327,
+      "sha256": "2e9366f2edb812d9916e2de9142330ac8a9e54ad2124a0dd385a5a6624e4160c",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/metadata.json?download=true",
+      "upstream": "eb564c30d89575d52a16271c08c5d22515b2aa23",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/BNDX.csv",
+      "bytes": 262742,
+      "sha256": "b765aa77423324614b2df57f8058928d010dbd77ac77c18a9c764ae9758d6ee8",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/BNDX.csv?download=true",
+      "upstream": "a542b45c0ac0bdd4a10c80b6f1b1cf65118a81c0",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/EMB.csv",
+      "bytes": 258954,
+      "sha256": "140e6502b2002472e3e163df77c47bd9432b50a40b0aeff627f0440718744b88",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/EMB.csv?download=true",
+      "upstream": "2ce029773149be457d6cef2ef03710e375592e18",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/HYG.csv",
+      "bytes": 264163,
+      "sha256": "647a7702041bf4ed5e5b0365adff25fd23e85cedf49505ca0cd846da061d798c",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/HYG.csv?download=true",
+      "upstream": "0a34a3a3b50dfdea882525057a35659f3f13ab09",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/IEF.csv",
+      "bytes": 260873,
+      "sha256": "59f07c9f5413a28aa4f9306c8cd42820a7d3a3c4388dcad2adc77a86bf1bedfc",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/IEF.csv?download=true",
+      "upstream": "b2f802a3833fa9b5411b115af33e0db39ef6adcc",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/IGOV.csv",
+      "bytes": 259102,
+      "sha256": "0dcedc865d551b8bdc3afba3577089174d535b3f507a2e3333adda38aebd77b4",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/IGOV.csv?download=true",
+      "upstream": "7f089feff93b3d8b9503ddbb7989954d9a1931c0",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/JNK.csv",
+      "bytes": 260142,
+      "sha256": "278a7add7b5d69b28cb17fcaf5b3c4e9f6d804511bbea9c72f59b5e36f6786ac",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/JNK.csv?download=true",
+      "upstream": "1e61c43b80fdfa6e67b4f335d04f2f9417742d82",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/LQD.csv",
+      "bytes": 264969,
+      "sha256": "e791102957b69273dd743a8509ee766f184d085c4ba8aabf368aec7577a02db0",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/LQD.csv?download=true",
+      "upstream": "b1dcc132d183e06c5ac1d7622b6e1941b329de7e",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/SCHP.csv",
+      "bytes": 266840,
+      "sha256": "74e2bb596688860be61abc884fc08fa9cb0737547ed2a3f411647d4be16aab5a",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/SCHP.csv?download=true",
+      "upstream": "966d9fd4dcbe258be0198bfd4cae012ac73cae05",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/SHV.csv",
+      "bytes": 260171,
+      "sha256": "9eeca76f719177acc27dfcd1ba28b048c786faa71925c4bdd75503e1dd5dac6e",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/SHV.csv?download=true",
+      "upstream": "43f865c05ac8cca2d6fd831434e61e7bf68dbe25",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/SHY.csv",
+      "bytes": 258711,
+      "sha256": "50053c66732f879d348641fd359c5ef31962025d4f7b6808d5af73cf0cbe6dbd",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/SHY.csv?download=true",
+      "upstream": "c35f68cb2a3a6913489a1abd7932acf60e46daf1",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/STIP.csv",
+      "bytes": 256461,
+      "sha256": "c52836883661c36461d4d215ab9626e0818525d45d39fc42f6adfb416ba8c9a2",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/STIP.csv?download=true",
+      "upstream": "fbc5117b09a1b18ced452328345aa11d518f137e",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/TIP.csv",
+      "bytes": 262876,
+      "sha256": "3a96e2b17fe0f51784f98753f7edb29a655d953c71e21957e1f5c43b66f9bef6",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/TIP.csv?download=true",
+      "upstream": "c22248e17062298e225460b0f468d1a337ddfe68",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/TLH.csv",
+      "bytes": 263498,
+      "sha256": "16bca257615b2656e4a39a6e9d269da537e47eee72dc2e08946163baf5e2692a",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/TLH.csv?download=true",
+      "upstream": "7743065b600b33ddeeb42d50bf060b47b998bb10",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/TLT.csv",
+      "bytes": 264492,
+      "sha256": "f8ac5ada293b3477fa15b72ffa2622eb381c260c018fbabc60a776a7d38fed4b",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/TLT.csv?download=true",
+      "upstream": "1a13a6f7dbbb4527ab369b8f027f519185b55e91",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/bonds/VCIT.csv",
+      "bytes": 259918,
+      "sha256": "eb39d4039b0aad994e6653813ebbd5fcfe502a2a541859ca15994564f5886042",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/bonds/VCIT.csv?download=true",
+      "upstream": "feb96e3486a994e7e5586938abf3b58ed4b24cb4",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/ACWI.csv",
+      "bytes": 262449,
+      "sha256": "5efa9ca4e6de255dba0fff4dd38b40216be800be70fa7cc4471646ac92f74d52",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/ACWI.csv?download=true",
+      "upstream": "6fb6501a54ec8367d4f42f9617eed8a3209f4c21",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/EEM.csv",
+      "bytes": 267097,
+      "sha256": "ec81ae8306ded1e80f9c720d4cdc0b6b94e3fffe4ea89ac00ee2e80fd59d8889",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/EEM.csv?download=true",
+      "upstream": "7e2176b7e287024c775fca6c08ce54aa39f5a542",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/EFA.csv",
+      "bytes": 264549,
+      "sha256": "dc506fb626351b1c1cb6cb9342eb8406215ca22412c6f18df64b188cab080568",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/EFA.csv?download=true",
+      "upstream": "e7ea6c1ca9be821037d783a2a336204a72748c59",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/EWJ.csv",
+      "bytes": 263128,
+      "sha256": "22ec41c9a6f8e5e5ec5bc6589cea21365d6371196dce162d00bc799cb5ab58cf",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/EWJ.csv?download=true",
+      "upstream": "165f64fdf0ac6f463d41bc6721c3c5ae5b4a7b21",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/FXI.csv",
+      "bytes": 268123,
+      "sha256": "b401a6285b731dcf49389d3e45cfb77cc6d30494b66490d3d4f4ccd1c9a2314b",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/FXI.csv?download=true",
+      "upstream": "5d7d3df1e00afab8370df9b6b00795e5d2fe0220",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/IVV.csv",
+      "bytes": 264991,
+      "sha256": "0137181255ebb7649239ad5ed2ff2851c84321e284a1259120412108d3fb1278",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/IVV.csv?download=true",
+      "upstream": "a190ed6db7eb3d47019d135158924d3b978c76d1",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/IWM.csv",
+      "bytes": 271024,
+      "sha256": "fc8aa4a393b94ebbe0d22e71c781b7e0554e6cca1c047e67c884b069558a555d",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/IWM.csv?download=true",
+      "upstream": "97dbffe8dc0c7247ec7a168a402e0446f5f8014a",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/MTUM.csv",
+      "bytes": 263675,
+      "sha256": "afe4ccc83dad14a923ce1c4e180a70b533fc4789067730a16163b081b0e4fb81",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/MTUM.csv?download=true",
+      "upstream": "4798d3d097a0e7d6874472cdf40969d78c4500ca",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/QQQ.csv",
+      "bytes": 268333,
+      "sha256": "c933622e94f5e4ebf2d267006200b203d8ad1b548e30859146baf268070c4c58",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/QQQ.csv?download=true",
+      "upstream": "f25c4fb4d55ddc4f72ed79b42335a4ccd15b027a",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/QUAL.csv",
+      "bytes": 262812,
+      "sha256": "eafe19a9e7ac7c8775800087575692c4d658f9bab07fb3daed29a17a9625a83f",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/QUAL.csv?download=true",
+      "upstream": "173e85ea6fda118474ec594144be649efd7e1f83",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/SPY.csv",
+      "bytes": 53043,
+      "sha256": "736b2036129fb73050136907c782bed529b90f913e0d7096661dcd013366e98f",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/SPY.csv?download=true",
+      "upstream": "7be61e3cff6e18f7f77e82be7fba5f27668a8922",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/USMV.csv",
+      "bytes": 261354,
+      "sha256": "b0a4ec646b34428276fbc43e5640330ca56454147e2c6b53bc13a99d8ec4d3f1",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/USMV.csv?download=true",
+      "upstream": "8ea83c1bfa863aa7fabade6459de48103ffa0339",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/VEA.csv",
+      "bytes": 265857,
+      "sha256": "586741f2e15779fff44e63463a9ef7f67d50eed189006848bcb470049367da9c",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/VEA.csv?download=true",
+      "upstream": "a1d1ebe5f0d5b81b5299993ca80b1968520a427c",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/VLUE.csv",
+      "bytes": 258793,
+      "sha256": "49b24421f92a07391c199a3ae7a930da1f32a18c87ac8563867f59c36aeeb14c",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/VLUE.csv?download=true",
+      "upstream": "d6dd110ce3a5b002e85bac998e400f31fda9e0dc",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/VTI.csv",
+      "bytes": 266524,
+      "sha256": "d2c7b7dd0695e08d444da5572fe68349820861ea0a70ce288f64cfe55a0dc5f3",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/VTI.csv?download=true",
+      "upstream": "b941f2b2c8aba2318a7ec30a8d58a5ba1c2b2f46",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/XLB.csv",
+      "bytes": 267462,
+      "sha256": "29b7e4d08a065c5bce1722abffd61acb9d9e9c5fe6f280800c254a687b03f73b",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/XLB.csv?download=true",
+      "upstream": "f67896170d3250a9bbc7115c122753c958a55e27",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/XLE.csv",
+      "bytes": 269261,
+      "sha256": "1bffb6ab95668034681ec137b8a42197086f6170e4a481a6b621bdf651fe3fde",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/XLE.csv?download=true",
+      "upstream": "19129994b6fea50ed055c8bd3c17a06230dece2a",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/XLF.csv",
+      "bytes": 269450,
+      "sha256": "9db9d9014c612788cc169d20675dac7eecaf9554a9fe72e789a7c6a228179624",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/XLF.csv?download=true",
+      "upstream": "258c0445ca21928813a683c9116ffbfc0ab94944",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/XLI.csv",
+      "bytes": 264357,
+      "sha256": "3417ab02590d26248ed50d86c0ae20f90000da6bc510b3b9790cc367dad04d72",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/XLI.csv?download=true",
+      "upstream": "a10f02ee3d03dbeb8306ff0293dbe9ad33657904",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/XLK.csv",
+      "bytes": 267447,
+      "sha256": "65e82cd8402f52afed4f3980ad718f5acce7cb0ecc699c9b02e64a69a297ae0a",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/XLK.csv?download=true",
+      "upstream": "dd0f96195580c9a1a2f2a0be11fc08705eaf4905",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/XLP.csv",
+      "bytes": 263468,
+      "sha256": "699a2ff9f44d77f3b5c24d9a79960f5f45fc1c8ed1978fd97146879fc1d84379",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/XLP.csv?download=true",
+      "upstream": "5ae2ab6877a7c86854346fdfe6c4f2c75bc75fd3",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/XLRE.csv",
+      "bytes": 247120,
+      "sha256": "e04c07eb78865f9144410fc6346ee7103be08cc41ce6fcd58a922b596fc8ee75",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/XLRE.csv?download=true",
+      "upstream": "f005a5b496d2ba99b18b7ed5122e48f78db62bcf",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/XLU.csv",
+      "bytes": 270021,
+      "sha256": "a97e096639760ef5e9ce1f954f6a1638803fe815eddbb56d9b44748f22a84fbd",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/XLU.csv?download=true",
+      "upstream": "e88ade78d6c3772dc400497113cdd3bcb3351c96",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/XLV.csv",
+      "bytes": 265851,
+      "sha256": "6e1b1495c02c046c55d4225ede8d6af8b2c1cd133e19a481523080bb7858d9a7",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/XLV.csv?download=true",
+      "upstream": "a4c98ed81b1a717d3c2c4d6f1734fc1591b62926",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/XLY.csv",
+      "bytes": 263740,
+      "sha256": "e8ad7670a23b43fcc4a85c2f7a223e00ab4b700765c1e00e8eaf8d5335b3435d",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/XLY.csv?download=true",
+      "upstream": "2c8ded43da4f86eea5889adb879bdd904bc1c93b",
+      "upstream_hash": "Git_blob_SHA1"
+    },
+    {
+      "path": "raw_data/yahoo/equities/^VIX.csv",
+      "bytes": 245703,
+      "sha256": "adb4839412ad48361f1a013a4accc3c222b506bb7eb177550bffe1c7efb9450a",
+      "source": "https://huggingface.co/datasets/AgenticFinLab/PortBench-RawData/resolve/f0aac06fa74e98834a81b20cd7e0da8961d4d9c6/raw_data/yahoo/equities/%5EVIX.csv?download=true",
+      "upstream": "7498a4b0ec31e1496d1c0881fc7c02a1a197f9d8",
+      "upstream_hash": "Git_blob_SHA1"
+    }
+  ],
+  "failures": []
+}

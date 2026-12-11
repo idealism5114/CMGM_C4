@@ -1,0 +1,476 @@
+[
+  {
+    "index": 0,
+    "feature_name": "return_1d",
+    "market_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "close or wealth value",
+    "original_unit": "native price/index",
+    "transformation": "value[t]/value[t-h]-1; all h+1 valid",
+    "lookback": 2,
+    "output_unit": "decimal_change",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 1,
+    "feature_name": "return_5d",
+    "market_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "close or wealth value",
+    "original_unit": "native price/index",
+    "transformation": "value[t]/value[t-h]-1; all h+1 valid",
+    "lookback": 6,
+    "output_unit": "decimal_change",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 2,
+    "feature_name": "return_10d",
+    "market_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "close or wealth value",
+    "original_unit": "native price/index",
+    "transformation": "value[t]/value[t-h]-1; all h+1 valid",
+    "lookback": 11,
+    "output_unit": "decimal_change",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 3,
+    "feature_name": "return_20d",
+    "market_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "close or wealth value",
+    "original_unit": "native price/index",
+    "transformation": "value[t]/value[t-h]-1; all h+1 valid",
+    "lookback": 21,
+    "output_unit": "decimal_change",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 4,
+    "feature_name": "ma_deviation_5d",
+    "market_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "close or wealth value",
+    "original_unit": "native price/index",
+    "transformation": "value[t]/mean(last w)-1",
+    "lookback": 5,
+    "output_unit": "fraction",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 5,
+    "feature_name": "ma_deviation_10d",
+    "market_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "close or wealth value",
+    "original_unit": "native price/index",
+    "transformation": "value[t]/mean(last w)-1",
+    "lookback": 10,
+    "output_unit": "fraction",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 6,
+    "feature_name": "ma_deviation_20d",
+    "market_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "close or wealth value",
+    "original_unit": "native price/index",
+    "transformation": "value[t]/mean(last w)-1",
+    "lookback": 20,
+    "output_unit": "fraction",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 7,
+    "feature_name": "volatility_5d",
+    "market_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "close or wealth value",
+    "original_unit": "native price/index",
+    "transformation": "population std of last w one-session changes; not annualized",
+    "lookback": 6,
+    "output_unit": "decimal_change",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 8,
+    "feature_name": "volatility_10d",
+    "market_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "close or wealth value",
+    "original_unit": "native price/index",
+    "transformation": "population std of last w one-session changes; not annualized",
+    "lookback": 11,
+    "output_unit": "decimal_change",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 9,
+    "feature_name": "volatility_20d",
+    "market_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "close or wealth value",
+    "original_unit": "native price/index",
+    "transformation": "population std of last w one-session changes; not annualized",
+    "lookback": 21,
+    "output_unit": "decimal_change",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 10,
+    "feature_name": "momentum_5_20",
+    "market_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "close or wealth value",
+    "original_unit": "native price/index",
+    "transformation": "return_5d-return_20d; return channels also encode short/medium momentum",
+    "lookback": 21,
+    "output_unit": "decimal_change",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 11,
+    "feature_name": "volume_change_1d",
+    "market_type": [
+      "STOCK_PRICE",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "volume",
+    "original_unit": "stock shares / futures native vendor lots basis unverified",
+    "transformation": "volume[t]/volume[t-1]-1; denominator >0, numerator >=0",
+    "lookback": 2,
+    "output_unit": "fraction",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 12,
+    "feature_name": "amount_change_1d",
+    "market_type": [
+      "STOCK_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE"
+    ],
+    "source_field": "amount",
+    "original_unit": "RMB",
+    "transformation": "amount[t]/amount[t-1]-1; denominator >0, numerator >=0",
+    "lookback": 2,
+    "output_unit": "fraction",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 13,
+    "feature_name": "turnover_pct",
+    "market_type": [
+      "STOCK_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE"
+    ],
+    "source_field": "turnover",
+    "original_unit": "percent",
+    "transformation": "identity; finite >=0",
+    "lookback": 1,
+    "output_unit": "percent",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 14,
+    "feature_name": "open_interest_change_1d",
+    "market_type": [
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "open_interest",
+    "original_unit": "native vendor lots basis unverified",
+    "transformation": "OI[t]/OI[t-1]-1; denominator >0, numerator >=0",
+    "lookback": 2,
+    "output_unit": "fraction",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 15,
+    "feature_name": "ohlc_range",
+    "market_type": [
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "high,low,close",
+    "original_unit": "native vendor price",
+    "transformation": "(high-low)/close",
+    "lookback": 1,
+    "output_unit": "fraction",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 16,
+    "feature_name": "quote_available",
+    "market_type": [
+      "STOCK_PRICE",
+      "BOND_YIELD",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "BOND_YIELD",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "quality-valid as-of quote mask",
+    "original_unit": "boolean",
+    "transformation": "indicator including known absence; valid even when quote missing",
+    "lookback": 1,
+    "output_unit": "boolean",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 17,
+    "feature_name": "quote_age_days",
+    "market_type": [
+      "STOCK_PRICE",
+      "BOND_YIELD",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "economic_type": [
+      "STOCK_PRICE",
+      "BOND_YIELD",
+      "BOND_WEALTH_INDEX",
+      "FUTURES_CONTINUOUS_PRICE"
+    ],
+    "source_field": "reference_date-observation_date",
+    "original_unit": "calendar days",
+    "transformation": "age, only valid quotes; no carry for stocks/futures",
+    "lookback": 1,
+    "output_unit": "calendar_days",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 18,
+    "feature_name": "yield_level_pct",
+    "market_type": [
+      "BOND_YIELD"
+    ],
+    "economic_type": [
+      "BOND_YIELD"
+    ],
+    "source_field": "value",
+    "original_unit": "percent_per_annum",
+    "transformation": "identity; not a price",
+    "lookback": 1,
+    "output_unit": "percent_per_annum",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 19,
+    "feature_name": "yield_delta_1d_bps",
+    "market_type": [
+      "BOND_YIELD"
+    ],
+    "economic_type": [
+      "BOND_YIELD"
+    ],
+    "source_field": "value",
+    "original_unit": "percent_per_annum",
+    "transformation": "(value[t]-value[t-h])*100",
+    "lookback": 2,
+    "output_unit": "basis_points",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 20,
+    "feature_name": "yield_delta_5d_bps",
+    "market_type": [
+      "BOND_YIELD"
+    ],
+    "economic_type": [
+      "BOND_YIELD"
+    ],
+    "source_field": "value",
+    "original_unit": "percent_per_annum",
+    "transformation": "(value[t]-value[t-h])*100",
+    "lookback": 6,
+    "output_unit": "basis_points",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 21,
+    "feature_name": "yield_delta_10d_bps",
+    "market_type": [
+      "BOND_YIELD"
+    ],
+    "economic_type": [
+      "BOND_YIELD"
+    ],
+    "source_field": "value",
+    "original_unit": "percent_per_annum",
+    "transformation": "(value[t]-value[t-h])*100",
+    "lookback": 11,
+    "output_unit": "basis_points",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 22,
+    "feature_name": "yield_delta_20d_bps",
+    "market_type": [
+      "BOND_YIELD"
+    ],
+    "economic_type": [
+      "BOND_YIELD"
+    ],
+    "source_field": "value",
+    "original_unit": "percent_per_annum",
+    "transformation": "(value[t]-value[t-h])*100",
+    "lookback": 21,
+    "output_unit": "basis_points",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 23,
+    "feature_name": "term_10Y_1Y_bps",
+    "market_type": [
+      "BOND_YIELD"
+    ],
+    "economic_type": [
+      "BOND_YIELD"
+    ],
+    "source_field": "CN_GOV_YIELD_10Y and 1Y",
+    "original_unit": "percent_per_annum",
+    "transformation": "(10Y-short)*100, only 10Y node, identical observation_date",
+    "lookback": 1,
+    "output_unit": "basis_points",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 24,
+    "feature_name": "term_10Y_3Y_bps",
+    "market_type": [
+      "BOND_YIELD"
+    ],
+    "economic_type": [
+      "BOND_YIELD"
+    ],
+    "source_field": "CN_GOV_YIELD_10Y and 3Y",
+    "original_unit": "percent_per_annum",
+    "transformation": "(10Y-short)*100, only 10Y node, identical observation_date",
+    "lookback": 1,
+    "output_unit": "basis_points",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  },
+  {
+    "index": 25,
+    "feature_name": "credit_spread_bps",
+    "market_type": [
+      "BOND_YIELD"
+    ],
+    "economic_type": [
+      "BOND_YIELD"
+    ],
+    "source_field": "AAA and government same tenor",
+    "original_unit": "percent_per_annum",
+    "transformation": "(AAA-gov)*100 on AAA nodes, identical observation_date",
+    "lookback": 1,
+    "output_unit": "basis_points",
+    "availability_rule": "All required as-of reference quotes valid; available_at <= decision_time"
+  }
+]

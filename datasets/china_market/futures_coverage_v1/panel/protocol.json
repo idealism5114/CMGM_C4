@@ -1,0 +1,134 @@
+{
+  "protocol_id": "CHINA_RESEARCH23_FUTURES_COVERAGE_V1",
+  "frozen_before_numeric_build_at": "2026-10-17T13:32:48.189536+00:00",
+  "target_order": [
+    "RU",
+    "TA",
+    "CF",
+    "L",
+    "HC",
+    "J",
+    "JM",
+    "FU",
+    "C",
+    "MA",
+    "SR",
+    "OI",
+    "RM",
+    "RB",
+    "M",
+    "CU",
+    "AL",
+    "ZN",
+    "P",
+    "NI",
+    "A",
+    "I",
+    "Y"
+  ],
+  "input_order": "263 frozen stocks +18 yields +7 wealth indices +23 futures in target order",
+  "splits": {
+    "TRAIN": [
+      "2011-10-01",
+      "2022-12-31"
+    ],
+    "VAL": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "TEST": [
+      "2025-01-01",
+      "2026-09-30"
+    ]
+  },
+  "executed_splits": [
+    "TRAIN",
+    "VAL"
+  ],
+  "test_numeric_access_allowed": false,
+  "lookback_reference_sessions": 20,
+  "horizons_reference_sessions": [
+    1,
+    5,
+    10,
+    20
+  ],
+  "timezone": "Asia/Shanghai",
+  "decision_local_time": "20:00:00",
+  "mode": "AFTER_CLOSE_PREDICTION",
+  "publication_assumptions": {
+    "STOCK_PRICE": {
+      "source": "BaoStock unadjusted adjustflag=3",
+      "local_time": "18:00:00",
+      "reference_session_delay": 0,
+      "carry": false
+    },
+    "FUTURES_CONTINUOUS_PRICE": {
+      "source": "Sina symbol0 fixed snapshot",
+      "local_time": "19:00:00",
+      "reference_session_delay": 0,
+      "carry": false
+    },
+    "BOND_YIELD": {
+      "source": "ChinaBond curves via AKShare",
+      "local_time": "08:00:00",
+      "reference_session_delay": 1,
+      "carry": true,
+      "max_observation_age_calendar_days": 5
+    },
+    "BOND_WEALTH_INDEX": {
+      "source": "ChinaBond wealth indices via AKShare",
+      "local_time": "08:30:00",
+      "reference_session_delay": 1,
+      "carry": true,
+      "max_observation_age_calendar_days": 5
+    }
+  },
+  "bond_off_calendar_rule": "Publish on first reference session strictly after observation_date; never backdate. Latest available observation selected even if invalid; no fallback past invalid row.",
+  "night_session_rule": "Keep vendor trading date; assume whole daily quote known at 19:00 on that date, decision 20:00 before next night session. Not historically verified.",
+  "available_at_status": "AVAILABLE_AT_ASSUMED",
+  "DECISION_TIME_ASSUMED": true,
+  "HISTORICAL_PIT_VERIFIED": false,
+  "FUTURES_ROLL_METHOD_VERIFIED": false,
+  "price_validity": "unique date, finite positive OHLC and low<=open/close<=high; stock status1. No price filling. Invalid activity only masks activity feature.",
+  "yield_validity": "finite raw percent_per_annum, no positivity constraint",
+  "wealth_validity": "finite positive index_level",
+  "rolling_missing_rule": "All consecutive reference dates required, including h+1 quotes for returns and w+1 for w-day volatility. No compressed time or bfill.",
+  "jump_fraction_flag_only": 0.2,
+  "normalization": {
+    "method": "TRAIN-only pooled by economic_type and feature_name, unique date-asset-feature, ddof0",
+    "epsilon": 1e-08,
+    "minimum_train_count": 2,
+    "insufficient_action": "mask channel false for every split; zero computational placeholder",
+    "constant_action": "scale=max(std,epsilon), record constant/floor flags; no clipping",
+    "extreme_z_audit_threshold_flag_only": 20.0,
+    "prefix_test": "Freeze TRAIN-fitted scaler during future input perturbation; test raw features separately. Fitting a new scaler is offline training, not historical PIT."
+  },
+  "label_type": "VENDOR_CONTINUOUS_MATHEMATICAL_RETURN",
+  "label_unit": "decimal_return",
+  "label_formula": "P(t+h)/P(t)-1",
+  "label_validity": "All h+1 quality-valid quotes on frozen reference calendar, same split; no TEST generation",
+  "stock_corporate_action_risk": true,
+  "VAL_informed_universe_selection": true,
+  "model_training_allowed": false,
+  "network_calls_allowed": false,
+  "input_nodes": 311,
+  "target_count": 23,
+  "label_anchor_offset_reference_sessions": 0,
+  "additional_input_lag_reference_sessions": 0,
+  "FWD3_used": false,
+  "source_replay": "Frozen Research23 retained columns plus raw-replayed replacements",
+  "timing_scope": "AVAILABLE_AT_ASSUMED; stock18:00 and futures19:00 on vendor date, bonds strict next reference day08:00/08:30 with5-calendar-day max age; no same-day timestamp certification",
+  "quarantine_policy": "Whole observation before features and labels; one confirmed identity mismatch SN and two precautionary FU forward-fingerprint risk observations. No inferred date remapping.",
+  "source_quarantine_rule_version": "RESEARCH23_SOURCE_Q1",
+  "selection_disclosure": "Original target pool used VAL coverage;23 revision follows source/time QA, excludes AU/AG, uses no model performance and is not an untouched a priori25-task replication",
+  "protocol_change_scope": "RemoveAU/AG and explicit evidence-based source quarantine only; original horizons,20:00 origin,source-index return formula and26 typed features retained",
+  "current_stage_models_run": false,
+  "raw_normalizer_comparison": "Identity/date/unit/status exact; numerical equality exact except at most2 IEEE ULP for raw/CSV representational roundtrip, all such differences recorded. No economic scaling or fitted tolerance.",
+  "target_replacements": {
+    "LU": "RU",
+    "SC": "TA",
+    "PG": "L",
+    "SN": "P"
+  }
+}

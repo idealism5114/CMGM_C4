@@ -1,2 +1,4 @@
 /raw/
 /.import-*/
+/.build-futures-*/
+/futures_coverage_v1/panel/*.npy

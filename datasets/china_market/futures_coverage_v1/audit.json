@@ -1,0 +1,426 @@
+{
+  "status": "PASS",
+  "shape": {
+    "nodes": 311,
+    "stocks": 263,
+    "bonds": 25,
+    "targets": 23,
+    "features": 26
+  },
+  "reference_calendar_unchanged": true,
+  "original_labels_and_masks_reproduced": true,
+  "retained_labels_and_masks_exact": true,
+  "stock_bond_features_bitwise_identical": true,
+  "train_only_scaler": true,
+  "model_input_loaders_verified": [
+    "C4",
+    "Deep V3"
+  ],
+  "numeric_test_rows": 0,
+  "training_audit": {
+    "dataset_sha256": "e30dbd43bad02b472325db2dd8772b6954eb91c667154120544eddd28aee7e31",
+    "shape": {
+      "nodes": 311,
+      "stocks": 263,
+      "bonds": 25,
+      "targets": 23,
+      "features": 26
+    },
+    "target_ids": [
+      "FUT_RU",
+      "FUT_TA",
+      "FUT_CF",
+      "FUT_L",
+      "FUT_HC",
+      "FUT_J",
+      "FUT_JM",
+      "FUT_FU",
+      "FUT_C",
+      "FUT_MA",
+      "FUT_SR",
+      "FUT_OI",
+      "FUT_RM",
+      "FUT_RB",
+      "FUT_M",
+      "FUT_CU",
+      "FUT_AL",
+      "FUT_ZN",
+      "FUT_P",
+      "FUT_NI",
+      "FUT_A",
+      "FUT_I",
+      "FUT_Y"
+    ],
+    "train_val_end": "2024-12-31"
+  },
+  "old": [
+    {
+      "split": "TRAIN",
+      "reference_sessions": 2733,
+      "full_quote_dates": 614,
+      "any_quote_dates": 2730,
+      "no_quote_dates": [
+        "2011-12-02",
+        "2013-11-20",
+        "2019-04-22"
+      ],
+      "supervised_origins": 2726,
+      "valid_labels": {
+        "1": 52567,
+        "5": 51939,
+        "10": 51209,
+        "20": 49752
+      },
+      "all_targets_valid_origins": {
+        "1": 611,
+        "5": 599,
+        "10": 584,
+        "20": 554
+      }
+    },
+    {
+      "split": "VAL",
+      "reference_sessions": 484,
+      "full_quote_dates": 481,
+      "any_quote_dates": 484,
+      "no_quote_dates": [],
+      "supervised_origins": 483,
+      "valid_labels": {
+        "1": 11101,
+        "5": 10993,
+        "10": 10858,
+        "20": 10592
+      },
+      "all_targets_valid_origins": {
+        "1": 477,
+        "5": 461,
+        "10": 441,
+        "20": 405
+      }
+    }
+  ],
+  "replacement": [
+    {
+      "split": "TRAIN",
+      "reference_sessions": 2733,
+      "full_quote_dates": 1844,
+      "any_quote_dates": 2730,
+      "no_quote_dates": [
+        "2011-12-02",
+        "2013-11-20",
+        "2019-04-22"
+      ],
+      "supervised_origins": 2726,
+      "valid_labels": {
+        "1": 59094,
+        "5": 58342,
+        "10": 57471,
+        "20": 55734
+      },
+      "all_targets_valid_origins": {
+        "1": 1811,
+        "5": 1722,
+        "10": 1641,
+        "20": 1490
+      }
+    },
+    {
+      "split": "VAL",
+      "reference_sessions": 484,
+      "full_quote_dates": 481,
+      "any_quote_dates": 484,
+      "no_quote_dates": [],
+      "supervised_origins": 483,
+      "valid_labels": {
+        "1": 11101,
+        "5": 10993,
+        "10": 10858,
+        "20": 10592
+      },
+      "all_targets_valid_origins": {
+        "1": 477,
+        "5": 461,
+        "10": 441,
+        "20": 405
+      }
+    }
+  ],
+  "panel_sha256": {
+    "age_days.npy": "4d4aa9a65762efd8324be0592af1d556d479dcb762e53758c2f64ecb849fe223",
+    "asset_manifest.json": "520cacbbfa33d5f78d4bff9ac476990869bacf6d3b5aad213d3dcfb36feeec80",
+    "available_at.npy": "b42ecd251efae3fa09cc7f9dc53ac69de7bda058c66556d9a74b865bed82c2f4",
+    "coverage.json": "1e4ed138522f182df75da1eb12ec663c006378a943c41b25ea63a9cf7d7f0b42",
+    "feature_applicable_mask.npy": "97be42d21b24b7dbfbf9bce6dca6e05042954e9c7346fb053e09d2b3cdf468b0",
+    "feature_registry.json": "54e500483f395450858051e6a0faa4b18cc0e394a2a5cefb49b0391aa794ce4f",
+    "feature_valid_mask.npy": "48216c65ea793cfe2e0c5b04be121acd1047d8038c7b93637afba61a2bd90b70",
+    "features.npy": "f719047cd2f40b39c188ac5cceedf6d2d2f1e77328a77d262dc979f320c22d1a",
+    "futures_close.npy": "6dbf8ad96d58685454a3b64720fa3cde073adff15b3deefc0bae29026b7bcaa8",
+    "input_valid_mask.npy": "30218814ee9142f11de4d9383b09bb5031d7b6a70685b08bd26325bb27c52005",
+    "label_valid_mask.npy": "03ab143056b2c8a7eaacfdf246f99563b31fb402da34bc6169cb32b3af8d231d",
+    "labels.npy": "651a73d616b2955b7666575e0e834f048c79912dd717828a8c73583c56c3ab86",
+    "new_observation.npy": "30218814ee9142f11de4d9383b09bb5031d7b6a70685b08bd26325bb27c52005",
+    "observation_day.npy": "172adbd6cca6995c90c9338d08a48fbcd8fc664fcbe8d516aad5caf6db79e09e",
+    "protocol.json": "f1a99dda8b7629a7fa3d7aeebae82418cc1b9d081ee4dbb07b543828751f77c7",
+    "reference_dates.npy": "4a8530391b23d6dd21f9073bb2ad718b72a1c36ac941023bd5bbbdd24f78028f",
+    "scaler_params.json": "027a891250469c92bb5f94c548cc4bd09032b103d2a08800144a2f7d07b41378",
+    "source_index.npy": "92f3879c200fd4b91ea37fca3875d3f3a79421de918bcef7f52d11bb5353451d",
+    "source_manifest.json": "7fab45ef7e4cf39c07ccc5aa08d4c18f36c19778a2563112c80f5cf137863537",
+    "source_observation_acceptance_mask.npy": "b9125e0d35cf4c3028377119673b6b992bae8197bd6b204010a3328e096878f9",
+    "source_quarantine_manifest.json": "4ff2d1395238757339d4f37cec653b8c4a909a04530bde348deac65576eaab18",
+    "split.npy": "483f5871eeda92dc06bbebbfd3b24734a340851dff8a687f298e24267f266df9",
+    "target_manifest.json": "b25f4e9149f3e31789d0afa0c67ea3d296f28b733b920337b313143f8fee6428",
+    "trading_status.npy": "66fb4d07c7fa4e2572919d2c684111ce78ec273ac0f67e37ae4d6428d33b9e1a"
+  },
+  "old_later_date_presence_only": {
+    "calendar_dates": 424,
+    "first_date": "2025-01-02",
+    "last_date": "2026-09-30",
+    "full_quote_row_presence_dates": 424,
+    "source_rows_by_variety": {
+      "LU": 424,
+      "SC": 424,
+      "CF": 424,
+      "PG": 424,
+      "HC": 424,
+      "J": 424,
+      "JM": 424,
+      "FU": 424,
+      "C": 424,
+      "MA": 424,
+      "SR": 424,
+      "OI": 424,
+      "RM": 424,
+      "RB": 424,
+      "M": 424,
+      "CU": 424,
+      "AL": 424,
+      "ZN": 424,
+      "SN": 424,
+      "NI": 424,
+      "A": 424,
+      "I": 424,
+      "Y": 424
+    }
+  },
+  "replacement_later_date_presence_only": {
+    "calendar_dates": 424,
+    "first_date": "2025-01-02",
+    "last_date": "2026-09-30",
+    "full_quote_row_presence_dates": 424,
+    "source_rows_by_variety": {
+      "RU": 424,
+      "TA": 424,
+      "CF": 424,
+      "L": 424,
+      "HC": 424,
+      "J": 424,
+      "JM": 424,
+      "FU": 424,
+      "C": 424,
+      "MA": 424,
+      "SR": 424,
+      "OI": 424,
+      "RM": 424,
+      "RB": 424,
+      "M": 424,
+      "CU": 424,
+      "AL": 424,
+      "ZN": 424,
+      "P": 424,
+      "NI": 424,
+      "A": 424,
+      "I": 424,
+      "Y": 424
+    }
+  },
+  "replacements": {
+    "LU": "RU",
+    "SC": "TA",
+    "PG": "L",
+    "SN": "P"
+  },
+  "replacement_source_quality": {
+    "L": {
+      "source": {
+        "source_id": "sina_continuous_exploratory_v1",
+        "manifest": "data/manifests/baseline15y/jobs/futures_continuous_exploratory/DCE_L_0.json",
+        "manifest_sha256": "999cb440ab6396d4963657ba3a480fe837b5eb2bf9980259bea57641c820775e",
+        "raw_file": "data/raw/baseline15y/futures_continuous_exploratory/DCE_L_0.csv.gz",
+        "raw_sha256": "fd03528867632cd000b19eced3cf83f87835cfe4ac06dc42b182d3e9ab52629f",
+        "standardized_file": "data/standardized/baseline15y/futures_continuous_exploratory/DCE_L_0.csv.gz",
+        "standardized_sha256": "f5b2e675ce980057bb46c751da299c50443b1b43504095c1790cb030889a22e0",
+        "retrieved_at": "2026-10-15T06:32:00.579961+00:00",
+        "api": "futures_zh_daily_sina",
+        "parameters": {
+          "symbol": "L0"
+        },
+        "raw_columns": [
+          "date",
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume",
+          "hold",
+          "settle"
+        ],
+        "original_raw_columns_read": [
+          "date",
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume",
+          "hold",
+          "settle"
+        ],
+        "raw_dates_outside_requested_window": 1034
+      },
+      "raw_replay_rows": 3212,
+      "same_date_fingerprint_dates": 0,
+      "forward_matches_in_archive": 0,
+      "large_move_flags": []
+    },
+    "P": {
+      "source": {
+        "source_id": "sina_continuous_exploratory_v1",
+        "manifest": "data/manifests/baseline15y/jobs/futures_continuous_exploratory/DCE_P_0.json",
+        "manifest_sha256": "ddd8c619cafc93397ecb0d7fa366c54ac14768ff385c4b27d4e664ad79dac1c3",
+        "raw_file": "data/raw/baseline15y/futures_continuous_exploratory/DCE_P_0.csv.gz",
+        "raw_sha256": "247adb6ce343d400aac06795ac8b384ff09551111a693e8512bc705eb38c29fa",
+        "standardized_file": "data/standardized/baseline15y/futures_continuous_exploratory/DCE_P_0.csv.gz",
+        "standardized_sha256": "db88ab5503656fae5386291ed564efb5331ad206bf373074352a8ec62d903e02",
+        "retrieved_at": "2026-10-15T06:32:06.329589+00:00",
+        "api": "futures_zh_daily_sina",
+        "parameters": {
+          "symbol": "P0"
+        },
+        "raw_columns": [
+          "date",
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume",
+          "hold",
+          "settle"
+        ],
+        "original_raw_columns_read": [
+          "date",
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume",
+          "hold",
+          "settle"
+        ],
+        "raw_dates_outside_requested_window": 976
+      },
+      "raw_replay_rows": 3209,
+      "same_date_fingerprint_dates": 0,
+      "forward_matches_in_archive": 0,
+      "large_move_flags": []
+    },
+    "RU": {
+      "source": {
+        "source_id": "sina_continuous_exploratory_v1",
+        "manifest": "data/manifests/baseline15y/jobs/futures_continuous_exploratory/SHFE_RU_0.json",
+        "manifest_sha256": "ec2302c50a460d986cc1e5fde76c641135a42e43bd47c8a056a133b9140639b1",
+        "raw_file": "data/raw/baseline15y/futures_continuous_exploratory/SHFE_RU_0.csv.gz",
+        "raw_sha256": "ae8ef54b3e6c39528cafad01ce6b7aafb7727eb8226c97c85f16fe222dea0d2a",
+        "standardized_file": "data/standardized/baseline15y/futures_continuous_exploratory/SHFE_RU_0.csv.gz",
+        "standardized_sha256": "b53fe42d1d6f478c1a170eb72b1510950e4b745042ff39166ed0c3c27a533621",
+        "retrieved_at": "2026-10-15T06:32:02.662035+00:00",
+        "api": "futures_zh_daily_sina",
+        "parameters": {
+          "symbol": "RU0"
+        },
+        "raw_columns": [
+          "date",
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume",
+          "hold",
+          "settle"
+        ],
+        "original_raw_columns_read": [
+          "date",
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume",
+          "hold",
+          "settle"
+        ],
+        "raw_dates_outside_requested_window": 1654
+      },
+      "raw_replay_rows": 3215,
+      "same_date_fingerprint_dates": 2689,
+      "forward_matches_in_archive": 0,
+      "large_move_flags": [
+        {
+          "date": "2017-08-02",
+          "flagged_adjacent_change": 0.2256637168141593,
+          "archived_same_date_contracts": [
+            "RU1801"
+          ]
+        }
+      ]
+    },
+    "TA": {
+      "source": {
+        "source_id": "sina_continuous_exploratory_v1",
+        "manifest": "data/manifests/baseline15y/jobs/futures_continuous_exploratory/CZCE_TA_0.json",
+        "manifest_sha256": "f5fd4eb34009aecb89bca6d235a9cf208d056c73aa7bc3dbf25122353092a519",
+        "raw_file": "data/raw/baseline15y/futures_continuous_exploratory/CZCE_TA_0.csv.gz",
+        "raw_sha256": "872ec8281b60f5b8487a3050a00feb8b6ea7467f138d84113942d5a82bb3d3b7",
+        "standardized_file": "data/standardized/baseline15y/futures_continuous_exploratory/CZCE_TA_0.csv.gz",
+        "standardized_sha256": "2293e1cbd77664df4e02d08388066734edbfcde8eb5a4912f3a0548168fcf383",
+        "retrieved_at": "2026-10-15T06:31:55.528677+00:00",
+        "api": "futures_zh_daily_sina",
+        "parameters": {
+          "symbol": "TA0"
+        },
+        "raw_columns": [
+          "date",
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume",
+          "hold",
+          "settle"
+        ],
+        "original_raw_columns_read": [
+          "date",
+          "open",
+          "high",
+          "low",
+          "close",
+          "volume",
+          "hold",
+          "settle"
+        ],
+        "raw_dates_outside_requested_window": 1179
+      },
+      "raw_replay_rows": 3210,
+      "same_date_fingerprint_dates": 2332,
+      "forward_matches_in_archive": 0,
+      "large_move_flags": []
+    }
+  },
+  "selection": "Four lowest TRAIN 5d label counts replaced with top TRAIN 5d eligible unused varieties",
+  "eligibility": "First valid quote within first five TRAIN sessions, >=99% valid TRAIN quotes, exclude unresolved source/identity review cases",
+  "val_use": "Coverage validation only",
+  "later_dates_use": "Date prefixes only; no price validation or labels",
+  "calendar_sha256": "e393f45ff7137bddbfc670c178676df40eaf34bb494b29e44049d81a4b9305f3",
+  "parent_dataset_manifest_sha256": "8c6180ca12a7fce3478a83733d8c5d0da88ab124c53e8ab99aa20ca00b24a1fc",
+  "code_sha256": "65ef6915ad6dcd3fd5854d45c645f0370d7d399f3af932891dc16922c0beb485",
+  "source_reference": "/home/yangxiaotong/projects/myresearch/TriWeave",
+  "source_archive_fingerprints_sha256": "9e834a1077803b05a38654f2b45525b16b3cd670f3bf7086a633dd26576cc7dc",
+  "commit": "8ad6dfa676bdafea982336d5d743b061d56533f7"
+}

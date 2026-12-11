@@ -1,0 +1,352 @@
+........................................................................ [ 74%]
+.........................                                                [100%]
+97 passed, 2 deselected in 15.04s
+
+START RNN lr 0.001 wd 0 schedule constant
+baselines/RNN 1 0.0666650991557857 best 1
+baselines/RNN 2 0.047259532550509874 best 2
+baselines/RNN 3 0.03826514921352909 best 3
+baselines/RNN 4 0.033050520283401684 best 4
+baselines/RNN 5 0.030810975690748633 best 5
+baselines/RNN 6 0.030155841735123562 best 6
+baselines/RNN 7 0.028830286267269415 best 7
+baselines/RNN 8 0.02834097670592025 best 8
+baselines/RNN 9 0.02911773792914891 best 8
+baselines/RNN 10 0.028215186520415204 best 10
+baselines/RNN 11 0.028241373839489933 best 10
+baselines/RNN 12 0.029104803288423117 best 10
+baselines/RNN 13 0.028374813860647084 best 10
+baselines/RNN 14 0.02915438047229475 best 10
+baselines/RNN 15 0.03030147002015361 best 10
+baselines/RNN 16 0.028858751266035786 best 10
+baselines/RNN 17 0.029481616630841118 best 10
+baselines/RNN 18 0.029796247323485882 best 10
+baselines/RNN 19 0.02894112500173186 best 10
+baselines/RNN 20 0.027764108401325656 best 20
+baselines/RNN 21 0.030417785120112683 best 20
+baselines/RNN 22 0.030352712006175488 best 20
+baselines/RNN 23 0.029874162575570427 best 20
+baselines/RNN 24 0.03207608696207875 best 20
+baselines/RNN 25 0.029083073015191554 best 20
+baselines/RNN 26 0.029198185482008344 best 20
+baselines/RNN 27 0.029941421358787502 best 20
+baselines/RNN 28 0.0305637277021735 best 20
+baselines/RNN 29 0.029229819243525523 best 20
+baselines/RNN 30 0.0296778833491904 best 20
+DONE RNN VAL5 0.027764108401325656
+START GRU lr 0.001 wd 0 schedule constant
+baselines/GRU 1 0.059737324575501335 best 1
+baselines/GRU 2 0.051588991912681466 best 2
+baselines/GRU 3 0.04854407489975774 best 3
+baselines/GRU 4 0.04106030567372642 best 4
+baselines/GRU 5 0.035080830071307856 best 5
+baselines/GRU 6 0.036017506597634426 best 5
+baselines/GRU 7 0.03188590618402462 best 7
+baselines/GRU 8 0.031106455563248214 best 8
+baselines/GRU 9 0.030256111227380898 best 9
+baselines/GRU 10 0.031249637129126654 best 9
+baselines/GRU 11 0.028660478343541466 best 11
+baselines/GRU 12 0.02903139117367869 best 11
+baselines/GRU 13 0.028572605231872033 best 13
+baselines/GRU 14 0.028804398189659998 best 13
+baselines/GRU 15 0.0304191766598678 best 13
+baselines/GRU 16 0.02949257141853799 best 13
+baselines/GRU 17 0.030234737482466408 best 13
+baselines/GRU 18 0.03269330372942677 best 13
+baselines/GRU 19 0.029887879038976814 best 13
+baselines/GRU 20 0.02993168042567833 best 13
+baselines/GRU 21 0.031030066804444038 best 13
+baselines/GRU 22 0.02933288870382916 best 13
+baselines/GRU 23 0.02897139665529942 best 13
+DONE GRU VAL5 0.028572605231872033
+START LSTM lr 0.001 wd 0 schedule constant
+baselines/LSTM 1 0.026154278727353937 best 1
+baselines/LSTM 2 0.02546997861456219 best 2
+baselines/LSTM 3 0.026233002761038463 best 2
+baselines/LSTM 4 0.028674173575349026 best 2
+baselines/LSTM 5 0.029199202236422275 best 2
+baselines/LSTM 6 0.026799940900159292 best 2
+baselines/LSTM 7 0.02660965047460206 best 2
+baselines/LSTM 8 0.028142149581651583 best 2
+baselines/LSTM 9 0.027546849153155462 best 2
+baselines/LSTM 10 0.027770197832223637 best 2
+baselines/LSTM 11 0.026344583432491107 best 2
+baselines/LSTM 12 0.027761853463375053 best 2
+DONE LSTM VAL5 0.02546997861456219
+START VanillaTransformer lr 0.0013975424859373686 wd 0 schedule transformer_warmup
+baselines/VanillaTransformer 1 0.4116189708760485 best 1
+baselines/VanillaTransformer 2 0.290181368678704 best 2
+baselines/VanillaTransformer 3 0.1657059652715085 best 3
+baselines/VanillaTransformer 4 0.09432040437493672 best 4
+baselines/VanillaTransformer 5 0.06534067142529232 best 5
+baselines/VanillaTransformer 6 0.054923017248388765 best 6
+baselines/VanillaTransformer 7 0.047568307257035404 best 7
+baselines/VanillaTransformer 8 0.04340809335626195 best 8
+baselines/VanillaTransformer 9 0.04029752374253022 best 9
+baselines/VanillaTransformer 10 0.04510603852944834 best 9
+baselines/VanillaTransformer 11 0.05205507853996872 best 9
+baselines/VanillaTransformer 12 0.04913297279297445 best 9
+baselines/VanillaTransformer 13 0.050854940457726754 best 9
+baselines/VanillaTransformer 14 0.05444172198228192 best 9
+baselines/VanillaTransformer 15 0.05936061513839156 best 9
+baselines/VanillaTransformer 16 0.05677333776960627 best 9
+baselines/VanillaTransformer 17 0.050227340039213295 best 9
+baselines/VanillaTransformer 18 0.048583805957129196 best 9
+baselines/VanillaTransformer 19 0.048650273622523804 best 9
+DONE VanillaTransformer VAL5 0.04029752374253022
+START GraphWaveNet lr 0.001 wd 0.0001 schedule constant
+baselines/GraphWaveNet 1 0.025953443756505618 best 1
+baselines/GraphWaveNet 2 0.024835263424622597 best 2
+baselines/GraphWaveNet 3 0.02435508896324186 best 3
+baselines/GraphWaveNet 4 0.024317840073451055 best 4
+baselines/GraphWaveNet 5 0.02418203897556902 best 5
+baselines/GraphWaveNet 6 0.02422751447167567 best 5
+baselines/GraphWaveNet 7 0.024185747178940002 best 5
+baselines/GraphWaveNet 8 0.024557832473786855 best 5
+baselines/GraphWaveNet 9 0.02483885072603545 best 5
+baselines/GraphWaveNet 10 0.02469784323903797 best 5
+baselines/GraphWaveNet 11 0.0247314867971241 best 5
+baselines/GraphWaveNet 12 0.024695684657639248 best 5
+baselines/GraphWaveNet 13 0.024635406566677027 best 5
+baselines/GraphWaveNet 14 0.024717470483732185 best 5
+baselines/GraphWaveNet 15 0.024509243246398756 best 5
+baselines/GraphWaveNet 16 0.024462301558069402 best 5
+baselines/GraphWaveNet 17 0.02448719999129523 best 5
+baselines/GraphWaveNet 18 0.02456991181542836 best 5
+baselines/GraphWaveNet 19 0.024484957853295596 best 5
+baselines/GraphWaveNet 20 0.024405518762400043 best 5
+baselines/GraphWaveNet 21 0.02467756718110662 best 5
+baselines/GraphWaveNet 22 0.0244320789809473 best 5
+baselines/GraphWaveNet 23 0.024414546610331142 best 5
+baselines/GraphWaveNet 24 0.024471264349094905 best 5
+baselines/GraphWaveNet 25 0.024451548432065838 best 5
+baselines/GraphWaveNet 26 0.02457127631726064 best 5
+baselines/GraphWaveNet 27 0.024425833519341193 best 5
+baselines/GraphWaveNet 28 0.024483319684485628 best 5
+baselines/GraphWaveNet 29 0.02450346477897453 best 5
+baselines/GraphWaveNet 30 0.024554376520024436 best 5
+baselines/GraphWaveNet 31 0.02453275310629673 best 5
+baselines/GraphWaveNet 32 0.024565146325694547 best 5
+baselines/GraphWaveNet 33 0.024496016591687854 best 5
+baselines/GraphWaveNet 34 0.02452661616793575 best 5
+baselines/GraphWaveNet 35 0.024441729308861543 best 5
+baselines/GraphWaveNet 36 0.024462633589321894 best 5
+baselines/GraphWaveNet 37 0.02442426838922975 best 5
+baselines/GraphWaveNet 38 0.024508986645483365 best 5
+baselines/GraphWaveNet 39 0.02452459087198804 best 5
+baselines/GraphWaveNet 40 0.024611736387396197 best 5
+baselines/GraphWaveNet 41 0.024506073015060505 best 5
+baselines/GraphWaveNet 42 0.02468069221231121 best 5
+baselines/GraphWaveNet 43 0.024587412570723003 best 5
+baselines/GraphWaveNet 44 0.024540233069642963 best 5
+baselines/GraphWaveNet 45 0.02456955888352363 best 5
+baselines/GraphWaveNet 46 0.02448622297759004 best 5
+baselines/GraphWaveNet 47 0.024566341593106916 best 5
+baselines/GraphWaveNet 48 0.024626293464710024 best 5
+baselines/GraphWaveNet 49 0.02459452098413626 best 5
+baselines/GraphWaveNet 50 0.024571514105977688 best 5
+baselines/GraphWaveNet 51 0.02462722741552397 best 5
+baselines/GraphWaveNet 52 0.024683950528169712 best 5
+baselines/GraphWaveNet 53 0.02457799750101699 best 5
+baselines/GraphWaveNet 54 0.024585664075542125 best 5
+baselines/GraphWaveNet 55 0.02454210957108142 best 5
+baselines/GraphWaveNet 56 0.024742731730387116 best 5
+baselines/GraphWaveNet 57 0.024633768310000127 best 5
+baselines/GraphWaveNet 58 0.024572730427900587 best 5
+baselines/GraphWaveNet 59 0.024589340138733484 best 5
+baselines/GraphWaveNet 60 0.024473632939000216 best 5
+baselines/GraphWaveNet 61 0.024485969225437693 best 5
+baselines/GraphWaveNet 62 0.024562162374752654 best 5
+baselines/GraphWaveNet 63 0.024587096656726423 best 5
+baselines/GraphWaveNet 64 0.024583943328493663 best 5
+baselines/GraphWaveNet 65 0.024652397865114098 best 5
+baselines/GraphWaveNet 66 0.02433333556543933 best 5
+baselines/GraphWaveNet 67 0.02450807511827434 best 5
+baselines/GraphWaveNet 68 0.02457002854085186 best 5
+baselines/GraphWaveNet 69 0.02457403171767855 best 5
+baselines/GraphWaveNet 70 0.024635012230052218 best 5
+baselines/GraphWaveNet 71 0.024509686929680724 best 5
+baselines/GraphWaveNet 72 0.024556767662601967 best 5
+baselines/GraphWaveNet 73 0.024583255689712445 best 5
+baselines/GraphWaveNet 74 0.024510345966309705 best 5
+baselines/GraphWaveNet 75 0.024622846817099957 best 5
+baselines/GraphWaveNet 76 0.024560706474809298 best 5
+baselines/GraphWaveNet 77 0.024585397908592245 best 5
+baselines/GraphWaveNet 78 0.024453888896584085 best 5
+baselines/GraphWaveNet 79 0.024412165411968886 best 5
+baselines/GraphWaveNet 80 0.024559465012281245 best 5
+baselines/GraphWaveNet 81 0.024577343315033556 best 5
+baselines/GraphWaveNet 82 0.02450083142754251 best 5
+baselines/GraphWaveNet 83 0.024702238495195393 best 5
+baselines/GraphWaveNet 84 0.02480318062297478 best 5
+baselines/GraphWaveNet 85 0.024724254205651334 best 5
+baselines/GraphWaveNet 86 0.024467968665931594 best 5
+baselines/GraphWaveNet 87 0.024602587229273123 best 5
+baselines/GraphWaveNet 88 0.024498138249758387 best 5
+baselines/GraphWaveNet 89 0.02456881275394443 best 5
+baselines/GraphWaveNet 90 0.024569515659465253 best 5
+baselines/GraphWaveNet 91 0.024558996249928224 best 5
+baselines/GraphWaveNet 92 0.024551620588885218 best 5
+baselines/GraphWaveNet 93 0.024589749804092766 best 5
+baselines/GraphWaveNet 94 0.02449455617074196 best 5
+baselines/GraphWaveNet 95 0.024512476124027467 best 5
+baselines/GraphWaveNet 96 0.024432671593005134 best 5
+baselines/GraphWaveNet 97 0.024569004174774405 best 5
+baselines/GraphWaveNet 98 0.024884101558151336 best 5
+baselines/GraphWaveNet 99 0.02453136416743314 best 5
+baselines/GraphWaveNet 100 0.024563185460860826 best 5
+DONE GraphWaveNet VAL5 0.02418203897556902
+START MTGNN lr 0.001 wd 0.0001 schedule constant
+baselines/MTGNN 1 0.028370211945880793 best 1
+baselines/MTGNN 2 0.026637851420072602 best 2
+baselines/MTGNN 3 0.026307593194490744 best 3
+baselines/MTGNN 4 0.026133901046939557 best 4
+baselines/MTGNN 5 0.025506271788078155 best 5
+baselines/MTGNN 6 0.0251800333164256 best 6
+baselines/MTGNN 7 0.025547632809843807 best 6
+baselines/MTGNN 8 0.02546700012851789 best 6
+baselines/MTGNN 9 0.025348963041480165 best 6
+baselines/MTGNN 10 0.025313674865581892 best 6
+baselines/MTGNN 11 0.025253133032173608 best 6
+baselines/MTGNN 12 0.025265778864890613 best 6
+baselines/MTGNN 13 0.025228978411130268 best 6
+baselines/MTGNN 14 0.02514016823278461 best 14
+baselines/MTGNN 15 0.025092769283688653 best 15
+baselines/MTGNN 16 0.024955576572860627 best 16
+baselines/MTGNN 17 0.024917691245778792 best 17
+baselines/MTGNN 18 0.024827739500466958 best 18
+baselines/MTGNN 19 0.024799445787554518 best 19
+baselines/MTGNN 20 0.024715976035943728 best 20
+baselines/MTGNN 21 0.02474061009708215 best 20
+baselines/MTGNN 22 0.02460715650729222 best 22
+baselines/MTGNN 23 0.02456279197577353 best 23
+baselines/MTGNN 24 0.024493892789339916 best 24
+baselines/MTGNN 25 0.024450428492750316 best 25
+baselines/MTGNN 26 0.02440419046722295 best 26
+baselines/MTGNN 27 0.024408232899463277 best 26
+baselines/MTGNN 28 0.02445679668798014 best 26
+baselines/MTGNN 29 0.024527349727273738 best 26
+baselines/MTGNN 30 0.024591334755379904 best 26
+baselines/MTGNN 31 0.024706147052655815 best 26
+baselines/MTGNN 32 0.02477234908870909 best 26
+baselines/MTGNN 33 0.02487341779020053 best 26
+baselines/MTGNN 34 0.024904160118044614 best 26
+baselines/MTGNN 35 0.024974863067079817 best 26
+baselines/MTGNN 36 0.024980820750528286 best 26
+baselines/MTGNN 37 0.025070018029652842 best 26
+baselines/MTGNN 38 0.025162419645305672 best 26
+baselines/MTGNN 39 0.02514824942277823 best 26
+baselines/MTGNN 40 0.025307522684161907 best 26
+baselines/MTGNN 41 0.025297192101048593 best 26
+baselines/MTGNN 42 0.025501637377966093 best 26
+baselines/MTGNN 43 0.025449936417453415 best 26
+baselines/MTGNN 44 0.02559854973194873 best 26
+baselines/MTGNN 45 0.025470673419968087 best 26
+baselines/MTGNN 46 0.025555653083593557 best 26
+baselines/MTGNN 47 0.025281188281685747 best 26
+baselines/MTGNN 48 0.025293732940748815 best 26
+baselines/MTGNN 49 0.02534171016826927 best 26
+baselines/MTGNN 50 0.02533220303141981 best 26
+baselines/MTGNN 51 0.0252431368808518 best 26
+baselines/MTGNN 52 0.025260219760574527 best 26
+baselines/MTGNN 53 0.025170275582778203 best 26
+baselines/MTGNN 54 0.025172261815112496 best 26
+baselines/MTGNN 55 0.025092443325649538 best 26
+baselines/MTGNN 56 0.02512520506203473 best 26
+baselines/MTGNN 57 0.025059462555852386 best 26
+baselines/MTGNN 58 0.025037816069928165 best 26
+baselines/MTGNN 59 0.02526163226150031 best 26
+baselines/MTGNN 60 0.02506224656499221 best 26
+baselines/MTGNN 61 0.024956986368004717 best 26
+baselines/MTGNN 62 0.024964662259615845 best 26
+baselines/MTGNN 63 0.02492203549482795 best 26
+baselines/MTGNN 64 0.024889121289950328 best 26
+baselines/MTGNN 65 0.02487427853687189 best 26
+baselines/MTGNN 66 0.024890164231784587 best 26
+baselines/MTGNN 67 0.024863155840459776 best 26
+baselines/MTGNN 68 0.024884071828626123 best 26
+baselines/MTGNN 69 0.024794591643512533 best 26
+baselines/MTGNN 70 0.024874526039795022 best 26
+baselines/MTGNN 71 0.02482557111862693 best 26
+baselines/MTGNN 72 0.024833242218930275 best 26
+baselines/MTGNN 73 0.024784532529062504 best 26
+baselines/MTGNN 74 0.02474046177577305 best 26
+baselines/MTGNN 75 0.024794734661048534 best 26
+baselines/MTGNN 76 0.024723719849354717 best 26
+baselines/MTGNN 77 0.024671815862977065 best 26
+baselines/MTGNN 78 0.02465243710411106 best 26
+baselines/MTGNN 79 0.024667130428749354 best 26
+baselines/MTGNN 80 0.02451355872995528 best 26
+baselines/MTGNN 81 0.02460055016831496 best 26
+baselines/MTGNN 82 0.024585982923937134 best 26
+baselines/MTGNN 83 0.025016065947913082 best 26
+baselines/MTGNN 84 0.024555050191044325 best 26
+baselines/MTGNN 85 0.024497433932007782 best 26
+baselines/MTGNN 86 0.02449609329831284 best 26
+baselines/MTGNN 87 0.02446236870338371 best 26
+baselines/MTGNN 88 0.0244444607390666 best 26
+baselines/MTGNN 89 0.024407773654928636 best 26
+baselines/MTGNN 90 0.0244089347860842 best 26
+baselines/MTGNN 91 0.024424500749288595 best 26
+baselines/MTGNN 92 0.024392374116319625 best 92
+baselines/MTGNN 93 0.024398052949886655 best 92
+baselines/MTGNN 94 0.02436947302210151 best 94
+baselines/MTGNN 95 0.02436498646526622 best 95
+baselines/MTGNN 96 0.0243399300114436 best 96
+baselines/MTGNN 97 0.024343277728093048 best 96
+baselines/MTGNN 98 0.024338378565108877 best 98
+baselines/MTGNN 99 0.024429312662988513 best 98
+baselines/MTGNN 100 0.02436476117553749 best 98
+DONE MTGNN VAL5 0.024338378565108877
+START MSGNet lr 0.0001 wd 0 schedule type1
+Adjusted final TRAIN batches from 32+6 to 18+20
+baselines/MSGNet 1 0.3096116913855846 best 1
+baselines/MSGNet 2 0.18020462247527885 best 2
+baselines/MSGNet 3 0.14243675944702952 best 3
+baselines/MSGNet 4 0.12704156914878703 best 4
+baselines/MSGNet 5 0.1207145477488859 best 5
+baselines/MSGNet 6 0.11753904410848849 best 6
+baselines/MSGNet 7 0.11602385115145245 best 7
+baselines/MSGNet 8 0.1153304995415582 best 8
+baselines/MSGNet 9 0.11495614954655906 best 9
+baselines/MSGNet 10 0.11476867159493528 best 10
+DONE MSGNet VAL5 0.11476867159493528
+START CrossGNN lr 0.0001 wd 0 schedule type1
+Adjusted final TRAIN batches from 32+6 to 18+20
+baselines/CrossGNN 1 0.031720926167211734 best 1
+baselines/CrossGNN 2 0.026500996757217957 best 2
+baselines/CrossGNN 3 0.02629914241540643 best 3
+baselines/CrossGNN 4 0.02632221818877017 best 3
+baselines/CrossGNN 5 0.026223496857968674 best 5
+baselines/CrossGNN 6 0.026135273077588922 best 6
+baselines/CrossGNN 7 0.026106007918800803 best 7
+baselines/CrossGNN 8 0.0260760004946747 best 8
+baselines/CrossGNN 9 0.02606999203777344 best 9
+baselines/CrossGNN 10 0.02606494694240516 best 10
+DONE CrossGNN VAL5 0.02606494694240516
+TEST RNN 0.029884868140732348
+TEST GRU 0.029835993243585216
+TEST LSTM 0.02612303153003786
+TEST VanillaTransformer 0.045853709588625564
+TEST GraphWaveNet 0.024224659213220395
+TEST MTGNN 0.024406213316306782
+TEST MSGNet 0.12168889966902965
+TEST CrossGNN 0.026375299781491546
+# Deep V3 baseline 独立训练参数与 C4 对比
+
+C4 参照使用已冻结的调优版 runs/ablations_c4_tuned/seed42_20261118_01/models/full_c4，最佳 epoch 为 15。
+8 个 baseline 分别使用其配置和未训练 Seed42 初值。各模型按 VAL5 商品 Macro MAE 选模。
+C4 的误差降幅为 (baseline − C4) / baseline × 100%。正值表示 C4 更好，负值表示 C4 较差，分母为零时留空。
+
+| Model | VAL5 Macro MAE | C4 VAL5 误差降幅 | TEST5 Macro MAE | C4 TEST5 误差降幅 | Params | Best epoch |
+|---|---:|---:|---:|---:|---:|---:|
+| GraphWaveNet | 0.024182038976 | -0.2483% | 0.024224659213 | -0.1599% | 260736 | 5 |
+| C4 | 0.024242087201 | +0.0000% | 0.024263393304 | +0.0000% | 567169 | 15 |
+| MTGNN | 0.024338378565 | +0.3956% | 0.024406213316 | +0.5852% | 102057 | 98 |
+| LSTM | 0.025469978615 | +4.8209% | 0.026123031530 | +7.1188% | 569948 | 2 |
+| CrossGNN | 0.026064946942 | +6.9935% | 0.026375299781 | +8.0071% | 678 | 10 |
+| RNN | 0.027764108401 | +12.6855% | 0.029884868141 | +18.8104% | 151388 | 20 |
+| GRU | 0.028572605232 | +15.1562% | 0.029835993244 | +18.6774% | 430428 | 13 |
+| VanillaTransformer | 0.040297523743 | +39.8422% | 0.045853709589 | +47.0852% | 366812 | 9 |
+| MSGNet | 0.114768671595 | +78.8774% | 0.121688899669 | +80.0611% | 82426 | 10 |
+ALL8 COMPLETE /home/yangxiaotong/projects/myresearch/CMGM_C4/runs/baselines_model_specific/seed42_20261124_03/REPORT.md

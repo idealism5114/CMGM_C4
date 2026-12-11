@@ -1,0 +1,2490 @@
+[
+  {
+    "index": 0,
+    "asset_id": "sh.600000",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 1,
+    "asset_id": "sh.600004",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 2,
+    "asset_id": "sh.600011",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 3,
+    "asset_id": "sh.600015",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 4,
+    "asset_id": "sh.600016",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 5,
+    "asset_id": "sh.600023",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 6,
+    "asset_id": "sh.600028",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 7,
+    "asset_id": "sh.600031",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 8,
+    "asset_id": "sh.600036",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 9,
+    "asset_id": "sh.600038",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 10,
+    "asset_id": "sh.600048",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 11,
+    "asset_id": "sh.600058",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 12,
+    "asset_id": "sh.600061",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 13,
+    "asset_id": "sh.600066",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 14,
+    "asset_id": "sh.600085",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 15,
+    "asset_id": "sh.600098",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 16,
+    "asset_id": "sh.600104",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 17,
+    "asset_id": "sh.600108",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 18,
+    "asset_id": "sh.600111",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 19,
+    "asset_id": "sh.600115",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 20,
+    "asset_id": "sh.600118",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 21,
+    "asset_id": "sh.600132",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 22,
+    "asset_id": "sh.600153",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 23,
+    "asset_id": "sh.600166",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 24,
+    "asset_id": "sh.600170",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 25,
+    "asset_id": "sh.600177",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 26,
+    "asset_id": "sh.600183",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 27,
+    "asset_id": "sh.600188",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 28,
+    "asset_id": "sh.600196",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 29,
+    "asset_id": "sh.600233",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 30,
+    "asset_id": "sh.600252",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 31,
+    "asset_id": "sh.600276",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 32,
+    "asset_id": "sh.600297",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 33,
+    "asset_id": "sh.600299",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 34,
+    "asset_id": "sh.600316",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 35,
+    "asset_id": "sh.600348",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 36,
+    "asset_id": "sh.600350",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 37,
+    "asset_id": "sh.600352",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 38,
+    "asset_id": "sh.600362",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 39,
+    "asset_id": "sh.600369",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 40,
+    "asset_id": "sh.600373",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 41,
+    "asset_id": "sh.600376",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 42,
+    "asset_id": "sh.600377",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 43,
+    "asset_id": "sh.600383",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 44,
+    "asset_id": "sh.600395",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 45,
+    "asset_id": "sh.600415",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 46,
+    "asset_id": "sh.600426",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 47,
+    "asset_id": "sh.600436",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 48,
+    "asset_id": "sh.600438",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 49,
+    "asset_id": "sh.600446",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 50,
+    "asset_id": "sh.600498",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 51,
+    "asset_id": "sh.600519",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 52,
+    "asset_id": "sh.600521",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 53,
+    "asset_id": "sh.600522",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 54,
+    "asset_id": "sh.600535",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 55,
+    "asset_id": "sh.600549",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 56,
+    "asset_id": "sh.600566",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 57,
+    "asset_id": "sh.600578",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 58,
+    "asset_id": "sh.600582",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 59,
+    "asset_id": "sh.600583",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 60,
+    "asset_id": "sh.600585",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 61,
+    "asset_id": "sh.600597",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 62,
+    "asset_id": "sh.600600",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 63,
+    "asset_id": "sh.600642",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 64,
+    "asset_id": "sh.600660",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 65,
+    "asset_id": "sh.600674",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 66,
+    "asset_id": "sh.600688",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 67,
+    "asset_id": "sh.600703",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 68,
+    "asset_id": "sh.600704",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 69,
+    "asset_id": "sh.600705",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 70,
+    "asset_id": "sh.600717",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 71,
+    "asset_id": "sh.600718",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 72,
+    "asset_id": "sh.600737",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 73,
+    "asset_id": "sh.600741",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 74,
+    "asset_id": "sh.600754",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 75,
+    "asset_id": "sh.600763",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 76,
+    "asset_id": "sh.600783",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 77,
+    "asset_id": "sh.600820",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 78,
+    "asset_id": "sh.600827",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 79,
+    "asset_id": "sh.600837",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 80,
+    "asset_id": "sh.600839",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 81,
+    "asset_id": "sh.600863",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 82,
+    "asset_id": "sh.600872",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 83,
+    "asset_id": "sh.600873",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 84,
+    "asset_id": "sh.600884",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 85,
+    "asset_id": "sh.600886",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 86,
+    "asset_id": "sh.600895",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 87,
+    "asset_id": "sh.600926",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 88,
+    "asset_id": "sh.600977",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 89,
+    "asset_id": "sh.600998",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 90,
+    "asset_id": "sh.601006",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 91,
+    "asset_id": "sh.601018",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 92,
+    "asset_id": "sh.601021",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 93,
+    "asset_id": "sh.601098",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 94,
+    "asset_id": "sh.601100",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 95,
+    "asset_id": "sh.601117",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 96,
+    "asset_id": "sh.601158",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 97,
+    "asset_id": "sh.601163",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 98,
+    "asset_id": "sh.601166",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 99,
+    "asset_id": "sh.601179",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 100,
+    "asset_id": "sh.601186",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 101,
+    "asset_id": "sh.601198",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 102,
+    "asset_id": "sh.601211",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 103,
+    "asset_id": "sh.601225",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 104,
+    "asset_id": "sh.601229",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 105,
+    "asset_id": "sh.601238",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 106,
+    "asset_id": "sh.601288",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 107,
+    "asset_id": "sh.601318",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 108,
+    "asset_id": "sh.601328",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 109,
+    "asset_id": "sh.601333",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 110,
+    "asset_id": "sh.601336",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 111,
+    "asset_id": "sh.601375",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 112,
+    "asset_id": "sh.601398",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 113,
+    "asset_id": "sh.601601",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 114,
+    "asset_id": "sh.601607",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 115,
+    "asset_id": "sh.601611",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 116,
+    "asset_id": "sh.601618",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 117,
+    "asset_id": "sh.601628",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 118,
+    "asset_id": "sh.601668",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 119,
+    "asset_id": "sh.601669",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 120,
+    "asset_id": "sh.601688",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 121,
+    "asset_id": "sh.601689",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 122,
+    "asset_id": "sh.601699",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 123,
+    "asset_id": "sh.601718",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 124,
+    "asset_id": "sh.601766",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 125,
+    "asset_id": "sh.601788",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 126,
+    "asset_id": "sh.601799",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 127,
+    "asset_id": "sh.601800",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 128,
+    "asset_id": "sh.601808",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 129,
+    "asset_id": "sh.601818",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 130,
+    "asset_id": "sh.601857",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 131,
+    "asset_id": "sh.601877",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 132,
+    "asset_id": "sh.601888",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 133,
+    "asset_id": "sh.601898",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 134,
+    "asset_id": "sh.601928",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 135,
+    "asset_id": "sh.601929",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 136,
+    "asset_id": "sh.601939",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 137,
+    "asset_id": "sh.601958",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 138,
+    "asset_id": "sh.601985",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 139,
+    "asset_id": "sh.601988",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 140,
+    "asset_id": "sh.601991",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 141,
+    "asset_id": "sh.601997",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 142,
+    "asset_id": "sh.601998",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 143,
+    "asset_id": "sh.603000",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 144,
+    "asset_id": "sh.603160",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 145,
+    "asset_id": "sh.603288",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 146,
+    "asset_id": "sh.603338",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 147,
+    "asset_id": "sh.603369",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 148,
+    "asset_id": "sh.603658",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 149,
+    "asset_id": "sh.603806",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 150,
+    "asset_id": "sh.603858",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 151,
+    "asset_id": "sh.603885",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 152,
+    "asset_id": "sh.603899",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 153,
+    "asset_id": "sh.603993",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 154,
+    "asset_id": "sz.000001",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 155,
+    "asset_id": "sz.000009",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 156,
+    "asset_id": "sz.000027",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 157,
+    "asset_id": "sz.000060",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 158,
+    "asset_id": "sz.000066",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 159,
+    "asset_id": "sz.000069",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 160,
+    "asset_id": "sz.000157",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 161,
+    "asset_id": "sz.000338",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 162,
+    "asset_id": "sz.000400",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 163,
+    "asset_id": "sz.000402",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 164,
+    "asset_id": "sz.000423",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 165,
+    "asset_id": "sz.000539",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 166,
+    "asset_id": "sz.000568",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 167,
+    "asset_id": "sz.000581",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 168,
+    "asset_id": "sz.000596",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 169,
+    "asset_id": "sz.000598",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 170,
+    "asset_id": "sz.000617",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 171,
+    "asset_id": "sz.000623",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 172,
+    "asset_id": "sz.000625",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 173,
+    "asset_id": "sz.000686",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 174,
+    "asset_id": "sz.000709",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 175,
+    "asset_id": "sz.000718",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 176,
+    "asset_id": "sz.000725",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 177,
+    "asset_id": "sz.000729",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 178,
+    "asset_id": "sz.000738",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 179,
+    "asset_id": "sz.000768",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 180,
+    "asset_id": "sz.000776",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 181,
+    "asset_id": "sz.000778",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 182,
+    "asset_id": "sz.000783",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 183,
+    "asset_id": "sz.000858",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 184,
+    "asset_id": "sz.000860",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 185,
+    "asset_id": "sz.000869",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 186,
+    "asset_id": "sz.000876",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 187,
+    "asset_id": "sz.000883",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 188,
+    "asset_id": "sz.000898",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 189,
+    "asset_id": "sz.000917",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 190,
+    "asset_id": "sz.000937",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 191,
+    "asset_id": "sz.000960",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 192,
+    "asset_id": "sz.000963",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 193,
+    "asset_id": "sz.000999",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 194,
+    "asset_id": "sz.002001",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 195,
+    "asset_id": "sz.002007",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 196,
+    "asset_id": "sz.002008",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 197,
+    "asset_id": "sz.002027",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 198,
+    "asset_id": "sz.002028",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 199,
+    "asset_id": "sz.002038",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 200,
+    "asset_id": "sz.002081",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 201,
+    "asset_id": "sz.002120",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 202,
+    "asset_id": "sz.002131",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 203,
+    "asset_id": "sz.002146",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 204,
+    "asset_id": "sz.002152",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 205,
+    "asset_id": "sz.002174",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 206,
+    "asset_id": "sz.002179",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 207,
+    "asset_id": "sz.002195",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 208,
+    "asset_id": "sz.002230",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 209,
+    "asset_id": "sz.002241",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 210,
+    "asset_id": "sz.002271",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 211,
+    "asset_id": "sz.002292",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 212,
+    "asset_id": "sz.002294",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 213,
+    "asset_id": "sz.002304",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 214,
+    "asset_id": "sz.002311",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 215,
+    "asset_id": "sz.002353",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 216,
+    "asset_id": "sz.002371",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 217,
+    "asset_id": "sz.002375",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 218,
+    "asset_id": "sz.002410",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 219,
+    "asset_id": "sz.002414",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 220,
+    "asset_id": "sz.002416",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 221,
+    "asset_id": "sz.002422",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 222,
+    "asset_id": "sz.002424",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 223,
+    "asset_id": "sz.002463",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 224,
+    "asset_id": "sz.002468",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 225,
+    "asset_id": "sz.002493",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 226,
+    "asset_id": "sz.002508",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 227,
+    "asset_id": "sz.002568",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 228,
+    "asset_id": "sz.002572",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 229,
+    "asset_id": "sz.002594",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 230,
+    "asset_id": "sz.002603",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 231,
+    "asset_id": "sz.002653",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 232,
+    "asset_id": "sz.002709",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 233,
+    "asset_id": "sz.002714",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 234,
+    "asset_id": "sz.002736",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 235,
+    "asset_id": "sz.002773",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 236,
+    "asset_id": "sz.002791",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 237,
+    "asset_id": "sz.002821",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 238,
+    "asset_id": "sz.002831",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 239,
+    "asset_id": "sz.300002",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 240,
+    "asset_id": "sz.300003",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 241,
+    "asset_id": "sz.300014",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 242,
+    "asset_id": "sz.300024",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 243,
+    "asset_id": "sz.300027",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 244,
+    "asset_id": "sz.300033",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 245,
+    "asset_id": "sz.300058",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 246,
+    "asset_id": "sz.300059",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 247,
+    "asset_id": "sz.300122",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 248,
+    "asset_id": "sz.300133",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 249,
+    "asset_id": "sz.300136",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 250,
+    "asset_id": "sz.300142",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 251,
+    "asset_id": "sz.300144",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 252,
+    "asset_id": "sz.300251",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 253,
+    "asset_id": "sz.300274",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 254,
+    "asset_id": "sz.300296",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 255,
+    "asset_id": "sz.300316",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 256,
+    "asset_id": "sz.300433",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 257,
+    "asset_id": "sz.300496",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 258,
+    "asset_id": "sz.300498",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 259,
+    "asset_id": "sz.300502",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 260,
+    "asset_id": "sz.300529",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 261,
+    "asset_id": "sz.300558",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 262,
+    "asset_id": "sz.300595",
+    "economic_type": "STOCK_PRICE",
+    "market": "stock",
+    "unit": "RMB_per_share",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 263,
+    "asset_id": "CN_GOV_YIELD_3M",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 264,
+    "asset_id": "CN_GOV_YIELD_6M",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 265,
+    "asset_id": "CN_GOV_YIELD_1Y",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 266,
+    "asset_id": "CN_GOV_YIELD_3Y",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 267,
+    "asset_id": "CN_GOV_YIELD_5Y",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 268,
+    "asset_id": "CN_GOV_YIELD_7Y",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 269,
+    "asset_id": "CN_GOV_YIELD_10Y",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 270,
+    "asset_id": "CN_GOV_YIELD_30Y",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 271,
+    "asset_id": "CN_AAA_NOTE_YIELD_3M",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 272,
+    "asset_id": "CN_AAA_NOTE_YIELD_6M",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 273,
+    "asset_id": "CN_AAA_NOTE_YIELD_1Y",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 274,
+    "asset_id": "CN_AAA_NOTE_YIELD_3Y",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 275,
+    "asset_id": "CN_AAA_NOTE_YIELD_5Y",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 276,
+    "asset_id": "CN_AAA_BANK_YIELD_3M",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 277,
+    "asset_id": "CN_AAA_BANK_YIELD_6M",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 278,
+    "asset_id": "CN_AAA_BANK_YIELD_1Y",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 279,
+    "asset_id": "CN_AAA_BANK_YIELD_3Y",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 280,
+    "asset_id": "CN_AAA_BANK_YIELD_5Y",
+    "economic_type": "BOND_YIELD",
+    "market": "bond",
+    "unit": "percent_per_annum",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 281,
+    "asset_id": "CN_TREASURY_WEALTH_0_1Y",
+    "economic_type": "BOND_WEALTH_INDEX",
+    "market": "bond",
+    "unit": "index_level",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 282,
+    "asset_id": "CN_TREASURY_WEALTH_1_3Y",
+    "economic_type": "BOND_WEALTH_INDEX",
+    "market": "bond",
+    "unit": "index_level",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 283,
+    "asset_id": "CN_TREASURY_WEALTH_3_5Y",
+    "economic_type": "BOND_WEALTH_INDEX",
+    "market": "bond",
+    "unit": "index_level",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 284,
+    "asset_id": "CN_TREASURY_WEALTH_5Y",
+    "economic_type": "BOND_WEALTH_INDEX",
+    "market": "bond",
+    "unit": "index_level",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 285,
+    "asset_id": "CN_TREASURY_WEALTH_7Y",
+    "economic_type": "BOND_WEALTH_INDEX",
+    "market": "bond",
+    "unit": "index_level",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 286,
+    "asset_id": "CN_TREASURY_WEALTH_7_10Y",
+    "economic_type": "BOND_WEALTH_INDEX",
+    "market": "bond",
+    "unit": "index_level",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 287,
+    "asset_id": "CN_TREASURY_WEALTH_10Y",
+    "economic_type": "BOND_WEALTH_INDEX",
+    "market": "bond",
+    "unit": "index_level",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 288,
+    "asset_id": "FUT_RU",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 289,
+    "asset_id": "FUT_TA",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 290,
+    "asset_id": "FUT_CF",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 291,
+    "asset_id": "FUT_L",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 292,
+    "asset_id": "FUT_HC",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 293,
+    "asset_id": "FUT_J",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 294,
+    "asset_id": "FUT_JM",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 295,
+    "asset_id": "FUT_FU",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 296,
+    "asset_id": "FUT_C",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 297,
+    "asset_id": "FUT_MA",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 298,
+    "asset_id": "FUT_SR",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 299,
+    "asset_id": "FUT_OI",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 300,
+    "asset_id": "FUT_RM",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 301,
+    "asset_id": "FUT_RB",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 302,
+    "asset_id": "FUT_M",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 303,
+    "asset_id": "FUT_CU",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 304,
+    "asset_id": "FUT_AL",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 305,
+    "asset_id": "FUT_ZN",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 306,
+    "asset_id": "FUT_P",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 307,
+    "asset_id": "FUT_NI",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 308,
+    "asset_id": "FUT_A",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 309,
+    "asset_id": "FUT_I",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  },
+  {
+    "index": 310,
+    "asset_id": "FUT_Y",
+    "economic_type": "FUTURES_CONTINUOUS_PRICE",
+    "market": "commodity",
+    "unit": "native_vendor_price_unit_unverified",
+    "available_at_status": "AVAILABLE_AT_ASSUMED"
+  }
+]
