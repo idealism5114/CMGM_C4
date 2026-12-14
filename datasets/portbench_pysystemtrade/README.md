@@ -51,3 +51,11 @@ python tools/prepare_portbench_pysystemtrade.py --output datasets/portbench_pysy
 ```bash
 python run.py train --data-dir datasets/portbench_pysystemtrade/processed/v1 --output runs/portbench_pst_st_v1
 ```
+
+运行完整测试集对比时，在项目根目录执行下面一条。默认使用 seed 42，包含 ST Full、12 个消融和 8 个 baseline。需要多种子时添加 `--seed-count 5` 等参数。
+
+```bash
+CUDA_VISIBLE_DEVICES=1 nohup python -u tools/run_portbench_suite.py >> portbench_suite.log 2>&1 </dev/null &
+```
+
+用 `tail -f portbench_suite.log` 查看进度和最终对比表。每组先按 VAL 5 日商品 Macro MAE 选检查点，全部冻结后评估 TEST，并报告 1、5、10、20 日商品 Macro MAE 和 ST 相对各对照的 5 日误差降幅。新面板的 ST 使用 batch size 4，baseline 沿用各自训练配置。已有的 seed 42 ST Full 在通过协议和检查点校验后可以复用。中断后重跑同一命令即可续跑，默认结果目录为 `runs/portbench_pst_suite/seed42/`。
