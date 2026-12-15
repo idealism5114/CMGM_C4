@@ -1,0 +1,55 @@
+{
+  "members.parquet": {
+    "url": "https://github.com/Johnbrick123/sp500-data/releases/download/snapshot-2026-12/members.parquet",
+    "sha256": "d36206ec1565084529e4fd49021bdde403766699ad937d33746877a149975c10",
+    "size": 513895
+  },
+  "membership_intervals.parquet": {
+    "url": "https://github.com/Johnbrick123/sp500-data/releases/download/snapshot-2026-12/membership_intervals.parquet",
+    "sha256": "c6397dfba383aa5eee97caaf6bed2f4a84d6f94224c1988915651086fbe8dd9a",
+    "size": 36155
+  },
+  "prices.parquet": {
+    "url": "https://github.com/Johnbrick123/sp500-data/releases/download/snapshot-2026-12/prices.parquet",
+    "sha256": "d078a56d7b1c36ebe5119023adc65dbce778eabf29304529607d8be417e6b395",
+    "size": 236762845
+  },
+  "recycled_tickers.csv": {
+    "url": "https://github.com/Johnbrick123/sp500-data/releases/download/snapshot-2026-12/recycled_tickers.csv",
+    "sha256": "58cf35bc54c5c7d93c5ea60039965bc4293cf8fdfb29bedef0b8aac369c16375",
+    "size": 21
+  },
+  "verification_report.txt": {
+    "url": "https://github.com/Johnbrick123/sp500-data/releases/download/snapshot-2026-12/verification_report.txt",
+    "sha256": "9b61a8b72f5cf2f9b283f6ce55770335d604972e9a813a14e01641c03828fce2",
+    "size": 5905
+  },
+  "DAAA.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DAAA",
+    "period_sha256": "176f93ec929013e72ec6767fa3cfcb707ecf5a7c48fb583b0c68aaf99b7de1ce"
+  },
+  "DBAA.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DBAA",
+    "period_sha256": "f17bed0fe3bb8940ce896a67cea9581570277843c12fd3d6a4146476390c4fbb"
+  },
+  "DFII20.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII20",
+    "period_sha256": "99749ecc6d924d0661624470634ac1e4d9d899959e19a5925bb47e26b5b6d912"
+  },
+  "DFII7.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII7",
+    "period_sha256": "4013d9cd51e96fbe1e2859d5af29de360dcafbbeeccdfecc988a4b1f6aa80a56"
+  },
+  "DGS20.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS20",
+    "period_sha256": "bf16422183dfa9b1af8a9ef9b8525fd2a4dd293c8245e9532a15c690bfd62963"
+  },
+  "DGS3.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3",
+    "period_sha256": "d0c616cd55995ab370e55b6af3dcc12bced32701d8796bbecb9dac5e91c7ee53"
+  },
+  "DGS7.csv": {
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS7",
+    "period_sha256": "bae1a3faa5248d91adcbf3f201b34dc8e3cf4128a313754c57ecf50af8a4fcb1"
+  }
+}
