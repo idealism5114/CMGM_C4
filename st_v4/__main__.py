@@ -7,7 +7,7 @@ import sys
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
 import torch
-from st_v2.data import ROOT, Data
+from .data import ROOT, Data, DEFAULT
 from .experiment import run
 
 
@@ -19,8 +19,8 @@ def main():
     parser.add_argument('--batch',type=int,default=2)
     parser.add_argument('--epochs',type=int)
     parser.add_argument('--device',default='cuda:0' if torch.cuda.is_available() else 'cpu')
-    parser.add_argument('--data-dir',type=Path,default=ROOT/'datasets/us_market_v1/processed/v1')
-    parser.add_argument('--tag',default='us_v1')
+    parser.add_argument('--data-dir',type=Path,default=DEFAULT)
+    parser.add_argument('--tag',default='us_v1_f46')
     parser.add_argument("--top-p",type=float,default=.7)
     parser.add_argument("--tau",type=float,default=.25)
     parser.add_argument("--expert-weight",type=float,default=.2)

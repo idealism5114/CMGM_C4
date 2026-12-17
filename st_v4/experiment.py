@@ -224,6 +224,8 @@ def run(data,args,out):
     names = NAMES if args.suite else ('full',*SIMPLE)
     seeds = list(range(42,42+args.seed_count))
     protocol = v2.protocol(data,args)
+    if hasattr(data,'feature_names'):
+        protocol['feature_names'] = data.feature_names
     for path in Path(__file__).resolve().parent.glob('*.py'):
         protocol['software'][str(path.relative_to(ROOT))] = sha(path)
     for path in [*(ROOT/'st_v3').glob('*.py'),ROOT/'tools/score_st_v3.py']:

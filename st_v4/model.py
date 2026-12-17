@@ -26,7 +26,10 @@ class STV4(STV3):
         super().__init__(shape,variant if variant in OLD else 'full')
         if variant != 'full' and variant not in ABLATIONS:
             raise ValueError(variant)
-        self.variant, self.top_p = variant, top_p
+        # Mask the last two channels of each half here, bypassing V3's fixed indices.
+        self.remove_curve = variant == 'no_curve'
+        self.variant = 'full' if self.remove_curve else variant
+        self.top_p = top_p
         del self.horizons
         self.heads = nn.ModuleList(nn.Sequential(nn.Linear(64,32),nn.GELU(),nn.Linear(32,1))
                                    for _ in EXPERTS)
@@ -35,6 +38,14 @@ class STV4(STV3):
         if variant == 'no_moe':
             self.direct = nn.Linear(64,1)
             del self.heads, self.route
+
+    def encode(self, x):
+        if self.remove_curve:
+            x = x.clone()
+            width = x.size(-1)//2
+            x[...,width-2:width] = 0
+            x[...,-2:] = 0
+        return super().encode(x)
 
     def forward(self, x, aux=False):
         v,c = self.variant,self.c

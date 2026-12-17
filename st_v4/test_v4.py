@@ -8,6 +8,7 @@ from unittest.mock import patch
 import torch
 from st_v2.test_pipeline import Fixture
 from . import experiment as ex
+from .data import compact, UNUSED
 from .model import nucleus, STV4, objective
 
 
@@ -15,10 +16,28 @@ class Tests(unittest.TestCase):
     def setUp(self):
         torch.set_num_threads(2)
         self.data = Fixture()
+        self.data.x[..., [28+i for i in UNUSED]] = 0
+        self.data.x = compact(self.data.x)
+        self.data.shape['features'] = 46
         self.data.panel.targets = ['a','b','c']
         self.args = SimpleNamespace(device='cpu',batch=4,window=60,seed_count=1,
             suite=True,epochs=1,test=True,top_p=.7,ic_weight=.05,expert_weight=.2,
             route_weight=.1,tau=.25)
+
+    def test_layout(self):
+        x = torch.arange(56,dtype=torch.float32)
+        x[[28+i for i in UNUSED]] = 0
+        kept = list(range(12))+list(range(16,25))+[26,27]
+        self.assertEqual(compact(x).tolist(),kept+[i+28 for i in kept])
+        x[40] = 1
+        with self.assertRaises(ValueError):
+            compact(x)
+        x = self.data.x[:60].unsqueeze(0)
+        model = STV4(self.data.shape,'no_curve').eval()
+        masked = x.clone()
+        masked[...,[21,22,44,45]] = 0
+        with torch.no_grad():
+            torch.testing.assert_close(model.encode(x), super(STV4,model).encode(masked))
 
     def test_gate(self):
         x = torch.tensor([[.125,.25,.5,.125],[.25]*4,[0.,0.,1.,0.]])

@@ -7,6 +7,8 @@ bash st_v4/run.sh
 tail -f st_v4.log
 ```
 
+US-Market V1 训练输入为 23 个特征和 23 个掩码。加载时移除原第 13–16、26 列及相应掩码，保留原始面板。期限结构位于第 22、23 列，掩码位于第 45、46 列。所有对照使用相同输入。新实验需要重新训练，旧 56 维检查点只能用原版本复现。
+
 默认 nohup、GPU 1、seed 42、微批 2、窗口 60、阈值 0.70。训练完成所有模型并冻结验证选择后才评估 TEST。同命令可以恢复最近完整 epoch。修改参数需换 tag。下列命令分别用于多种子实验和仅在验证集研究阈值。
 
 ```bash
@@ -14,7 +16,7 @@ CUDA_VISIBLE_DEVICES=0 ST_V4_LOG=v4_n5.log bash st_v4/run.sh --seed-count 5
 nohup python -u -m st_v4 --tag p80 --top-p .80 > p80.log 2>&1 </dev/null &
 ```
 
-默认报告在 runs/st_v4/us_v1_suite_n1/ 的 VAL.md、TEST.md 和相应 CSV。子目录 seed42/full/test_predictions.csv.gz 每行含预测起点、商品、预测、标签、入选数 k 和四个归一化权重。仅导出有效标签。test_daily.csv 含每日相关系数。test_complete.json 标志整套完成。
+默认报告在 runs/st_v4/us_v1_f46_suite_n1/ 的 VAL.md、TEST.md 和相应 CSV。子目录 seed42/full/test_predictions.csv.gz 每行含预测起点、商品、预测、标签、入选数 k 和四个归一化权重。仅导出有效标签。test_daily.csv 含每日相关系数。test_complete.json 标志整套完成。
 
 ## 模型与对照
 
