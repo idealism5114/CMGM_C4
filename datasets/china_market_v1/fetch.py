@@ -175,6 +175,26 @@ def alarm(*_):
     raise TimeoutError('请求超时')
 
 
+def bundled_calendar():
+    from akshare.futures.cons import get_calendar
+    return pd.DataFrame({'date':get_calendar()})
+
+
+def calendar_days(frame,start,end):
+    if frame is None or 'date' not in frame:
+        raise ValueError('无日期字段')
+    days=sorted(set(dates(frame['date']).dropna()))
+    days=[d for d in days if start<=d<=end]
+    if not days:
+        raise ValueError('指定期间无交易日')
+    stamps=[dt.date.fromisoformat(d) for d in days]
+    if any(d.weekday()>=5 for d in stamps):
+        raise ValueError('交易日历含周末')
+    if any((b-a).days>14 for a,b in zip(stamps,stamps[1:])):
+        raise ValueError('交易日历内部存在超过14天的缺口')
+    return days
+
+
 class Job:
     def __init__(self,args,ak,bs):
         self.a,self.ak,self.bs=args,ak,bs
@@ -267,22 +287,48 @@ class Job:
             print(market,node,state,len(values),values[:1],values[-1:],'缺口',len(missing),note)
 
     def calendar(self):
-        def get():
-            d=self.query('query_trade_dates',start_date=self.a.start,end_date=self.a.end)
-            return d.loc[d.is_trading_day.astype(str)=='1',['calendar_date']].rename(columns={'calendar_date':'date'})
-        data=self.task('calendar/'+self.a.end,get,unique=['date'])
-        if data is None:
-            def backup():
-                d=dates(self.ak.tool_trade_date_hist_sina().trade_date)
-                return pd.DataFrame({'date':d[d.between(self.a.start,self.a.end)]})
-            data=self.task('calendar/sina_'+self.a.end,backup,unique=['date'])
-        if data is None:
-            raise RuntimeError('交易日历不可用')
-        self.days=sorted(data.date.tolist())
-        for start,end in [(self.a.start,self.days[0]),(self.days[-1],self.a.end)]:
-            if (dt.date.fromisoformat(end)-dt.date.fromisoformat(start)).days>12:
-                self.failures.append(dict(task='calendar/range',error=f'日历不完整 {start} 至 {end}'))
-        print('参考交易日',len(self.days),self.days[0],self.days[-1])
+        start,end=self.a.start,self.a.end
+        def bao():
+            d=self.query('query_trade_dates',start_date=start,end_date=end)
+            valid=d.is_trading_day.astype(str).str.strip().isin(['1','1.0','True'])
+            return d.loc[valid,['calendar_date']].rename(columns={'calendar_date':'date'})
+        def sina():
+            return self.ak.tool_trade_date_hist_sina().rename(columns={'trade_date':'date'})
+        errors=[]
+        options=[]
+        for name,fetch in [('AKShare 内置',bundled_calendar),('BaoStock',bao),('新浪',sina)]:
+            try:
+                if name=='AKShare 内置':
+                    frame=fetch()
+                else:
+                    key='calendar/'+('sina_' if name=='新浪' else '')+end
+                    def download():
+                        return pd.DataFrame({'date':calendar_days(fetch(),start,end)})
+                    frame=self.task(key,download,unique=['date'])
+                    if frame is None:
+                        errors.append(name+' '+self.failures[-1]['error'])
+                        continue
+                days=calendar_days(frame,start,end)
+                def gap(a,b):
+                    return (dt.date.fromisoformat(b)-dt.date.fromisoformat(a)).days
+                left,right=gap(start,days[0]),gap(days[-1],end)
+                options.append((left+right,name,days))
+                if left<=12 and right<=12:
+                    break
+                print('日历覆盖不足，尝试备用源',name,days[0],days[-1],flush=True)
+            except Exception as exc:
+                errors.append(f'{name} {type(exc).__name__} {exc}')
+                print('日历源不可用',errors[-1],flush=True)
+        if not options:
+            raise RuntimeError('交易日历不可用：'+'；'.join(errors))
+        _,source,self.days=min(options,key=lambda row:row[0])
+        for a,b in [(start,self.days[0]),(self.days[-1],end)]:
+            if gap(a,b)>12:
+                error=f'日历不完整 {a} 至 {b}，仅采集已确认交易日'
+                print(error,flush=True)
+                self.failures.append(dict(task='calendar/range',error=error))
+        write(pd.DataFrame(dict(date=self.days,source=source)),self.dest/'calendar.csv')
+        print('参考交易日',source,len(self.days),self.days[0],self.days[-1],flush=True)
 
     def stock(self):
         chunks=[]

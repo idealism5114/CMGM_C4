@@ -7,7 +7,7 @@ bash datasets/china_market_v1/fetch.sh
 tail -f datasets/china_market_v1/fetch.log
 ```
 
-默认从 2007-01-31 尝试到上海时间昨天，按债券、期货、股票顺序。市场日历取 BaoStock，失败时尝试新浪。可用 --start 和 --end 固定日期，用 --market bond、--market futures、--market stock 分开跑。重跑会复用通过检查的 CSV，--refresh 可重新请求已有分片。连续 15 次同源失败跳过余下未缓存请求并写入清单，可用 --stop-after 修改；--pause 0.35、--timeout 75、--retries 2。相同起日禁止并发写入。日期变更时某些区间会重新请求。不要在行情发布前使用当日数据。
+默认从 2007-01-31 尝试到上海时间昨天，按债券、期货、股票顺序。优先读取 AKShare 安装包自带日历，缺失或覆盖不足时尝试 BaoStock 和新浪。实际日历与来源见快照目录 calendar.csv。若仅有部分覆盖，缺失范围写入 failed.csv。可用 --start 和 --end 固定日期，用 --market bond、--market futures、--market stock 分开跑。重跑会复用通过检查的 CSV，--refresh 可重新请求已有分片。连续 15 次同源失败跳过余下未缓存请求并写入清单，可用 --stop-after 修改；--pause 0.35、--timeout 75、--retries 2。相同起日禁止并发写入。日期变更时某些区间会重新请求。不要在行情发布前使用当日数据。
 
 默认目录 datasets/china_market_v1/runs/2007-01-31/。events.jsonl 为逐任务流水，raw 内有历史分片。snapshot_结束日期/ 为重建结果，单市场任务另加市场后缀，按相同区间重复会更新该报告。最新完整报告用 bash datasets/china_market_v1/status.sh 查看。任务中断后的旧报告不代表新任务已完成，检查日志末尾。
 

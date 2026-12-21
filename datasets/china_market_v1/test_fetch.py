@@ -41,7 +41,30 @@ class Tests(unittest.TestCase):
             f.parse_enterprise(html,'2020-01-03')
         self.assertEqual(len(f.parse_enterprise(html,'2020-01-02')),5)
 
-    def test_collect(self):
+    def test_calendar_sources(self):
+        with tempfile.TemporaryDirectory() as tmp, contextlib.redirect_stdout(io.StringIO()):
+            j=f.Job.__new__(f.Job)
+            j.dest=Path(tmp)
+            j.a=SimpleNamespace(start='2020-01-01',end='2020-01-06')
+            j.failures=[]
+            j.task=lambda *a,**kw: self.fail('unexpected online request')
+            local=pd.DataFrame({'date':['20200102','20200103','20200106']})
+            with patch.object(f,'bundled_calendar',return_value=local):
+                j.calendar()
+                self.assertEqual(j.days,['2020-01-02','2020-01-03','2020-01-06'])
+            j.task=lambda *a,**kw: local
+            with patch.object(f,'bundled_calendar',side_effect=ImportError()):
+                j.calendar()
+                self.assertEqual(pd.read_csv(j.dest/'calendar.csv').source.iloc[0],'BaoStock')
+            j.a.end='2020-02-06'
+            with patch.object(f,'bundled_calendar',return_value=local):
+                j.calendar()
+                self.assertEqual(j.failures[-1]['task'],'calendar/range')
+            with self.assertRaises(ValueError):
+                f.calendar_days(pd.DataFrame({'date':['20200104']}),j.a.start,j.a.end)
+
+    @patch.object(f,'bundled_calendar',side_effect=ImportError())
+    def test_collect(self,_calendar):
         def result(frame):
             return SimpleNamespace(error_code='0',get_data=lambda:frame)
         day='2020-01-02'
