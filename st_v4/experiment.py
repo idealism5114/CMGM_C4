@@ -39,7 +39,8 @@ def fit(model, data, name, folder, window, seed, args, scale):
     else:
         opt, scheduler = make_optimizer(model,cfg)
     latest = folder/'latest.pt'
-    count = data.count[1].to(args.device)
+    col = getattr(data,'target_col',1)
+    count = data.count[col].to(args.device)
     total = len(data.split('train')[0])
     start,best,best_epoch,state = 1,float('inf'),0,None
     if latest.exists():
@@ -64,12 +65,12 @@ def fit(model, data, name, folder, window, seed, args, scale):
             order = torch.randperm(total)
         beta = model.dynamics.filter.set_epoch(epoch) if isinstance(model,STV3) else 0.
         for rows in order.split(effective):
-            if not valid[rows,1].any():
+            if not valid[rows,col].any():
                 continue
             for ids in rows.split(args.batch):
                 x = data.x[origins[ids,None]+torch.arange(1-window,1)].to(args.device)
-                y = targets[ids,1].to(args.device,dtype=x.dtype)
-                mask = valid[ids,1].to(args.device)
+                y = targets[ids,col].to(args.device,dtype=x.dtype)
+                mask = valid[ids,col].to(args.device)
                 if isinstance(model,STV4):
                     raw,info = model(x,aux=True)
                     loss = objective(raw,info,y,mask,scale,count,total,name,beta,args)
@@ -100,7 +101,7 @@ def fit(model, data, name, folder, window, seed, args, scale):
         checkpoint(latest,dict(model=model.state_dict(),opt=opt.state_dict(),rng=rng_state(),
                                scheduler=scheduler.state_dict() if scheduler else None,
                                epoch=epoch,best=best,best_epoch=best_epoch,state=state))
-        print(f'seed={seed} {name} epoch={epoch} VAL5={metric:.9f} best={best_epoch}',flush=True)
+        print(f'seed={seed} {name} epoch={epoch} VAL{getattr(data,"horizon",5)}={metric:.9f} best={best_epoch}',flush=True)
     model.load_state_dict(state)
     checkpoint(folder/'best.pt',dict(model=state,epoch=best_epoch,scale=scale.cpu(),settings=cfg))
 
@@ -108,12 +109,13 @@ def fit(model, data, name, folder, window, seed, args, scale):
 @torch.no_grad()
 def evaluate(model,data,name,split,args,scale,folder=None):
     ids,y,m = data.split(split,allow_test=args.test)
-    y,m = y[:,1].numpy(),m[:,1].numpy()
+    col = getattr(data,'target_col',1)
+    y,m = y[:,col].numpy(),m[:,col].numpy()
     routes = []
     if name == 'Zero':
         pred = np.zeros_like(y)
     elif name == 'Median':
-        pred = np.broadcast_to(data.median[1].numpy(),y.shape)
+        pred = np.broadcast_to(data.median[col].numpy(),y.shape)
     elif name == 'Ridge':
         pred = ridge(data,args.window)(ids)[:,1]
     else:
@@ -129,10 +131,11 @@ def evaluate(model,data,name,split,args,scale,folder=None):
                 raw = model(x)[:,1]
             parts.append((raw*scale).cpu())
         pred = torch.cat(parts).numpy().astype(float)
-    if not np.isfinite(pred[m]).all() or not m.any(0).all():
+    selected = data.count[col].numpy()>0
+    if not np.isfinite(pred[m]).all() or not np.array_equal(m.any(0),selected):
         raise ValueError('Invalid predictions or missing commodity')
     err = np.where(m,pred-y,0.)
-    result = dict(primary=float((np.abs(err).sum(0)/m.sum(0)).mean()))
+    result = dict(primary=float((np.abs(err).sum(0)[selected]/m.sum(0)[selected]).mean()))
     if folder is None:
         return result
     dates = data.panel.arrays['reference_dates'][ids.numpy()]
@@ -165,7 +168,7 @@ def run_one(data,args,name,seed,folder,split):
             raise ValueError(f'Checkpoint mismatch: {best}')
         return result
     seed_all(seed)
-    scale = data.scale[1].to(args.device,dtype=torch.float32)
+    scale = data.scale[getattr(data,'target_col',1)].to(args.device,dtype=torch.float32)
     model = None
     if name not in SIMPLE:
         if name in DEEP:

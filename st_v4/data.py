@@ -20,11 +20,11 @@ def compact(x):
 
 
 class Data(OriginalData):
-    def __init__(self, directory=DEFAULT):
+    def __init__(self, directory=DEFAULT, *, compact_input=False):
         super().__init__(directory)
         registry = read(self.panel.directory/'feature_registry.json')
         names = [r['feature_name'] for r in registry] + ['curve_spread','annualized_basis']
-        if (self.shape['stocks'],self.shape['bonds'],self.shape['targets']) == (701,38,32):
+        if compact_input and (self.shape['stocks'],self.shape['bonds'],self.shape['targets']) == (701,38,32):
             if any(names[i]!=name for i,name in UNUSED.items()) or names[9]!='volatility_20d':
                 raise ValueError('Unexpected US-Market V1 feature order')
             self.x = compact(self.x)

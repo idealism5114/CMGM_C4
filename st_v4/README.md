@@ -7,7 +7,18 @@ bash st_v4/run.sh
 tail -f st_v4.log
 ```
 
-US-Market V1 训练输入为 23 个特征和 23 个掩码。加载时移除原第 13–16、26 列及相应掩码，保留原始面板。期限结构位于第 22、23 列，掩码位于第 45、46 列。所有对照使用相同输入。新实验需要重新训练，旧 56 维检查点只能用原版本复现。
+默认恢复 56 维输入，28 个特征和 28 个掩码。新目录与原 46 维及历史 56 维结果隔离。
+
+## 六个预测周期
+
+```bash
+bash st_v4/horizons.sh
+tail -f st_v4_horizons.log
+```
+
+默认独立训练 5、10、15、20、25、30 日 Full，固定 60 日历史，每个周期按自身验证 MAE 选检查点，全部选好后再评估 TEST。比较 Zero 与训练集中位数。累计收益来自同一连续段的期货指数比值，逐日复利交叉校验，禁止跨分区。每个周期采用自身有效样本，日期和标签数可能不同。以训练集各周期均有有效标签的商品交集为准，US-Market V1 为 31 个；乙醇在 25 和 30 日无有效训练标签，保留其输入及输出占位，所有周期均屏蔽其监督与评估。常规 run.sh 仍为 32 个目标。不同周期不要单按原始 MAE 排名。
+
+结果在 runs/st_v4/us_v1_f56_horizons_n1/，含 VAL.md、TEST.md、逐种子 CSV 和 h05 至 h30 子目录。相对降幅为 (基准 MAE − Full MAE) / 基准 MAE。仅验证可用 python -m st_v4 --horizons。
 
 默认 nohup、GPU 1、seed 42、微批 2、窗口 60、阈值 0.70。训练完成所有模型并冻结验证选择后才评估 TEST。同命令可以恢复最近完整 epoch。修改参数需换 tag。下列命令分别用于多种子实验和仅在验证集研究阈值。
 
@@ -16,7 +27,7 @@ CUDA_VISIBLE_DEVICES=0 ST_V4_LOG=v4_n5.log bash st_v4/run.sh --seed-count 5
 nohup python -u -m st_v4 --tag p80 --top-p .80 > p80.log 2>&1 </dev/null &
 ```
 
-默认报告在 runs/st_v4/us_v1_f46_suite_n1/ 的 VAL.md、TEST.md 和相应 CSV。子目录 seed42/full/test_predictions.csv.gz 每行含预测起点、商品、预测、标签、入选数 k 和四个归一化权重。仅导出有效标签。test_daily.csv 含每日相关系数。test_complete.json 标志整套完成。
+默认报告在 runs/st_v4/us_v1_f56_suite_n1/ 的 VAL.md、TEST.md 和相应 CSV。子目录 seed42/full/test_predictions.csv.gz 每行含预测起点、商品、预测、标签、入选数 k 和四个归一化权重。仅导出有效标签。test_daily.csv 含每日相关系数。test_complete.json 标志整套完成。
 
 ## 模型与对照
 

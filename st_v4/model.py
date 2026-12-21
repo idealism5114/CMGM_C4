@@ -106,7 +106,7 @@ class STV4(STV3):
 def objective(raw, info, y, mask, scale, count, total, variant, beta, args):
     """Five-day decimal MAE; train-only scale converts dimensionless penalties."""
     def macro(err):
-        return ((err*mask).sum(0)/count).mean()*(total/len(y))
+        return (((err*mask).sum(0)/count.clamp_min(1)).sum()/(count>0).sum())*(total/len(y))
     pred = raw*scale
     loss = macro((pred-y).abs()) + beta*info['kl']
     if variant != 'no_ic':
