@@ -1,0 +1,20 @@
+# China-Market V1 服务器采集
+
+项目根目录执行，Linux Python 3.10+，需要 venv 和互联网。只用公开接口，不读取已有实验的本地数据。依赖安装在当前目录独立 .env。行情文件与日志由 Git 忽略。
+
+```bash
+bash datasets/china_market_v1/fetch.sh
+tail -f datasets/china_market_v1/fetch.log
+```
+
+默认从 2007-01-31 尝试到上海时间昨天，按债券、期货、股票顺序。市场日历取 BaoStock，失败时尝试新浪。可用 --start 和 --end 固定日期，用 --market bond、--market futures、--market stock 分开跑。重跑会复用通过检查的 CSV，--refresh 可重新请求已有分片。连续 15 次同源失败跳过余下未缓存请求并写入清单，可用 --stop-after 修改；--pause 0.35、--timeout 75、--retries 2。相同起日禁止并发写入。日期变更时某些区间会重新请求。不要在行情发布前使用当日数据。
+
+默认目录 datasets/china_market_v1/runs/2007-01-31/。events.jsonl 为逐任务流水，raw 内有历史分片。snapshot_结束日期/ 为重建结果，单市场任务另加市场后缀，按相同区间重复会更新该报告。最新完整报告用 bash datasets/china_market_v1/status.sh 查看。任务中断后的旧报告不代表新任务已完成，检查日志末尾。
+
+- failed.csv 记录失败和因连续失败跳过的请求，可直接重跑。coverage.csv 有每个节点首尾、条数、状态。gaps.csv 记录相对参考日历缺口，含停牌、不同市场节假日、数据源无历史等情况，不表示每个缺口都应填补。部分响应需用 --refresh 重查。request.json 记录设置和版本。
+- 股票使用 BaoStock query_zz500_stocks 按交易日获取名单，members.csv 为历史成分，不回填未来成分。raw/stock 是后复权日线，按成员日和交易状态筛选后方可用于研究。不同上市期与变更可能使成员并集超过500。覆盖取决于服务历史深度，早期返回空表会被记录。
+- 期货通过 AKShare 交易所逐合约日线。47个代码见 fetch.py 的 VENUES。郑商所该接口从 2010-08-25 起尝试，能源中心从 2018-03-26 起。保留原始合约代码，郑商所旧代码 ME、RO 分别归并 MA、OI，按交易日解析三位年月。raw/contracts 保存按交易所及日期划分的标准化合约表。continuous/ 按品种输出日收益和分段指数。每个交易日用前一交易日有效持仓量最大且在交割月前的合约，同持仓取较近月，连续段中不回滚到更近月份。日收益为所选同一合约两日结算价之比减一；首个报价日、日历缺口、合约缺价均不跨段计算。换月看 roll、previous_contract、contract、prior_settle 和 settle。指数每段从100起，不能跨段比较。采用收盘后信息，不是交易执行回测。缺口统计从首个有效分片后开始，头部缺失还要查看 failed.csv。
+- bonds.csv 为 36 列，收益率单位百分数，财富为指数点，利差为基点。GOV 8、BANK 5、NOTE 5 取中债国债、商业银行普通债AAA、中短期票据AAA，WEALTH 7 取中债国债财富指数。CORP 5 尝试中国货币网企业债(AAA)最近三个月，历史回补尝试中债金融时报日期查询，只接受页面明确标注对应日期的同名曲线；公开页面可能仅有最新值。TERM 为国债10年减1/3/5年，CREDIT 为企业债减同期限国债，只对同日有效观测求差。不可把不同曲线来源视为天然可拼接，核对 raw/corp 和 raw/corp_history 后再训练。
+- 如有可核实的免费补充债券数据，在 runs/起始日期/supplement_bonds.csv 写入 date,node,value,source 四列，例如 node 为 CORP_1Y。只补缺失，不覆盖成功行情。缺口未验证前不要将这套快照当作完成的训练面板。
+
+离线测试在当前目录执行 python -m unittest test_fetch，模拟数据写入临时目录。
