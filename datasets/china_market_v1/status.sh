@@ -13,7 +13,7 @@ if not files:
 path=max(files,key=lambda p:p.stat().st_mtime)
 print('最近写入的报告',path)
 rows=list(csv.DictReader(path.open()))
-for name in ['membership','stock','future','bond']:
+for name in ['membership','stock','future','future_proxy','bond']:
     group=[r for r in rows if r['market']==name]
     if group:
         print(name,dict(Counter(r['status'] for r in group)))
@@ -22,6 +22,9 @@ for name in ['membership','stock','future','bond']:
 failed=path.with_name('failed.csv')
 if failed.exists():
     errors=list(csv.DictReader(failed.open()))
-    print('失败或跳过',len(errors),failed)
+    print('失败',len(errors),failed)
     for e in errors[:5]:print(e)
+skipped=path.with_name('skipped.csv')
+if skipped.exists():
+    print('未请求',dict(Counter(r['task'].rsplit('/',1)[0] for r in csv.DictReader(skipped.open()))))
 PY

@@ -66,7 +66,11 @@ class Tests(unittest.TestCase):
     @patch.object(f,'bundled_calendar',side_effect=ImportError())
     def test_collect(self,_calendar):
         def result(frame):
-            return SimpleNamespace(error_code='0',get_data=lambda:frame)
+            if frame is None:
+                return SimpleNamespace(error_code='0')
+            rows=frame.values.tolist()[::-1]
+            return SimpleNamespace(error_code='0',fields=frame.columns,
+                                   next=lambda: bool(rows),get_row_data=rows.pop)
         day='2020-01-02'
         bs=SimpleNamespace(login=lambda:result(None),query_trade_dates=lambda **kw:
             result(pd.DataFrame(dict(calendar_date=[day],is_trading_day=['1']))),
@@ -96,3 +100,47 @@ class Tests(unittest.TestCase):
                 finally:
                     j.lock.close()
                     j.events.close()
+
+    def test_pages(self):
+        rows=iter([[str(i)] for i in range(3000)])
+        rs=SimpleNamespace(error_code='0',fields=['x'])
+        def advance():
+            rs.row=next(rows,None)
+            return rs.row is not None
+        rs.next=advance
+        rs.get_row_data=lambda:rs.row
+        self.assertEqual(f.check_bs(rs).x.tolist(),list(map(str,range(3000))))
+        def failed():
+            rs.error_code='1'
+            rs.error_msg='failed page'
+            return False
+        rs.next=failed
+        with self.assertRaisesRegex(RuntimeError,'failed page'):
+            f.check_bs(rs)
+
+    def test_repair(self):
+        day='2020-01-02'
+        args=SimpleNamespace(start=day,end=day,market=['futures'],pause=0,timeout=20,
+                             retries=0,refresh=False,stop_after=15,repair=True)
+        calls=[]
+        def sina(symbol):
+            calls.append(symbol)
+            return pd.DataFrame(dict(date=[day,'2020-01-03'],close=[100,101]))
+        with tempfile.TemporaryDirectory() as tmp,patch.object(f,'ROOT',Path(tmp)),contextlib.redirect_stdout(io.StringIO()):
+            j=f.Job(args,SimpleNamespace(futures_zh_daily_sina=sina),None)
+            try:
+                j.days=[day]
+                j.gaps=[]
+                with patch.object(f,'VENUES',{'DCE':'I M'}):
+                    j.futures()
+                    j.futures()
+                j.task('corp_history/'+day,lambda:self.fail('unexpected request'))
+                j.flush()
+                self.assertEqual(calls,['I0','M0'])
+                self.assertEqual(len(j.skipped),3)
+                self.assertFalse(j.failures)
+                self.assertFalse((j.dest/'continuous').exists())
+                self.assertEqual([r['rows'] for r in j.summary],[1,0,1,0]*2)
+            finally:
+                j.lock.close()
+                j.events.close()

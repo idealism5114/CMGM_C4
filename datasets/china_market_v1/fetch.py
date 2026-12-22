@@ -165,10 +165,13 @@ def spreads(wide):
 def check_bs(rs):
     if rs.error_code!='0':
         raise RuntimeError(rs.error_msg)
-    data=rs.get_data()
+    # Old BaoStock get_data uses DataFrame.append across pages.
+    rows=[]
+    while rs.next():
+        rows.append(rs.get_row_data())
     if rs.error_code!='0':
         raise RuntimeError(rs.error_msg)
-    return data
+    return pd.DataFrame.from_records(rows,columns=rs.fields)
 
 
 def alarm(*_):
@@ -208,9 +211,11 @@ class Job:
         self.summary=[]
         self.online=False
         self.streak={}
+        self.repair=getattr(args,'repair',False)
+        self.skipped=[]
         self.raw=self.root/'raw'
         scope='' if len(args.market)==3 else '_'+ '_'.join(args.market)
-        self.dest=self.root/('snapshot_'+args.end+scope)
+        self.dest=self.root/('snapshot_'+args.end+scope+('_repair' if self.repair else ''))
         self.dest.mkdir(exist_ok=True)
         print('目录',self.dest,'日期',args.start,args.end,flush=True)
 
@@ -225,12 +230,17 @@ class Job:
     def task(self,key,fetch,required=('date',),unique=None):
         path=self.raw/(key+'.csv')
         group=key.rsplit('/',1)[0]
+        cache_only=self.repair and group in ('contracts/DCE','corp_history','corp')
+        if cache_only and not path.exists():
+            self.skipped.append((key,'补采模式仅复用缓存'))
+            return None
         if self.streak.get(group,0)>=self.a.stop_after and not path.exists():
-            self.failures.append(dict(task=key,error='同源连续失败，未请求，重跑可继续'))
+            self.skipped.append((key,'同源连续失败，未请求'))
             return None
         error=''
         self.count+=1
-        for attempt in range(self.a.retries+1):
+        attempts=1 if cache_only else self.a.retries+1
+        for attempt in range(attempts):
             cached=path.exists() and not self.a.refresh and not attempt
             try:
                 if cached:
@@ -253,14 +263,14 @@ class Job:
             except Exception as exc:
                 error=f'{type(exc).__name__} {exc}'[:350]
                 self.online=False
-                if attempt<self.a.retries:
+                if attempt+1<attempts:
                     print('重试',key,error,flush=True)
                     time.sleep(2**attempt)
         else:
             state='失败'
             self.streak[group]=self.streak.get(group,0)+1
             if self.streak[group]==self.a.stop_after:
-                print(group,'连续失败，跳过其余未缓存请求，详见 failed.csv')
+                print(group,'连续失败，跳过其余未缓存请求，详见 skipped.csv')
             self.failures.append(dict(task=key,error=error))
             df=None
             write(pd.DataFrame(self.failures),self.dest/'failed.csv')
@@ -360,8 +370,22 @@ class Job:
                     raise ValueError('日期或证券错配')
                 return d[number(d.close)>0]
             d=self.task(f'stock/{code}_{lo}_{hi}',prices,('date','code','close'),['date'])
-            active=[] if d is None else d.loc[d.tradestatus.astype(str)=='1','date']
+            active=[] if d is None else d.loc[number(d.tradestatus)==1,'date']
             self.record('stock',code,set(active)&set(g.date),g.date,'缺口含停牌')
+
+    def sina_proxy(self,symbol,days):
+        def fetch():
+            frame=self.ak.futures_zh_daily_sina(symbol=symbol+'0').copy()
+            frame['date']=dates(frame.date)
+            frame['close']=number(frame.close)
+            frame=frame[frame.date.between(self.a.start,self.a.end) & (frame.close>0)]
+            return frame.sort_values('date').assign(source='sina',symbol=symbol+'0')
+        df=self.task(f'sina_continuous/{symbol}0_{self.a.end}',fetch,
+                     ('date','close','symbol','source'),['date'])
+        observed=[] if df is None else df.date.tolist()
+        start=min(observed) if observed else self.a.start
+        self.record('future_proxy',symbol,observed,[d for d in days if d>=start],
+                    '新浪连续行情，换月未核验，仅供补充')
 
     def futures(self):
         for venue,products in VENUES.items():
@@ -383,6 +407,8 @@ class Job:
                     chunks.append(data)
             table=pd.concat(chunks,ignore_index=True) if chunks else pd.DataFrame(columns=['product'])
             for symbol in products.split():
+                if self.repair and venue=='DCE':
+                    self.sina_proxy(symbol,days)
                 g=table[table['product']==symbol]
                 if g.empty:
                     self.record('future',symbol,[],days,venue)
@@ -468,6 +494,7 @@ class Job:
             self.record('bond',node,actual,self.days,'与A股日历的差异含市场休市差异')
 
     def flush(self):
+        write(pd.DataFrame(self.skipped,columns=['task','reason']),self.dest/'skipped.csv')
         write(pd.DataFrame(self.summary,columns='market node status rows first last missing note'.split()),self.dest/'coverage.csv')
         write(pd.DataFrame(self.gaps,columns=['market','node','date']),self.dest/'gaps.csv')
         write(pd.DataFrame(self.failures,columns=['task','error']),self.dest/'failed.csv')
@@ -482,7 +509,8 @@ class Job:
         except Exception:
             self.flush()
             raise
-        for part in self.a.market:
+        order=sorted(self.a.market,key=['stock','futures','bond'].index) if self.repair else self.a.market
+        for part in order:
             print('=== 开始',part,'===')
             try:
                 getattr(self,part)()
@@ -490,13 +518,13 @@ class Job:
                 traceback.print_exc()
                 self.failures.append(dict(task=part,error=str(exc)[:350]))
             self.flush()
-        for market in ['membership','stock','future','bond']:
+        for market in ['membership','stock','future','future_proxy','bond']:
             records=[r for r in self.summary if r['market']==market]
             if records:
                 print(market,'有记录',sum(r['rows']>0 for r in records),'/',len(records),
                       '存在缺口',sum(r['status']=='有缺口' for r in records))
-        print('采集结束，失败任务',len(self.failures),'报告目录',self.dest)
-        status='需补充' if self.failures or any(r['rows']==0 or r['missing'] for r in self.summary) else '完成'
+        print('采集结束，失败任务',len(self.failures),'未请求',len(self.skipped),'报告目录',self.dest)
+        status='需补充' if self.failures or self.skipped or any(r['rows']==0 or r['missing'] for r in self.summary) else '完成'
         print('状态',status,'缺口含休市、停牌及上市前后差异，详见 gaps.csv')
         return int(status!='完成')
 
@@ -511,7 +539,10 @@ def main():
     parser.add_argument('--retries',type=int,default=2)
     parser.add_argument('--stop-after',type=int,default=15)
     parser.add_argument('--refresh',action='store_true')
+    parser.add_argument('--repair',action='store_true',help='复用缓存，跳过大商所和企业债在线请求，另取新浪连续行情')
     args=parser.parse_args()
+    if args.repair and args.refresh:
+        parser.error('--repair 与 --refresh 不能同时使用')
     if dt.date.fromisoformat(args.start)>dt.date.fromisoformat(args.end) or args.stop_after<1 or args.timeout<1 or args.retries<0 or args.pause<0:
         parser.error('无效时间范围或重试参数')
     import akshare as ak
