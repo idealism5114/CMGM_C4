@@ -27,3 +27,18 @@ bash datasets/china_market_v1/status.sh
 - 如有可核实的免费补充债券数据，在 runs/起始日期/supplement_bonds.csv 写入 date,node,value,source 四列，例如 node 为 CORP_1Y。只补缺失，不覆盖成功行情。缺口未验证前不要将这套快照当作完成的训练面板。
 
 离线测试在当前目录执行 python -m unittest test_fetch，模拟数据写入临时目录。
+
+## 补采快照离线审计
+
+在项目根目录执行，脚本自动后台运行。默认读取 2007-01-31 起、2026-12-20 截止的 repair 快照和同一批 raw 缓存。采集期间请勿启动。报告写入 runs/2007-01-31/audits/ 下的独立时间戳目录。
+
+```bash
+bash datasets/china_market_v1/audit.sh
+tail -f datasets/china_market_v1/audit.log
+```
+
+- stocks.csv、stock_daily.csv 仅统计当日成分。停牌以 tradestatus=0 为准。采集时已经过滤非正收盘价，缺记录可能包含被过滤的停牌，无法单凭缺行判定原因。
+- bonds.csv 对齐参考日历，统计首条有效记录后的缺日，复核期限利差及信用利差。非参考日记录单列。
+- futures.csv 以日收益计算覆盖率。events.csv 列出换月、复算不一致和绝对日收益至少 10% 的候选事件。roll_gap 按换月前一日新旧合约结算价之比减一计算，并非当日收益。异常阈值仅供定位，不删值。大商所只检查新浪收盘价，不跨缺日计算，无法确认换月或复权。
+- samples.csv、samples_by_symbol.csv、train_starts.csv 分别按划分及年份、品种、候选训练起年统计。默认验证从 2023-01-01 开始，测试从 2025-01-01 开始，可传 --val 和 --test 修改。仅要求单品种连续60日收益和未来5日收益齐全，历史可跨界，预测期不可跨划分。训练起年只限制预测起点。contract_settle 与 sina_close 分列，后者仅估算。样本统计未考虑股票和债券特征可用性，不能直接当作训练验收。
+- 离线测试在本目录执行 python -m unittest test_audit test_fetch。

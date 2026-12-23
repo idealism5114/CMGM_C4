@@ -1,3 +1,5 @@
 /runs/
 /.env/
 /fetch.log
+
+/audit.log
