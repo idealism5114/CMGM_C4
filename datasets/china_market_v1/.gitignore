@@ -5,3 +5,5 @@
 /audit.log
 /probe.log
 /roll.log
+/processed/
+/build.log
